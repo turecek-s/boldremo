@@ -47,12 +47,22 @@ const BathroomRemodelCost = () => {
         <section className="pt-32 pb-16 bg-muted">
           <div className="container-custom max-w-4xl">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif font-semibold text-foreground mb-6 text-center">
-              How Much Does a Bathroom Remodel Cost in Houston?
+              Houston Bathroom Remodel Cost: What to Budget
             </h1>
             <p className="text-lg text-foreground/85 leading-relaxed">
-              The honest answer is it depends, but that's not helpful when you're
-              trying to budget. Here's how BoldREMO breaks it down so you know
-              what to expect before you call anyone.
+              Houston bathroom remodel cost depends on the size of the bathroom and the
+              scope of the work. Here's how BoldREMO breaks it down so you know what to
+              expect before you call anyone.
+            </p>
+            <p className="text-lg text-foreground mt-4">
+              Want a faster estimate? Try our{" "}
+              <Link
+                to="/cost-calculator/"
+                className="text-primary underline font-medium"
+              >
+                Cost Calculator
+              </Link>{" "}
+              for an instant range based on your project details.
             </p>
           </div>
         </section>
