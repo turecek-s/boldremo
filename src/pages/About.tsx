@@ -11,7 +11,7 @@ import stanHeadshot from "@/assets/stan-headshot.webp";
 const values = [
   "Quality craftsmanship on every project",
   "Transparent pricing with no hidden costs",
-  "Licensed and insured professionals",
+  "Insured, with licensed plumbers and electricians",
   "Personalized designs for your unique space",
   "Timely project completion",
   "Customer satisfaction guarantee",

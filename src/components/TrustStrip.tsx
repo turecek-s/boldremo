@@ -3,7 +3,7 @@ import { Shield, Star, Clock, MapPin } from "lucide-react";
 const trustItems = [
   {
     icon: Shield,
-    title: "Licensed & Insured",
+    title: "Insured, Licensed Trades",
     description: "Full liability coverage",
   },
   {

@@ -87,8 +87,7 @@ const Press = () => {
                 Certifications &amp; Memberships
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
-                Licensed, insured, and accountable. We hold credentials that protect you
-                and back our craftsmanship.
+                Fully insured, with licensed and registered plumbers and electricians. We carry coverage that protects you and backs our craftsmanship.
               </p>
             </div>
 

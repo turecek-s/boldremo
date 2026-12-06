@@ -23,7 +23,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Complete bathroom remodeling, custom showers, tile installation, vanities & full home renovations in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial.",
     bodyHtml: `
       <h1>Bathroom Remodeling Services in Houston, TX</h1>
-      <p>BoldREMO offers comprehensive bathroom remodeling and home renovation services across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial. Every project is handled by licensed, insured craftsmen with transparent pricing and clear timelines.</p>
+      <p>BoldREMO offers comprehensive bathroom remodeling and home renovation services across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial. Every project is handled by insured craftsmen, with licensed plumbers and electricians for that work, transparent pricing, and clear timelines.</p>
       <h2>Complete Bathroom Remodeling</h2>
       <p>Full bathroom renovations tailored to your style and needs. From layout redesign to fixture selection, we handle every detail of your bathroom transformation.</p>
       <h2>Tile and Flooring Installation</h2>
@@ -106,12 +106,12 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     path: "/about",
     title: "About BoldREMO | Houston Bathroom Remodeling Company",
     description:
-      "Meet BoldREMO, Houston's trusted bathroom remodeling team. Licensed, insured, with transparent pricing and quality craftsmanship.",
+      "Meet BoldREMO, Houston's trusted bathroom remodeling team. Insured, with licensed plumbers and electricians, transparent pricing, and quality craftsmanship.",
     bodyHtml: `
       <h1>About BoldREMO, Houston's Bathroom Remodeling Team</h1>
       <p>BoldREMO is Houston's trusted partner for bathroom remodeling and home renovation. Founded by Stan, our team brings decades of combined craftsmanship experience to every project across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial.</p>
       <h2>Our Values</h2>
-      <p>Quality craftsmanship on every project. Transparent pricing with no hidden costs. Licensed and insured professionals. Personalized designs for your unique space. Timely project completion. Customer satisfaction guarantee.</p>
+      <p>Quality craftsmanship on every project. Transparent pricing with no hidden costs. Insured, with licensed plumbers and electricians. Personalized designs for your unique space. Timely project completion. Customer satisfaction guarantee.</p>
       <h2>Why Homeowners Choose BoldREMO</h2>
       <p>We are a Houston-based contractor serving local neighborhoods with personalized service. Our team uses only premium materials from trusted suppliers, works with licensed plumbers and electricians, and provides detailed project schedules so you always know what to expect.</p>
       <h2>Get In Touch</h2>
@@ -249,7 +249,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>Trusted Suppliers</h2>
       <p>Ferguson Bath Kitchen &amp; Lighting.</p>
       <h2>Certifications</h2>
-      <p>Licensed and insured Texas contractor. Call (832) 513-5737.</p>
+      <p>Insured Texas contractor, with licensed and registered plumbers and electricians. Call (832) 513-5737.</p>
     `,
   },
   "/cost-calculator": {

@@ -10,5 +10,5 @@ export const PARTNERS: Partner[] = [
 ];
 
 export const CERTIFICATIONS: Partner[] = [
-  { name: "Licensed & Insured", type: "certification", description: "General liability coverage on every project" },
+  { name: "Insured, Licensed Trades", type: "certification", description: "General liability coverage, with licensed trades for plumbing and electrical" },
 ];

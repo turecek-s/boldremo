@@ -28,9 +28,9 @@ const faqs = [
       "Absolutely! Our team guides you through every design choice, from tile patterns and color palettes to fixture styles and layout optimization. We bring material samples, share inspiration photos, and leverage our experience to help you create a bathroom that reflects your style while maximizing functionality and value.",
   },
   {
-    question: "Are you licensed and insured?",
+    question: "Are you insured, and are your trades licensed?",
     answer:
-      "Yes, BoldREMO carries general liability insurance to protect our clients and their property. We work exclusively with licensed tradespeople for all plumbing and electrical work, ensuring every aspect of your project meets Texas code requirements. We're happy to provide proof of insurance upon request.",
+      "BoldREMO is fully insured, with general liability coverage to protect our clients and their property. We work exclusively with licensed and registered plumbers and electricians for all plumbing and electrical work, ensuring that work meets Texas code requirements. We're happy to provide proof of insurance upon request.",
   },
   {
     question: "How do payments work?",
