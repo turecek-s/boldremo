@@ -163,7 +163,7 @@ export const Footer = () => {
           <p className="mt-3 text-primary-foreground/90 text-sm">
             Questions or SMS support? Call or text{" "}
             <a
-              href="tel:+12817332812"
+              href="sms:+12817332812"
               className="underline underline-offset-4 hover:text-primary-foreground transition-colors"
             >
               (281) 733-2812

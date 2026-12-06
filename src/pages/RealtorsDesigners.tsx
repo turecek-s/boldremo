@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { trackEvent } from "@/lib/analytics";
 import { supabase } from "@/integrations/supabase/client";
 
 const benefits = [
@@ -126,6 +127,7 @@ const RealtorsDesigners = () => {
         description:
           "Thanks! Stan will personally review and reach out within 2 business days.",
       });
+      trackEvent("generate_lead", { job_type: "partnership" });
       (e.target as HTMLFormElement).reset();
       setRole("");
     } catch (err) {

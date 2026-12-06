@@ -25,6 +25,11 @@ const ContactSchema = z.object({
   ]).optional().default(""),
   message: z.string().min(10, "Message too short").max(2000, "Message too long").trim(),
   smsConsent: z.boolean().optional().default(false),
+  // Qualifying answers from the contact form. Optional so older callers keep working.
+  jobType: z.string().max(60, "Job type too long").trim().optional(),
+  area: z.string().max(60, "Area too long").trim().optional(),
+  timing: z.string().max(40, "Timing too long").trim().optional(),
+  designIdea: z.string().max(40, "Design answer too long").trim().optional(),
 });
 
 
@@ -149,7 +154,17 @@ const handler = async (req: Request): Promise<Response> => {
       );
     }
 
-    const { firstName, lastName, email, phone, message, smsConsent } = validationResult.data;
+    const { firstName, lastName, email, phone, message, smsConsent, jobType, area, timing, designIdea } = validationResult.data;
+
+    // Qualifying answers, only the ones that were filled in
+    const detailLines = [
+      jobType ? `Job type: ${jobType}` : "",
+      area ? `Area: ${area}` : "",
+      timing ? `Timing: ${timing}` : "",
+      designIdea ? `Design idea: ${designIdea}` : "",
+    ].filter((line) => line.length > 0);
+    const details = detailLines.join(" | ");
+    const savedMessage = detailLines.length > 0 ? `${message}\n\n${detailLines.join("\n")}` : message;
     console.log("Processing validated contact form for:", email);
 
     // Save to database
@@ -162,7 +177,7 @@ const handler = async (req: Request): Promise<Response> => {
         last_name: lastName,
         email: email,
         phone: phone,
-        message: message,
+        message: savedMessage,
         sms_consent: smsConsent,
       });
 
@@ -176,7 +191,7 @@ const handler = async (req: Request): Promise<Response> => {
     await forwardToCrm({
       firstName, lastName, email, phone: phone ?? "", message, smsConsent: smsConsent ?? false,
       formType: rawData?.formType === "partnership" ? "partnership" : "contact",
-      details: "",
+      details,
     });
 
     // Escape all user inputs to prevent XSS in email
@@ -185,6 +200,7 @@ const handler = async (req: Request): Promise<Response> => {
     const safeEmail = escapeHtml(email);
     const safePhone = escapeHtml(phone);
     const safeMessage = escapeHtml(message);
+    const safeDetailsHtml = detailLines.map((line) => `<p>${escapeHtml(line)}</p>`).join("");
 
     // Send notification email via Gmail SMTP
     try {
@@ -211,6 +227,7 @@ const handler = async (req: Request): Promise<Response> => {
           <p><strong>Email:</strong> ${safeEmail}</p>
           <p><strong>Phone:</strong> ${safePhone}</p>
           <p><strong>SMS Consent:</strong> ${smsConsent ? "Yes" : "No"}</p>
+          ${safeDetailsHtml}
           <h3>Message:</h3>
           <p>${safeMessage}</p>
           <hr>

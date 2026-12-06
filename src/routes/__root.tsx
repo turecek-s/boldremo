@@ -14,6 +14,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { FloatingContactButton } from "@/components/FloatingContactButton";
+import { MobileContactBar } from "@/components/MobileContactBar";
+import { listenForContactLinkClicks } from "@/lib/analytics";
 import NotFound from "@/pages/NotFound";
 import { reportLovableError } from "@/lib/lovable-error-reporting";
 import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/seo-head";
@@ -84,6 +86,7 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useEffect(() => listenForContactLinkClicks(), []);
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
@@ -91,6 +94,7 @@ function RootComponent() {
         <Sonner />
         <Outlet />
         <FloatingContactButton />
+        <MobileContactBar />
       </TooltipProvider>
     </QueryClientProvider>
   );

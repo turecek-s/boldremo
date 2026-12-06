@@ -7,16 +7,25 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { trackEvent } from "@/lib/analytics";
 import { Phone, Mail, MapPin, Clock, MessageSquare } from "lucide-react";
 import { useState } from "react";
 import { Link } from "@/lib/router-compat";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 
+const JOB_TYPES = ["Full bathroom remodel", "Tub to shower", "Shower remodel", "Kitchen", "Other"];
+const TIMINGS = ["ASAP", "1 to 3 months", "3 to 6 months", "Just planning"];
+const DESIGN_IDEAS = ["Yes", "Somewhat", "Not yet"];
+
 const Contact = () => {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [smsConsent, setSmsConsent] = useState(false);
+  const [jobType, setJobType] = useState("");
+  const [timing, setTiming] = useState("");
+  const [designIdea, setDesignIdea] = useState("");
 
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -34,6 +43,17 @@ const Contact = () => {
       return;
     }
 
+    if (!jobType || !timing || !designIdea) {
+      toast({
+        title: "Please check your form",
+        description: "Please choose a job type, your timing, and whether you have a design idea.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    const area = ((formData.get("area") as string | null) ?? "").trim().slice(0, 60);
+
     setIsSubmitting(true);
 
     try {
@@ -45,6 +65,10 @@ const Contact = () => {
           phone: formData.get("phone"),
           message: formData.get("message"),
           smsConsent: smsConsent,
+          jobType,
+          ...(area ? { area } : {}),
+          timing,
+          designIdea,
           website: formData.get("website"), // honeypot field
         },
       });
@@ -67,8 +91,12 @@ const Contact = () => {
         title: "Message Sent!",
         description: "Thank you for contacting us. We'll get back to you shortly.",
       });
+      trackEvent("generate_lead", { job_type: jobType, area });
       (e.target as HTMLFormElement).reset();
       setSmsConsent(false);
+      setJobType("");
+      setTiming("");
+      setDesignIdea("");
 
     } catch (error) {
       console.error("Error submitting form:", error);
@@ -184,7 +212,7 @@ const Contact = () => {
                     <p className="text-foreground font-serif text-lg leading-relaxed">
                       Text us directly at{" "}
                       <a
-                        href="tel:+12817332812"
+                        href="sms:+12817332812"
                         className="text-primary font-semibold underline underline-offset-4 hover:opacity-80 transition-opacity"
                       >
                         (281) 733-2812
@@ -250,6 +278,54 @@ const Contact = () => {
                   </div>
 
                   
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <Label htmlFor="jobType">Job type</Label>
+                      <Select value={jobType} onValueChange={setJobType}>
+                        <SelectTrigger id="jobType" aria-required="true">
+                          <SelectValue placeholder="Select one" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          {JOB_TYPES.map((option) => (
+                            <SelectItem key={option} value={option}>{option}</SelectItem>
+                          ))}
+                        </SelectContent>
+                      </Select>
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="area">Area or neighborhood (optional)</Label>
+                      <Input id="area" name="area" maxLength={60} />
+                    </div>
+                  </div>
+
+                  <div className="space-y-2">
+                    <Label htmlFor="timing">Timing</Label>
+                    <Select value={timing} onValueChange={setTiming}>
+                      <SelectTrigger id="timing" aria-required="true">
+                        <SelectValue placeholder="Select one" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {TIMINGS.map((option) => (
+                          <SelectItem key={option} value={option}>{option}</SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
+
+                  <div className="space-y-2">
+                    <Label htmlFor="designIdea">Do you have a clear idea of the design or materials?</Label>
+                    <Select value={designIdea} onValueChange={setDesignIdea}>
+                      <SelectTrigger id="designIdea" aria-required="true">
+                        <SelectValue placeholder="Select one" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {DESIGN_IDEAS.map((option) => (
+                          <SelectItem key={option} value={option}>{option}</SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
+
                   <div className="space-y-2">
                     <Label htmlFor="message">Tell us about your project</Label>
                     <Textarea
@@ -263,6 +339,8 @@ const Contact = () => {
                     <p className="text-xs text-muted-foreground">Minimum 10 characters</p>
                   </div>
                   
+                  <p className="text-xs text-muted-foreground">We don't take drywall or painting-only jobs.</p>
+
                   <Button type="submit" className="w-full" disabled={isSubmitting}>
                     {isSubmitting ? "Sending..." : "Send Message"}
                   </Button>

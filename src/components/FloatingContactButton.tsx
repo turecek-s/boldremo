@@ -14,7 +14,7 @@ export const FloatingContactButton = () => {
     <Button
       asChild
       size="lg"
-      className="fixed bottom-6 right-6 z-50 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+      className="fixed bottom-24 right-6 md:bottom-6 z-50 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
     >
       <Link to="/contact" className="flex items-center gap-2" aria-label="Book Bathroom Consult">
         <MessageCircle className="h-5 w-5" aria-hidden="true" />

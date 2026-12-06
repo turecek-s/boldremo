@@ -6,6 +6,7 @@ import { SeoHead } from "@/components/SeoHead";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { CalculatorResult } from "@/components/CalculatorResult";
+import { trackEvent } from "@/lib/analytics";
 import { Calculator, ChevronLeft, ChevronRight } from "lucide-react";
 import {
   calculateEstimate,
@@ -123,6 +124,12 @@ const CostCalculator = () => {
     if (isLastStep) {
       const final = calculateEstimate(answers as CalculatorInputs);
       setResult(final);
+      trackEvent("calculator_complete", {
+        project_type: answers.scope ?? "",
+        bathroom_size: answers.size ?? "",
+        shower: answers.shower ?? "",
+        tile_grade: answers.tileGrade ?? "",
+      });
       window.scrollTo({ top: 0, behavior: "smooth" });
     } else {
       setStep(step + 1);
