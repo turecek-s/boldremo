@@ -21,7 +21,7 @@ export const HeroSection = () => {
           </h1>
           
           <p className="text-base sm:text-lg text-foreground font-medium mb-6 max-w-2xl mx-auto">
-            Get realistic project price ranges instantly, or book a $75 in-home design consult credited toward your project.
+            A bathroom that stays dry, is easier to use, and is finished by one team who keeps you in the loop. Send photos or book a consult to get started.
           </p>
 
           <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 lg:justify-start">

@@ -9,7 +9,7 @@ import serviceBathroom from "@/assets/service-bathroom.jpg";
 const packages = [
   {
     title: "Refresh Remodel",
-    description: "Cosmetic upgrades that transform your bathroom's look without a full renovation.",
+    description: "A fresher bathroom that looks new, without tearing the whole room apart.",
     features: ["New tile flooring & walls", "Updated fixtures & hardware", "Modern lighting design", "Fresh paint & finishes"],
     timeline: "7–10 days",
     image: boldremo8,
@@ -17,7 +17,7 @@ const packages = [
   },
   {
     title: "Signature Remodel",
-    description: "Our most popular package, a complete transformation with custom design elements.",
+    description: "A bathroom that works the way you live, with a layout and tile that feel like they belong in your home.",
     features: ["Full demolition", "Custom tile work", "New vanity & storage", "Layout modifications"],
     timeline: "14–21 days",
     image: boldremo7,
@@ -26,7 +26,7 @@ const packages = [
   },
   {
     title: "Luxury Spa Remodel",
-    description: "The ultimate bathroom experience with premium materials and spa-like features.",
+    description: "A quieter, more comfortable bathroom you actually look forward to using, with the extras already listed in this package.",
     features: ["Heated flooring", "Frameless glass shower", "Premium materials", "Smart home integration"],
     timeline: "21+ days",
     image: serviceBathroom,
@@ -43,7 +43,7 @@ export const ServicesSection = () => {
             Our Remodeling Packages
           </h2>
           <p className="text-muted-foreground text-lg leading-relaxed">
-            Choose the package that fits your vision and budget. Each includes our signature attention to detail and quality craftsmanship.
+            Choose the package that fits how you want to use the room. Each one includes careful work and attention to the details that make the bathroom last.
           </p>
         </div>
 
