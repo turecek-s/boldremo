@@ -56,7 +56,7 @@ export const Footer = () => {
               <p className="text-xs uppercase tracking-wider text-primary-foreground/70 mb-2">Reviews</p>
               <div className="flex flex-col gap-2">
                 <a
-                  href="https://share.google/ZwzDNVLRuFMgT4i9r"
+                  href="https://search.google.com/local/reviews?placeid=ChIJC2de_m7HQIYRNyLNGz8FSNg"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-sm text-primary-foreground/90 hover:text-primary-foreground underline underline-offset-4 transition-colors"

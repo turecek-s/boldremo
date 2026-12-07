@@ -39,7 +39,7 @@ export const HeroSection = () => {
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-xs font-medium text-foreground sm:text-sm lg:justify-start">
             {reviews && (
               <a
-                href="https://share.google/TqWHKU1gwjtyFIbLV"
+                href="https://search.google.com/local/reviews?placeid=ChIJC2de_m7HQIYRNyLNGz8FSNg"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex flex-wrap items-center justify-center gap-2 underline-offset-4 hover:underline"
