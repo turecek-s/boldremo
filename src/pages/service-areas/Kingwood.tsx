@@ -53,7 +53,7 @@ const Kingwood = () => {
                 Bathroom Remodeling in Kingwood, Texas
               </h1>
               <p className="text-xl text-primary-foreground/90 mb-8">
-                A master bath that is easier to use, a walk-in shower that stays dry, and no HOA hassle. <BrandName /> remodels Kingwood bathrooms with one team and takes care of the HOA paperwork for you.
+                A master bath that is easier to use and a walk-in shower that stays dry. <BrandName /> remodels Kingwood bathrooms with one team that stays with the job.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" variant="secondary">
@@ -115,7 +115,7 @@ const Kingwood = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Local Expertise</h3>
                 <p className="text-muted-foreground">
-                  The HOA side is off your plate. We know Kingwood homes, local building codes, and HOA requirements, and we take care of the paperwork.
+                  A bathroom planned for a Kingwood house. We know Kingwood homes and local building codes, and we plan tile work around the soil movement that affects older foundations here.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
@@ -148,7 +148,7 @@ const Kingwood = () => {
                 What <BrandName /> Brings to Kingwood
               </h3>
               <p>
-                We work clean in homes where you're still living, communicate daily about what's happening, and handle the HOA paperwork without making it your problem. We're familiar with the soil movement issues that affect older Kingwood foundations and how that shows up in tile work, and we plan for it instead of pretending it isn't there.
+                We work clean in homes where you're still living, and communicate daily about what's happening. We're familiar with the soil movement issues that affect older Kingwood foundations and how that shows up in tile work, and we plan for it instead of pretending it isn't there.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How Our Pricing Works

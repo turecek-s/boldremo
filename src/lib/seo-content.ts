@@ -203,7 +203,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Bathroom Remodeling in River Oaks</h1>
       <p>A finished bathroom that matches the plan. BoldREMO builds River Oaks bathrooms to your drawings or your designer's, with careful work in a lived-in home and clear updates along the way. Our River Oaks projects feature porcelain tile, frameless glass, freestanding soaking tubs, and heated floors.</p>
       <h2>Spa-Quality Craftsmanship</h2>
-      <p>Tile lines read straight, grout joints stay consistent, and hardware lands where the drawings put it. We protect finished floors, art, and millwork in the rest of the house, and our work is covered by a 1-year workmanship warranty.</p>
+      <p>Tile lines read straight, grout joints stay consistent, and hardware lands where the drawings put it. We protect finished floors, art, and woodwork in the rest of the house, and our work is covered by a 1-year workmanship warranty.</p>
       <p>Call BoldREMO at (832) 513-5737 to book your River Oaks bathroom consult.</p>
     `,
   },
@@ -291,12 +291,12 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     path: "/service-areas/kingwood",
     title: "Bathroom Remodeling Kingwood TX | BoldREMO",
     description:
-      "Kingwood bathroom remodeling for 1970s to 2000s homes: garden tubs out, walk-in showers in, HOA paperwork handled. Book a $75 design consult, (832) 513-5737.",
+      "Kingwood bathroom remodeling for 1970s to 2000s homes: garden tubs out, walk-in showers in. Book a $75 design consult, (832) 513-5737.",
     bodyHtml: `
       <h1>Bathroom Remodeling in Kingwood, TX</h1>
-      <p>A master bath that is easier to use, a walk-in shower that stays dry, and no HOA hassle. BoldREMO brings over a decade of hands-on experience to Kingwood, Houston's "Livable Forest," where many bathrooms still have garden tubs nobody uses and worn fiberglass surrounds.</p>
+      <p>A master bath that is easier to use and a walk-in shower that stays dry, from one team that stays with the job. BoldREMO brings over a decade of hands-on experience to Kingwood, Houston's "Livable Forest," where many bathrooms still have garden tubs nobody uses and worn fiberglass surrounds.</p>
       <h2>Kingwood Bathroom Renovation Services</h2>
-      <p>Full bathroom remodels, custom tile and shower installation, vanity upgrades, and accessibility renovations for Kingwood homes. We handle the HOA paperwork, plan tile work around soil movement, and back the job with a 1-year workmanship warranty.</p>
+      <p>Full bathroom remodels, custom tile and shower installation, vanity upgrades, and accessibility renovations for Kingwood homes. We work clean, communicate daily, plan tile work around soil movement, and back the job with a 1-year workmanship warranty.</p>
       <p>Call BoldREMO at (832) 513-5737 to book your Kingwood bathroom consult.</p>
     `,
   },

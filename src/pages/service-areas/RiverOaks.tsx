@@ -125,7 +125,7 @@ const RiverOaks = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Discreet Service</h3>
                 <p className="text-muted-foreground">
-                  Your home and your privacy are respected. We protect finished floors, art, and millwork, and our work is covered by a 1-year workmanship warranty, so we return if anything we installed needs attention.
+                  Your home and your privacy are respected. We protect finished floors, art, and woodwork, and our work is covered by a 1-year workmanship warranty, so we return if anything we installed needs attention.
                 </p>
               </div>
             </div>
@@ -140,13 +140,13 @@ const RiverOaks = () => {
                 What River Oaks Bathroom Remodels Usually Look Like
               </h2>
               <p>
-                River Oaks bathrooms are usually the largest and most detailed work we do. The homes range from original 1920s and 30s estates to extensive recent rebuilds, and the bathroom projects reflect that, primary suite renovations with stone slab walls, custom millwork vanities, steam showers, freestanding tubs in proper alcoves, heated floors, and lighting designed by the homeowner's designer. Guest bath and powder room updates also come up regularly, often as part of a broader interior refresh.
+                River Oaks bathrooms are usually the largest and most detailed work we do. The homes range from original 1920s and 30s estates to extensive recent rebuilds, and the bathroom projects reflect that, primary suite renovations with a walk-in shower, custom tile, a new vanity, freestanding tubs in proper alcoves, heated floors, and lighting designed by the homeowner's designer. Guest bath and powder room updates also come up regularly, often as part of a broader interior refresh.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 What <BrandName /> Brings to River Oaks
               </h3>
               <p>
-                We work directly with the designers, architects, and decorators you've already hired, we follow their drawings exactly, and we don't try to redirect the design. We're meticulous about protecting finished floors, art, and millwork in the rest of the house. We meet the standard of finish River Oaks homeowners expect, tile lines that read straight from across the room, consistent grout joints, and hardware that lands where it's supposed to land.
+                We work directly with the designers, architects, and decorators you've already hired, we follow their drawings exactly, and we don't try to redirect the design. We're meticulous about protecting finished floors, art, and woodwork in the rest of the house. We meet the standard of finish River Oaks homeowners expect, tile lines that read straight from across the room, consistent grout joints, and hardware that lands where it's supposed to land.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How Our Pricing Works

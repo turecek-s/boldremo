@@ -30,6 +30,7 @@ const Houston = () => {
     { name: "Bellaire", link: "/service-areas/bellaire" },
     { name: "River Oaks", link: "/service-areas/river-oaks" },
     { name: "Kingwood", link: "/service-areas/kingwood" },
+    { name: "Memorial", link: "/service-areas/memorial" },
   ];
 
   return (
@@ -111,12 +112,12 @@ const Houston = () => {
             <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
               We proudly serve homeowners across the Greater Houston area. Click on your neighborhood to learn more about our local services.
             </p>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="flex flex-wrap justify-center gap-6">
               {serviceAreas.map((area) => (
                 <Link
                   key={area.name}
                   to={area.link}
-                  className="bg-card p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center group"
+                  className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(20%-1.2rem)] bg-card p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow text-center group"
                 >
                   <MapPin className="h-8 w-8 text-primary mx-auto mb-4" />
                   <h3 className="text-lg font-serif font-bold mb-2 group-hover:text-primary transition-colors">
