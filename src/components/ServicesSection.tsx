@@ -26,7 +26,7 @@ const packages = [
   },
   {
     title: "Luxury Spa Remodel",
-    description: "A quieter, more comfortable bathroom you actually look forward to using, with the extras already listed in this package.",
+    description: "A more comfortable bathroom you actually look forward to using, with the extras already listed in this package.",
     features: ["Heated flooring", "Frameless glass shower", "Premium materials", "Smart home integration"],
     timeline: "21+ days",
     image: serviceBathroom,
