@@ -53,7 +53,7 @@ const Kingwood = () => {
                 Bathroom Remodeling in Kingwood, Texas
               </h1>
               <p className="text-xl text-primary-foreground/90 mb-8">
-                Transform your Kingwood home with expert bathroom renovations. From modern updates to complete transformations, <BrandName /> delivers quality craftsmanship tailored to Kingwood homeowners.
+                A master bath that is easier to use, a walk-in shower that stays dry, and no HOA hassle. <BrandName /> remodels Kingwood bathrooms with one team and takes care of the HOA paperwork for you.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" variant="secondary">
@@ -79,10 +79,10 @@ const Kingwood = () => {
                   Kingwood's Trusted Bathroom Remodeling Experts
                 </h2>
                 <p className="text-muted-foreground mb-6">
-                  Kingwood homeowners deserve bathroom renovations that match the quality and character of their beautiful community. Whether you're updating a master bath in Kings Manor or renovating a guest bathroom in Forest Cove, BoldRemo brings decades of experience to every project.
+                  If your Kingwood bathroom still has a garden tub nobody uses or a worn fiberglass surround, you can have a room that works better every day. Whether you're updating a master bath in Kings Manor or renovating a guest bathroom in Forest Cove, BoldREMO brings over a decade of hands-on experience to every project.
                 </p>
                 <p className="text-muted-foreground mb-8">
-                  We understand the unique needs of Kingwood homes, from addressing humidity concerns to maximizing natural light in your bathroom design.
+                  We build for Kingwood conditions. Showers are properly waterproofed to handle the humidity, and tile work is planned around the soil movement that affects older foundations here, so the finished bathroom holds up.
                 </p>
                 <ul className="space-y-3">
                   {services.map((service) => (
@@ -115,19 +115,19 @@ const Kingwood = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Local Expertise</h3>
                 <p className="text-muted-foreground">
-                  We know Kingwood homes inside and out. Our team understands local building codes, HOA requirements, and the specific challenges of renovating in this beautiful community.
+                  The HOA side is off your plate. We know Kingwood homes, local building codes, and HOA requirements, and we take care of the paperwork.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Quality Materials</h3>
                 <p className="text-muted-foreground">
-                  We source premium materials that withstand Houston's humidity while delivering the quality finish Kingwood homeowners expect.
+                  A shower that stays dry starts behind the tile. We use proper waterproofing and installation materials that stand up to Houston's humidity, and plumbing is done by licensed and registered plumbers.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Transparent Pricing</h3>
                 <p className="text-muted-foreground">
-                  No surprises. We provide detailed estimates upfront and keep you informed throughout your bathroom remodeling project.
+                  No surprises. You get a detailed estimate upfront and daily updates during the job. After we finish, a 1-year workmanship warranty means we come back if our work needs fixing.
                 </p>
               </div>
             </div>

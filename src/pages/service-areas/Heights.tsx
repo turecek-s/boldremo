@@ -52,7 +52,7 @@ const Heights = () => {
                 Bathroom Remodeling in Houston Heights
               </h1>
               <p className="text-xl text-primary-foreground/90 mb-8">
-                Preserve the charm of your Heights home while upgrading to modern comfort. <BrandName /> specializes in bathroom renovations that honor the character of Houston's most beloved historic neighborhood.
+                Keep the character of your Heights home and get a bathroom that works for today. <BrandName /> remodels bathrooms in bungalows and craftsman homes, and checks the older plumbing before work starts so there are fewer surprises.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" variant="secondary">
@@ -78,10 +78,10 @@ const Heights = () => {
                   Historic Heights Bathroom Renovation Specialists
                 </h2>
                 <p className="text-muted-foreground mb-6">
-                  The Houston Heights is known for its beautiful historic homes and unique architectural character. Our team understands how to update bathrooms in these treasured properties while preserving the elements that make them special.
+                  Heights homes have character worth keeping, and bathrooms that were built for another era. We update the bathroom so it is easier to use every day, while keeping the details that make the house special.
                 </p>
                 <p className="text-muted-foreground mb-8">
-                  Whether you own a classic Victorian bungalow or a newly built home in the Heights, we deliver bathroom renovations that blend seamlessly with your home's style.
+                  Whether you own a classic Victorian bungalow or a newly built home in the Heights, one team handles the whole job, and the finished bathroom fits the style of your home.
                 </p>
                 <ul className="space-y-3">
                   {services.map((service) => (
@@ -114,19 +114,19 @@ const Heights = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Historic Home Expertise</h3>
                 <p className="text-muted-foreground">
-                  We understand the unique challenges of renovating historic Heights homes, from working with original plumbing to matching period-appropriate design elements.
+                  Fewer surprises once the walls are open. We look at the original plumbing before work starts, and licensed and registered plumbers and electricians handle that part of the job.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Design Flexibility</h3>
                 <p className="text-muted-foreground">
-                  From vintage clawfoot tubs to sleek modern fixtures, we help you create a bathroom that reflects your personal style while complementing your home.
+                  A bathroom that suits you and suits the house. From vintage clawfoot tubs to modern fixtures, we install the style you choose so it looks at home in a Heights house.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Respectful Process</h3>
                 <p className="text-muted-foreground">
-                  We treat your Heights home with the care it deserves, maintaining clean work areas and communicating clearly throughout your project.
+                  Your home is looked after while we work. We keep work areas clean, give you clear updates, and stand behind the finished job with a 1-year workmanship warranty.
                 </p>
               </div>
             </div>
@@ -141,13 +141,13 @@ const Heights = () => {
                 What Heights Bathroom Remodels Usually Look Like
               </h2>
               <p>
-                The Heights is a mix of 1920s bungalows, mid-century cottages, and new construction squeezed onto old lots, no two bathrooms we work on look alike. In original Heights homes the recurring job is opening up a tight hall bath, dealing with cast iron drains and galvanized supply lines, and fitting a usable shower into a footprint built when people bathed in tubs. In renovated or new-build Heights homes the work shifts toward design-driven master baths: zero-entry showers, freestanding tubs, large-format porcelain, and custom vanities.
+                The Heights is a mix of 1920s bungalows, mid-century cottages, and new construction squeezed onto old lots, no two bathrooms we work on look alike. In original Heights homes the recurring job is opening up a tight hall bath, dealing with cast iron drains and galvanized supply lines, and fitting a usable shower into a footprint built when people bathed in tubs. In renovated or new-build Heights homes the work shifts toward design-driven master baths: walk-in showers, freestanding tubs, large-format porcelain, and new vanities.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 What <BrandName /> Brings to the Heights
               </h3>
               <p>
-                We have experience working in old houses that aren't square, plumb, or level, and the patience to make the finished bathroom look like it is. We know which inspectors handle this part of the city, we plan demo around tight street parking and narrow side yards, and we coordinate the plumbers and electricians needed when you open a 1925 wall and find surprises.
+                You get a bathroom that looks straight and true, even when the house itself is not. We have experience working in old houses that aren't square, plumb, or level, and the patience to make the finished bathroom look like it is. We know which inspectors handle this part of the city, we plan demo around tight street parking and narrow side yards, and we coordinate the plumbers and electricians needed when you open a 1925 wall and find surprises.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How Our Pricing Works

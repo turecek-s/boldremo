@@ -51,7 +51,7 @@ const RiverOaks = () => {
                 Bathroom Remodeling in River Oaks
               </h1>
               <p className="text-xl text-primary-foreground/90 mb-8">
-                Elevate your River Oaks estate with world-class bathroom renovations. <BrandName /> brings unparalleled expertise and craftsmanship to Houston's most prestigious neighborhood.
+                A finished bathroom that matches the plan. <BrandName /> builds River Oaks bathrooms to your drawings or your designer's, with careful work in a lived-in home and clear updates along the way.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" variant="secondary">
@@ -77,10 +77,10 @@ const RiverOaks = () => {
                   River Oaks' Exclusive Bathroom Renovation Partner
                 </h2>
                 <p className="text-muted-foreground mb-6">
-                  River Oaks homes represent the pinnacle of Houston upscale living. Our bathroom renovation services match that standard with meticulous attention to detail, premium materials, and designs that complement the grandeur of your estate.
+                  You have a plan for the room, and the finished bathroom should match it. We follow the drawings exactly, keep tile lines straight and grout joints consistent, and build every shower with proper waterproofing under the tile.
                 </p>
                 <p className="text-muted-foreground mb-8">
-                  From expansive master suites to elegant guest bathrooms, we create spaces that reflect the sophistication and quality that River Oaks homeowners demand.
+                  From master suites to guest bathrooms, one team handles the job, with plumbing and electrical done by licensed and registered plumbers and electricians. You hear from us as the work moves along, so you always know where it stands.
                 </p>
                 <ul className="space-y-3">
                   {services.map((service) => (
@@ -111,21 +111,21 @@ const RiverOaks = () => {
             </h2>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="bg-card p-8 rounded-lg shadow-sm">
-                <h3 className="text-xl font-serif font-bold mb-4">Elite Craftsmanship</h3>
+                <h3 className="text-xl font-serif font-bold mb-4">Careful Craftsmanship</h3>
                 <p className="text-muted-foreground">
-                  Our master craftsmen deliver the exceptional quality that River Oaks homes require, with attention to every detail.
+                  Details that look right from across the room. Tile lines read straight, grout joints stay consistent, and hardware lands where the drawings put it.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
-                <h3 className="text-xl font-serif font-bold mb-4">Exclusive Materials</h3>
+                <h3 className="text-xl font-serif font-bold mb-4">Built to the Drawings</h3>
                 <p className="text-muted-foreground">
-                  Access to rare stones, custom fixtures, and designer elements that create truly one-of-a-kind bathrooms.
+                  The design you approved is the bathroom you get. We work with your designer, architect, or decorator and do not try to redirect the design.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Discreet Service</h3>
                 <p className="text-muted-foreground">
-                  We understand the privacy expectations of River Oaks residents and conduct our work with complete professionalism.
+                  Your home and your privacy are respected. We protect finished floors, art, and millwork, and our work is covered by a 1-year workmanship warranty, so we return if anything we installed needs attention.
                 </p>
               </div>
             </div>
@@ -174,7 +174,7 @@ const RiverOaks = () => {
               Serving River Oaks & Nearby Communities
             </h2>
             <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-8">
-              We provide elite bathroom remodeling services throughout River Oaks and Houston's most exclusive neighborhoods.
+              We remodel bathrooms throughout River Oaks and the nearby communities listed below.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {neighborhoods.map((neighborhood) => (
@@ -203,7 +203,7 @@ const RiverOaks = () => {
               Ready to Elevate Your River Oaks Bathroom?
             </h2>
             <p className="text-xl text-primary-foreground/90 max-w-2xl mx-auto mb-8">
-              Schedule a private consultation to discuss your bathroom renovation vision. We're ready to exceed your expectations.
+              Send us your drawings, or tell us what you have in mind. We will reply with a clear next step.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Button asChild size="lg" variant="secondary">

@@ -50,7 +50,7 @@ const Houston = () => {
                 Bathroom Remodeling in Houston, Texas
               </h1>
               <p className="text-xl text-primary-foreground/90 mb-8">
-                Houston's trusted bathroom renovation experts. From luxurious master suites to efficient guest baths, <BrandName /> delivers exceptional craftsmanship throughout the Greater Houston area.
+                A bathroom that stays dry in Houston humidity and is easier to use every day. <BrandName /> is one team that handles the whole remodel, from master baths to guest baths, throughout the Greater Houston area.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" variant="secondary">
@@ -76,10 +76,10 @@ const Houston = () => {
                   Houston's Premier Bathroom Remodeling Company
                 </h2>
                 <p className="text-muted-foreground mb-6">
-                  For years, Houston homeowners have trusted <BrandName /> to transform their bathrooms into beautiful, functional spaces. We understand the unique needs of Houston homes, from addressing humidity challenges to creating designs that complement the diverse architectural styles found throughout the city.
+                  Houston humidity is hard on bathrooms, so we build yours to handle it. Every shower gets proper waterproofing under the tile, and plumbing and electrical work is done by licensed and registered plumbers and electricians. You get a room that is easier to clean and easier to use, in a design that suits the style of your home.
                 </p>
                 <p className="text-muted-foreground mb-8">
-                  Whether you're in a historic Heights bungalow, a Bellaire family home, or a River Oaks estate, our team delivers quality bathroom renovations tailored to your home and lifestyle.
+                  Whether you live in a historic Heights bungalow, a Bellaire family home, or a River Oaks home, you deal with one team from start to finish. Stan is hands-on from the first measurement to the final walkthrough, so you are not managing several contractors.
                 </p>
                 <ul className="space-y-3">
                   {services.map((service) => (
@@ -145,7 +145,7 @@ const Houston = () => {
                 </div>
                 <h3 className="text-xl font-serif font-bold mb-4">Local Expertise</h3>
                 <p className="text-muted-foreground">
-                  Deep knowledge of Houston homes, building codes, and the specific challenges of renovating in our climate.
+                  A bathroom built for this climate and this city. We know Houston homes, the building codes, and what humidity does to a bathroom that is not sealed properly.
                 </p>
               </div>
               <div className="text-center">
@@ -154,7 +154,7 @@ const Houston = () => {
                 </div>
                 <h3 className="text-xl font-serif font-bold mb-4">Quality Craftsmanship</h3>
                 <p className="text-muted-foreground">
-                  Skilled craftsmen who take pride in delivering beautiful, lasting bathroom renovations.
+                  Done right the first time. Full bathroom remodels are our core work, and each job is backed by a 1-year workmanship warranty. If something we installed is not right, we come back and fix it.
                 </p>
               </div>
               <div className="text-center">
@@ -163,7 +163,7 @@ const Houston = () => {
                 </div>
                 <h3 className="text-xl font-serif font-bold mb-4">Transparent Process</h3>
                 <p className="text-muted-foreground">
-                  Clear communication, detailed estimates, and no surprises from start to finish.
+                  Less stress while the work is underway. You get clear communication, detailed estimates, and no surprises from start to finish.
                 </p>
               </div>
             </div>

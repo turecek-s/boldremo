@@ -52,7 +52,7 @@ const Bellaire = () => {
                 Bathroom Remodeling in Bellaire, Texas
               </h1>
               <p className="text-xl text-primary-foreground/90 mb-8">
-                Create the bathroom you deserve in your Bellaire home. <BrandName /> delivers sophisticated bathroom renovations with the quality and attention to detail that Bellaire homeowners expect.
+                Hall baths that are easy to clean and hold up to daily family use, and master baths that make mornings easier. <BrandName /> remodels bathrooms in Bellaire homes, with one team handling the job.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" variant="secondary">
@@ -78,10 +78,10 @@ const Bellaire = () => {
                   Bellaire's Premier Bathroom Renovation Team
                 </h2>
                 <p className="text-muted-foreground mb-6">
-                  Bellaire homes deserve exceptional craftsmanship. Our team specializes in creating spa-inspired bathrooms that add both comfort and value to your property. From elegant master suites to sophisticated powder rooms, we bring your vision to life.
+                  A Bellaire bathroom gets used hard, every day, by the whole family. We build it to keep up: tile that is easy to wipe down, proper waterproofing on every shower, and a layout that helps the morning rush go smoothly.
                 </p>
                 <p className="text-muted-foreground mb-8">
-                  We work closely with Bellaire homeowners to design bathrooms that reflect their lifestyle, using premium materials and expert installation techniques.
+                  We plan the bathroom around how your household lives. One team does the work, with plumbing and electrical handled by licensed and registered plumbers and electricians.
                 </p>
                 <ul className="space-y-3">
                   {services.map((service) => (
@@ -112,21 +112,21 @@ const Bellaire = () => {
             </h2>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="bg-card p-8 rounded-lg shadow-sm">
-                <h3 className="text-xl font-serif font-bold mb-4">Premium Focus</h3>
+                <h3 className="text-xl font-serif font-bold mb-4">Built for Family Life</h3>
                 <p className="text-muted-foreground">
-                  We specialize in quality bathroom renovations that meet the elevated standards of Bellaire homeowners.
+                  A bathroom that stands up to kids, guests, and busy mornings. Full bathroom remodels are our core work, in original ranch homes and newer two-story homes alike.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
-                <h3 className="text-xl font-serif font-bold mb-4">Premium Materials</h3>
+                <h3 className="text-xl font-serif font-bold mb-4">Done Right Behind the Tile</h3>
                 <p className="text-muted-foreground">
-                  From imported tiles to designer fixtures, we source the finest materials to create your dream bathroom.
+                  No leaks to worry about later. Every shower is properly waterproofed before tile goes on, and our workmanship carries a 1-year warranty. If something we installed fails, we return and put it right.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
-                <h3 className="text-xl font-serif font-bold mb-4">Value Enhancement</h3>
+                <h3 className="text-xl font-serif font-bold mb-4">Less Disruption at Home</h3>
                 <p className="text-muted-foreground">
-                  Our renovations are designed to maximize both your enjoyment and your home's resale value.
+                  Your family's routine stays on track. We contain dust, protect floors and stair railings, and work around the school day.
                 </p>
               </div>
             </div>
@@ -147,7 +147,7 @@ const Bellaire = () => {
                 What <BrandName /> Brings to Bellaire
               </h3>
               <p>
-                We protect floors, woodwork, and stair railings on the way to second-floor bathrooms, we keep dust contained, and we work around the school-day schedule for families who can't have a job site loud at pickup time. We're used to coordinating with the City of Bellaire's permitting process when scope requires it.
+                Your house stays livable while the bathroom is being rebuilt. We protect floors, woodwork, and stair railings on the way to second-floor bathrooms, we keep dust contained, and we work around the school-day schedule for families who can't have a job site loud at pickup time. We're used to coordinating with the City of Bellaire's permitting process when scope requires it.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How Our Pricing Works

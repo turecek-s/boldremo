@@ -52,7 +52,7 @@ const Memorial = () => {
                 Bathroom Remodeling in Memorial, Houston
               </h1>
               <p className="text-xl text-primary-foreground/90 mb-8">
-                Upscale bathroom renovations for Memorial homes, from new-builds near Memorial Park to mid-century houses tucked behind mature oaks in the Villages. <BrandName /> delivers craftsmanship that matches the neighborhood.
+                A bathroom that finally matches the rest of your Memorial home, from new-builds near Memorial Park to mid-century houses tucked behind mature oaks in the Villages. <BrandName /> checks what is behind the wall first and protects your driveway and landscaping while we work.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" variant="secondary">
@@ -78,10 +78,10 @@ const Memorial = () => {
                   Memorial's Trusted Bathroom Remodeling Experts
                 </h2>
                 <p className="text-muted-foreground mb-6">
-                  Memorial is one of Houston's most established neighborhoods, a heavily wooded stretch of large lots and winding streets between Memorial Park and the Villages. The homes range from brand new custom builds to ranch and contemporary houses put up in the 1960s through the 1980s, and that mix is exactly why no two projects here look the same.
+                  Whether your home is a brand new custom build or a ranch or contemporary house put up in the 1960s through the 1980s, you get a bathroom planned for that house. Memorial is a heavily wooded stretch of large lots and winding streets between Memorial Park and the Villages, and that mix is exactly why no two projects here look the same.
                 </p>
                 <p className="text-muted-foreground mb-8">
-                  We plan Memorial jobs around the realities of the area, narrow driveways under mature trees, tight lot access for material deliveries, and older plumbing that needs a careful look before demo starts.
+                  Your driveway, trees, and landscaping stay protected, because we plan Memorial jobs around the realities of the area: narrow driveways under mature trees, tight lot access for material deliveries, and older plumbing that needs a careful look before demo starts.
                 </p>
                 <ul className="space-y-3">
                   {services.map((service) => (
@@ -114,19 +114,19 @@ const Memorial = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Local Expertise</h3>
                 <p className="text-muted-foreground">
-                  We know Memorial and the Villages, including the permitting differences between City of Houston addresses and the incorporated village municipalities, so your project stays on schedule.
+                  Permitting is handled for you. We know Memorial and the Villages, including the permitting differences between City of Houston addresses and the incorporated village municipalities.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Quality Materials</h3>
                 <p className="text-muted-foreground">
-                  We install premium materials that hold up to Houston humidity and shaded, slow-drying lots, and we detail waterproofing properly the first time.
+                  A bathroom that holds up on a shaded, slow-drying lot. We detail the waterproofing properly the first time, and a 1-year workmanship warranty covers you in case anything we installed needs a second look.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Transparent Pricing</h3>
                 <p className="text-muted-foreground">
-                  No surprises. We provide detailed estimates upfront and keep you informed throughout your bathroom remodeling project.
+                  A proposal that matches what is behind the wall. We check drain lines, supply lines, and the subfloor before we set the scope, then keep you informed throughout the project.
                 </p>
               </div>
             </div>
