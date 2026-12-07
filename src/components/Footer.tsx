@@ -36,7 +36,7 @@ export const Footer = () => {
               </span>
             </Link>
             <p className="text-primary-foreground/90 text-sm leading-relaxed mb-6">
-              Houston's Premier Bathroom Remodeling Company. Proudly serving Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial.
+              Houston bathroom remodeling that stays dry, works better every day, and is built by one team. Serving Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial.
             </p>
             <div className="flex flex-wrap gap-3">
               {socialLinks.map((social) => (

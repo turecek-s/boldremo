@@ -23,17 +23,17 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Complete bathroom remodeling, custom showers, tile installation, vanities & full home renovations in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial.",
     bodyHtml: `
       <h1>Bathroom Remodeling Services in Houston, TX</h1>
-      <p>BoldREMO offers comprehensive bathroom remodeling and home renovation services across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial. Every project is handled by insured craftsmen, with licensed plumbers and electricians for that work, transparent pricing, and clear timelines.</p>
+      <p>Bathrooms that stay dry and are easier to use every day, built by one team. BoldREMO offers bathroom remodeling across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians.</p>
       <h2>Complete Bathroom Remodeling</h2>
-      <p>Full bathroom renovations tailored to your style and needs. From layout redesign to fixture selection, we handle every detail of your bathroom transformation.</p>
+      <p>A complete bathroom that works for your home and your daily routine. One team handles the layout, waterproofing, tile, and fixtures, so you are not coordinating the job yourself.</p>
       <h2>Tile and Flooring Installation</h2>
-      <p>Expert tile installation including subway tiles, mosaic patterns, large format tiles, porcelain, and ceramic. We deliver perfectly aligned grout lines and lasting craftsmanship.</p>
+      <p>Tile that holds up to Houston humidity, installed so water stays where it belongs. We set subway tile, mosaic patterns, large format tile, porcelain, ceramic, and bathroom floors.</p>
       <h2>Custom Showers</h2>
-      <p>Walk-in showers, frameless glass enclosures, rain shower heads, and custom tile work for a spa-like bathing experience.</p>
+      <p>A shower you enjoy using every day, built with proper waterproofing under the tile. Choose a walk-in shower, a frameless glass enclosure, and custom tile work.</p>
       <h2>Vanity and Cabinetry</h2>
-      <p>Custom vanity installation, bathroom cabinets, and storage solutions designed to maximize space and complement your style.</p>
+      <p>Storage that makes mornings easier, installed to fit the room. We install vanities and bathroom cabinets so everything has a place.</p>
       <h2>Plumbing Fixtures</h2>
-      <p>Professional installation of faucets, toilets, sinks, and all plumbing fixtures with quality craftsmanship and licensed plumbers.</p>
+      <p>Faucets, toilets, and sinks that work right and keep working. Every fixture is installed by licensed and registered plumbers.</p>
       <p>Call BoldREMO at (832) 513-5737 or email info@boldremo.com to book your bathroom consult.</p>
 
     `,
@@ -91,14 +91,14 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Browse real BoldREMO bathroom remodels in Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial. Walk-in showers, soaking tubs, and custom tile.",
     bodyHtml: `
       <h1>BoldREMO Bathroom Remodel Gallery, Houston, TX</h1>
-      <p>Explore real bathroom remodel projects completed by BoldREMO across Houston and surrounding neighborhoods. Each project showcases our craftsmanship in tile work, custom showers, vanities, and full bathroom renovations.</p>
+      <p>Real bathrooms we have finished for Houston homeowners: showers that stay dry, layouts that are easier to use, and tile work built to last. Browse BoldREMO projects across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial, including tile work, custom showers, vanities, and full bathroom renovations.</p>
       <h2>Featured Project Types</h2>
       <p>Master Bath Transformation in River Oaks featuring a glass walk-in shower with porcelain tile and freestanding tub, a $29,000 renovation.</p>
       <p>Suite Renovation in Bellaire with a chandelier, custom glass shower, and premium finishes, a $42,000 transformation.</p>
       <p>Spa-Style Retreat in River Oaks featuring a decorative tile accent wall and freestanding soaking tub, a $38,000 project.</p>
       <p>Accessible Walk-In Bath in Houston Heights with a walk-in tub, LED lighting, and porcelain tile, designed for comfort and elegance.</p>
       <h2>What Our Gallery Showcases</h2>
-      <p>Glass walk-in showers, frameless enclosures, freestanding soaking tubs, ceramic and porcelain tile work, custom vanities, modern fixtures, and complete spa-style bathroom retreats. Every photo represents a real BoldREMO project completed in the greater Houston area.</p>
+      <p>Glass walk-in showers, frameless enclosures, freestanding soaking tubs, ceramic and porcelain tile work, custom vanities, modern fixtures, and complete spa-style bathroom retreats. Every photo is a real BoldREMO project completed in the greater Houston area, and a bathroom a homeowner now uses every day. Each one is planned around the home and how it is used, with one team handling the work and proper waterproofing on every shower.</p>
       <p>Ready to transform your bathroom? Call BoldREMO at (832) 513-5737 or email info@boldremo.com.</p>
     `,
   },
@@ -109,11 +109,11 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Meet BoldREMO, Houston's trusted bathroom remodeling team. Insured, with licensed plumbers and electricians, transparent pricing, and quality craftsmanship.",
     bodyHtml: `
       <h1>About BoldREMO, Houston's Bathroom Remodeling Team</h1>
-      <p>BoldREMO is Houston's trusted partner for bathroom remodeling and home renovation. Founded by Stan, our team brings decades of combined craftsmanship experience to every project across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial.</p>
+      <p>BoldREMO builds bathrooms that feel good to use, stay dry, and get finished without you managing several contractors. Founded by Stan, our team brings over a decade of hands-on experience to full bathroom remodels across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial.</p>
       <h2>Our Values</h2>
-      <p>Quality craftsmanship on every project. Transparent pricing with no hidden costs. Insured, with licensed plumbers and electricians. Personalized designs for your unique space. Timely project completion. Customer satisfaction guarantee.</p>
+      <p>Done right the first time, with careful work on every project. No surprises, with transparent pricing and no hidden costs. Peace of mind: fully insured, with licensed and registered plumbers and electricians. A bathroom that fits your home, designed around your space. Clear updates while the work is underway. 1-year workmanship warranty.</p>
       <h2>Why Homeowners Choose BoldREMO</h2>
-      <p>We are a Houston-based contractor serving local neighborhoods with personalized service. Our team uses only premium materials from trusted suppliers, works with licensed plumbers and electricians, and provides detailed project schedules so you always know what to expect.</p>
+      <p>One team handles your job, and Stan is in your home from the first measurement to the final walkthrough. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians. Every BoldREMO job comes with a 1-year workmanship warranty. If something we installed isn't right, we come back and make it right.</p>
       <h2>Get In Touch</h2>
       <p>Call Stan and the BoldREMO team at (832) 513-5737 or email info@boldremo.com to book your bathroom consult.</p>
     `,
@@ -144,7 +144,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Contact BoldREMO for a free rough estimate or $75 in-home design consult. Call (832) 513-5737. Houston bathroom remodeling experts.",
     bodyHtml: `
       <h1>Contact BoldREMO, Book Your Houston Bathroom Consult</h1>
-      <p>Ready to transform your bathroom? Get a free rough estimate by phone or email, or book a $75 in-home design consultation with BoldREMO.</p>
+      <p>Tell us what is not working in your bathroom. We will talk through a bathroom that stays dry, is easier to use, and is built by one team. Get a free rough estimate by phone or email, or book a $75 in-home design consultation with BoldREMO.</p>
       <h2>Phone</h2>
       <p>Call us at (832) 513-5737 Monday through Friday, 8:00 AM to 6:00 PM.</p>
       <h2>Email</h2>
@@ -277,9 +277,9 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Refer your clients to BoldREMO. Earn referral fees, give clients trade-priority scheduling, and partner with Houston's trusted bathroom remodeler.",
     bodyHtml: `
       <h1>For Realtors, Interior Designers &amp; Architects</h1>
-      <p>BoldREMO partners with Houston's top realtors, interior designers, and architects across Heights, Bellaire, River Oaks, Kingwood, and Memorial. Refer your clients with confidence.</p>
+      <p>Your clients get a bathroom done right, with one team and clear updates along the way. That protects your reputation. BoldREMO partners with Houston realtors, interior designers, and architects across Heights, Bellaire, River Oaks, Kingwood, and Memorial.</p>
       <h2>Why partner with BoldREMO</h2>
-      <p>Generous referral fees on every closed project. Trade-priority scheduling for your clients. Professional after photos for your listings and portfolio. White-glove client experience that protects your reputation.</p>
+      <p>Generous referral fees on every closed project. Trade-priority scheduling for your clients. Professional after photos for your listings and portfolio. A client experience that protects your reputation: one team, transparent pricing, clean job sites, and clear updates while the work is underway.</p>
       <h2>How partnership works</h2>
       <p>1. Apply through our partnership form. 2. Quick 15-minute intro call to align on referral terms. 3. Start referring clients and earning fees on closed projects.</p>
       <h2>Co-marketing benefits</h2>

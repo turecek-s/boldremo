@@ -30,25 +30,25 @@ const benefits = [
     icon: HandCoins,
     title: "Generous referral fees",
     description:
-      "We pay a meaningful referral fee on every closed project, paid promptly after project completion.",
+      "You earn on every referral that becomes a project. We pay a meaningful referral fee on every closed project, paid promptly after project completion.",
   },
   {
     icon: Calendar,
     title: "Trade-priority scheduling",
     description:
-      "Your clients move to the front of the consult queue. Initial designs within 5 business days.",
+      "Your clients are not left waiting. They move to the front of the consult queue, with initial designs within 5 business days.",
   },
   {
     icon: Camera,
     title: "Professional after photos",
     description:
-      "Use our project photography in your own listings, portfolio, and social, fully credited.",
+      "Show the finished result to your own audience. Use our project photography in your listings, portfolio, and social, fully credited.",
   },
   {
     icon: Users,
-    title: "White-glove client experience",
+    title: "A client experience that protects your reputation",
     description:
-      "Your reputation is on the line when you refer us. Transparent pricing, clean job sites, on-time delivery.",
+      "Your reputation is on the line when you refer us. Your clients get one team, transparent pricing, clean job sites, and clear updates while the work is underway.",
   },
 ];
 
@@ -61,12 +61,12 @@ const steps = [
   {
     n: "2",
     title: "Quick intro call",
-    desc: "15-minute video or coffee, we cover referral terms, communication, and what makes a great fit.",
+    desc: "A 15-minute video call or coffee. We cover referral terms, communication, and what makes a great fit.",
   },
   {
     n: "3",
     title: "Start referring",
-    desc: "We give you a one-pager + referral link to share with clients. You earn on every closed project.",
+    desc: "You get a one-pager and a referral link to share with clients. You earn on every closed project.",
   },
 ];
 
@@ -158,9 +158,9 @@ const RealtorsDesigners = () => {
               Partner with Houston's Trusted Bathroom Remodeler
             </h1>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              Refer your clients to BoldREMO with confidence. Earn referral fees, give
-              clients trade-priority scheduling, and work with a team that protects your
-              reputation on every project.
+              Your clients get a bathroom done right, with one team and clear updates
+              along the way. That protects your reputation. You earn referral fees, and
+              your clients get trade-priority scheduling.
             </p>
             <Button asChild size="lg">
               <a href="#apply">
@@ -178,8 +178,8 @@ const RealtorsDesigners = () => {
                 Why partner with BoldREMO
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
-                Built for top realtors and designers serving Houston, Heights, Bellaire,
-                River Oaks, Kingwood, and Memorial.
+                For realtors and designers who want referrals they do not have to worry
+                about, serving Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">

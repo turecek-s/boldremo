@@ -11,27 +11,27 @@ const services = [
   {
     icon: Bath,
     title: "Complete Bathroom Remodeling",
-    description: "Full bathroom renovations tailored to your style and needs. From layout redesign to fixture selection, we handle every detail.",
+    description: "A complete bathroom that works for your home and your daily routine. One team handles the layout, waterproofing, tile, and fixtures, so you are not coordinating the job yourself.",
   },
   {
     icon: Grid3X3,
     title: "Tile & Flooring Installation",
-    description: "Expert tile installation including subway tiles, mosaic patterns, large format tiles, and custom flooring solutions.",
+    description: "Tile that holds up to Houston humidity, installed so water stays where it belongs. We set subway tile, mosaic patterns, large format tile, and bathroom floors.",
   },
   {
     icon: Droplets,
     title: "Custom Showers",
-    description: "Walk-in showers, frameless glass enclosures, rain shower heads, and custom tile work for a spa-like experience.",
+    description: "A shower you enjoy using every day, built with proper waterproofing under the tile. Choose a walk-in shower, a frameless glass enclosure, and custom tile work.",
   },
   {
     icon: Paintbrush,
     title: "Vanity & Cabinetry",
-    description: "Custom vanity installation, bathroom cabinets, and storage solutions to maximize your space and style.",
+    description: "Storage that makes mornings easier, installed to fit the room. We install vanities and bathroom cabinets so everything has a place.",
   },
   {
     icon: Wrench,
     title: "Plumbing Fixtures",
-    description: "Professional installation of faucets, toilets, sinks, and all plumbing fixtures with quality craftsmanship.",
+    description: "Faucets, toilets, and sinks that work right and keep working. Every fixture is installed by licensed and registered plumbers.",
   },
 
 ];
@@ -49,7 +49,7 @@ const Services = () => {
               Our Services
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              <AreaLinkedText text="Bathroom remodeling in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial." />
+              <AreaLinkedText text="Bathrooms that stay dry and are easier to use every day, built by one team. Bathroom remodeling in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial." />
             </p>
           </div>
         </section>
@@ -108,10 +108,10 @@ const Services = () => {
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">How a Bathroom Project Works</h2>
               <ul className="space-y-4 text-muted-foreground leading-relaxed list-disc pl-5">
-                <li><strong className="text-foreground">Rough estimate.</strong> Tell us about your bathroom by phone, email or with our cost calculator and we will give you a free rough price range.</li>
-                <li><strong className="text-foreground">Design consultation.</strong> We visit your home, measure the space and talk through layout, tile and fixtures. The consultation fee is credited toward your project if you move forward with us.</li>
-                <li><strong className="text-foreground">Final price.</strong> Exact pricing is set after the consultation, once we have seen your space and agreed on the scope.</li>
-                <li><strong className="text-foreground">Build.</strong> We handle demolition, plumbing, waterproofing, tile, and the vanity and fixture installation.</li>
+                <li><strong className="text-foreground">Rough estimate.</strong> Know roughly where you stand before anyone visits. Tell us about your bathroom by phone, email or with our cost calculator and we will give you a free rough price range.</li>
+                <li><strong className="text-foreground">Design consultation.</strong> Get a plan that fits your home and how you use the room. We visit, measure the space and talk through layout, tile and fixtures. The consultation fee is credited toward your project if you move forward with us.</li>
+                <li><strong className="text-foreground">Final price.</strong> No guesswork. Exact pricing is set after the consultation, once we have seen your space and agreed on the scope.</li>
+                <li><strong className="text-foreground">Build.</strong> One team handles it all, so you are not managing several contractors. We take care of demolition, plumbing, waterproofing, tile, and the vanity and fixture installation.</li>
               </ul>
             </div>
           </div>
@@ -129,8 +129,8 @@ const Services = () => {
           <div className="container-custom">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">Popular Bathroom Projects</h2>
-              <p className="text-muted-foreground leading-relaxed mb-4">Tub to shower conversions are one of our most requested projects. See how the conversion works and what it costs on our <Link to="/tub-to-shower-conversion-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">tub to shower conversion page</Link>.</p>
-              <p className="text-muted-foreground leading-relaxed mb-4">Walk-in tubs and aging-in-place bathrooms need extra care with floor leveling, waterproofing and door seal testing. Read <Link to="/blog/walk-in-tub-installation-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">what goes into a walk-in tub installation</Link>.</p>
+              <p className="text-muted-foreground leading-relaxed mb-4">A tub to shower conversion gives you a shower that is easier to step into and easier to clean. It is one of our most requested projects. See how the conversion works and what it costs on our <Link to="/tub-to-shower-conversion-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">tub to shower conversion page</Link>.</p>
+              <p className="text-muted-foreground leading-relaxed mb-4">Walk-in tubs and aging-in-place bathrooms make bathing safer at home. They need extra care with floor leveling, waterproofing and door seal testing. Read <Link to="/blog/walk-in-tub-installation-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">what goes into a walk-in tub installation</Link>.</p>
               <p className="text-muted-foreground leading-relaxed"><AreaLinkedText text="We serve Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial." /></p>
 
             </div>

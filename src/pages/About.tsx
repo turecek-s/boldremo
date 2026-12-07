@@ -9,12 +9,12 @@ import boldremo9 from "@/assets/boldremo-9.webp";
 import stanHeadshot from "@/assets/stan-headshot.webp";
 
 const values = [
-  "Quality craftsmanship on every project",
-  "Transparent pricing with no hidden costs",
-  "Insured, with licensed plumbers and electricians",
-  "Personalized designs for your unique space",
-  "Timely project completion",
-  "Customer satisfaction guarantee",
+  "Done right the first time, with careful work on every project",
+  "No surprises, with transparent pricing and no hidden costs",
+  "Peace of mind: fully insured, with licensed and registered plumbers and electricians",
+  "A bathroom that fits your home, designed around your space",
+  "Clear updates while the work is underway",
+  "1-year workmanship warranty",
 ];
 
 const About = () => {
@@ -31,7 +31,7 @@ const About = () => {
               About <BrandName />
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Houston's trusted partner for bathroom remodeling and home renovation.
+              Bathrooms that stay dry and work better every day, built by one Houston team.
             </p>
           </div>
         </section>
@@ -42,18 +42,18 @@ const About = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
                 <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-foreground mb-6">
-                  Your Vision, Our Expertise
+                  A Bathroom Done Right, by One Team
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  At <BrandName />, we believe that your bathroom should be more than just a functional space. It should be a sanctuary that reflects your personal style and meets your unique needs.
+                  At <BrandName />, we build bathrooms that feel good to use, stay dry, and get finished without you managing several contractors. One team handles the job, and Stan is in your home from the first measurement to the final walkthrough.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  Serving Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial, our team of skilled craftsmen brings years of experience in bathroom remodeling, tile installation, and home renovation. We're committed to transforming your vision into reality with precision, care, and attention to detail.
+                  You are covered along the way. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians. Every BoldREMO job comes with a 1-year workmanship warranty. If something we installed isn't right, we come back and make it right. Full bathroom remodels in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial are the core of our work.
                 </p>
                 <ul className="space-y-3">
                   {values.map((value) => (
-                    <li key={value} className="flex items-center gap-3">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                    <li key={value} className="flex items-start gap-3">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
                       <span className="text-foreground">{value}</span>
                     </li>
                   ))}

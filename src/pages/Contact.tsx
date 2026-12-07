@@ -123,7 +123,7 @@ const Contact = () => {
               Book Your Bathroom Consult
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Get a free rough estimate by phone or email, or book a $75 in-person design consultation (credited toward your project).
+              Tell us what is not working in your bathroom. We will talk through a bathroom that stays dry, is easier to use, and is built by one team. Get a free rough estimate by phone or email, or book a $75 in-person design consultation (credited toward your project).
             </p>
           </div>
         </section>
@@ -138,10 +138,10 @@ const Contact = () => {
                   Get In Touch
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong>Free Rough Estimates:</strong> Call or email us for a quick estimate on straightforward projects.
+                  <strong>Free Rough Estimates:</strong> Know roughly where you stand before anyone visits. Call or email us for a quick estimate on straightforward projects.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  <strong>$75 Design Consultation:</strong> Book an in-person visit where we assess your space, discuss your vision, and create a personalized plan. This fee is credited toward your project if you move forward with us.
+                  <strong>$75 Design Consultation:</strong> Leave with a clear plan for your bathroom. Book an in-person visit where we assess your space, talk through what you want, and create a personalized plan. This fee is credited toward your project if you move forward with us.
                 </p>
 
                 <div className="space-y-6">
