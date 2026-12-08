@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "How do payments work?",
     answer:
-      "We bill as the work gets done, so you only pay for finished work. A deposit starts the job. After that we bill at the end of each week for the milestones completed. Materials we buy for your project are billed when we buy them. Small jobs get one bill when the work is done. Your proposal shows the full payment plan up front, so there are no surprises.",
+      "We bill as the work gets done. A deposit starts the job. After that we bill at the end of each week for the milestones completed. Materials we buy for your project are billed when we buy them. Small jobs get one bill when the work is done. Your proposal shows the full payment plan up front, so there are no surprises.",
   },
   {
     question: "What areas of Houston do you serve?",
