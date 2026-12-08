@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "How do payments work?",
     answer:
-      "We require a deposit to secure your project date and order materials. Progress payments are tied to project milestones, with final payment due upon completion. We provide a detailed payment schedule in your proposal so there are no surprises. We accept checks, credit cards, and financing options for qualified buyers.",
+      "We bill as the work gets done, so you only pay for finished work. A deposit starts the job. After that we bill at the end of each week for the milestones completed. Materials we buy for your project are billed when we buy them. Small jobs get one bill when the work is done. Your proposal shows the full payment plan up front, so there are no surprises.",
   },
   {
     question: "What areas of Houston do you serve?",
