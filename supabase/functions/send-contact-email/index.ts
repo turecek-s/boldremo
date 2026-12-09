@@ -2,6 +2,8 @@ import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
 import { z } from "https://deno.land/x/zod@v3.22.4/mod.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { SMTPClient } from "https://deno.land/x/denomailer@1.6.0/mod.ts";
+import { classifySubmission } from "./lead-sorter.ts";
+import { processSubmission, type CrmLead, type OutgoingEmail } from "./process-submission.ts";
 
 const GMAIL_USER = Deno.env.get("GMAIL_USER");
 const GMAIL_APP_PASSWORD = Deno.env.get("GMAIL_APP_PASSWORD");
@@ -61,23 +63,8 @@ function isHoneypotFilled(data: Record<string, unknown>): boolean {
   return typeof honeypotValue === 'string' && honeypotValue.trim().length > 0;
 }
 
-// HTML escape function to prevent XSS in email templates
-function escapeHtml(text: string): string {
-  if (!text) return '';
-  return text
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#039;');
-}
-
-
 // Forward a copy of the lead to the CRM. Never throws; never logs token or personal data.
-async function forwardToCrm(lead: {
-  firstName: string; lastName: string; email: string; phone: string;
-  message: string; smsConsent: boolean; formType: string; details: string;
-}): Promise<void> {
+async function forwardToCrm(lead: CrmLead): Promise<void> {
   const token = Deno.env.get("CRM_WEB_LEAD_TOKEN");
   if (!token) return;
   try {
@@ -94,9 +81,31 @@ async function forwardToCrm(lead: {
   }
 }
 
-function splitName(name: string): { firstName: string; lastName: string } {
-  const parts = name.trim().split(/\s+/);
-  return { firstName: parts[0] ?? "", lastName: parts.slice(1).join(" ") };
+// One Gmail SMTP connection per message, so one failed email never blocks another.
+async function sendEmail(mail: OutgoingEmail): Promise<void> {
+  const client = new SMTPClient({
+    connection: {
+      hostname: "smtp.gmail.com",
+      port: 465,
+      tls: true,
+      auth: {
+        username: GMAIL_USER!,
+        password: GMAIL_APP_PASSWORD!,
+      },
+    },
+  });
+  try {
+    await client.send({
+      from: mail.from,
+      to: mail.to,
+      ...(mail.replyTo ? { replyTo: mail.replyTo } : {}),
+      subject: mail.subject,
+      content: mail.text ?? "auto",
+      html: mail.html,
+    });
+  } finally {
+    await client.close();
+  }
 }
 
 const handler = async (req: Request): Promise<Response> => {
@@ -163,85 +172,31 @@ const handler = async (req: Request): Promise<Response> => {
       timing ? `Timing: ${timing}` : "",
       designIdea ? `Design idea: ${designIdea}` : "",
     ].filter((line) => line.length > 0);
-    const details = detailLines.join(" | ");
-    const savedMessage = detailLines.length > 0 ? `${message}\n\n${detailLines.join("\n")}` : message;
-    console.log("Processing validated contact form for:", email);
+    console.log("Processing validated contact form");
 
-    // Save to database
     const supabase = createClient(SUPABASE_URL!, SUPABASE_SERVICE_ROLE_KEY!);
-    
-    const { error: dbError } = await supabase
-      .from('contact_submissions')
-      .insert({
-        first_name: firstName,
-        last_name: lastName,
-        email: email,
-        phone: phone,
-        message: savedMessage,
-        sms_consent: smsConsent,
-      });
 
-    if (dbError) {
-      console.error("Database insert error:", dbError);
-      // Continue with email even if DB fails
-    } else {
-      console.log("Submission saved to database");
-    }
-
-    await forwardToCrm({
-      firstName, lastName, email, phone: phone ?? "", message, smsConsent: smsConsent ?? false,
-      formType: rawData?.formType === "partnership" ? "partnership" : "contact",
-      details,
-    });
-
-    // Escape all user inputs to prevent XSS in email
-    const safeFirstName = escapeHtml(firstName);
-    const safeLastName = escapeHtml(lastName);
-    const safeEmail = escapeHtml(email);
-    const safePhone = escapeHtml(phone);
-    const safeMessage = escapeHtml(message);
-    const safeDetailsHtml = detailLines.map((line) => `<p>${escapeHtml(line)}</p>`).join("");
-
-    // Send notification email via Gmail SMTP
-    try {
-      const client = new SMTPClient({
-        connection: {
-          hostname: "smtp.gmail.com",
-          port: 465,
-          tls: true,
-          auth: {
-            username: GMAIL_USER!,
-            password: GMAIL_APP_PASSWORD!,
-          },
+    // Sort into lead, vendor or spam, save, then forward and email as the category allows.
+    const result = await processSubmission(
+      {
+        firstName, lastName, email, phone: phone ?? "", message, smsConsent: smsConsent ?? false,
+        formType: rawData?.formType === "partnership" ? "partnership" : "contact",
+        detailLines,
+      },
+      {
+        classify: (input) => classifySubmission(input),
+        saveSubmission: async (row) => {
+          const { error } = await supabase.from("contact_submissions").insert(row);
+          return { error: error ? `${error.code ?? "no code"} ${error.message}` : null };
         },
-      });
+        forwardToCrm,
+        sendEmail,
+        gmailUser: GMAIL_USER!,
+      },
+    );
+    console.log(`Submission sorted as ${result.category} by ${result.method}`);
 
-      await client.send({
-        from: GMAIL_USER!,
-        to: GMAIL_USER!,
-        subject: `New Contact Form Submission from ${safeFirstName} ${safeLastName}`,
-        content: "auto",
-        html: `
-          <h2>New Contact Form Submission</h2>
-          <p><strong>Name:</strong> ${safeFirstName} ${safeLastName}</p>
-          <p><strong>Email:</strong> ${safeEmail}</p>
-          <p><strong>Phone:</strong> ${safePhone}</p>
-          <p><strong>SMS Consent:</strong> ${smsConsent ? "Yes" : "No"}</p>
-          ${safeDetailsHtml}
-          <h3>Message:</h3>
-          <p>${safeMessage}</p>
-          <hr>
-          <p style="color: #666; font-size: 12px;">Submitted at: ${new Date().toLocaleString()}</p>
-        `,
-      });
-
-      await client.close();
-      console.log("Email sent successfully via Gmail SMTP");
-    } catch (emailError) {
-      console.error("Gmail SMTP error:", emailError);
-      // Don't throw - submission was saved to DB
-    }
-
+    // Same answer for every category, so a sender cannot tell how the message was sorted.
     return new Response(JSON.stringify({ success: true }), {
       status: 200,
       headers: {

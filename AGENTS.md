@@ -6,3 +6,6 @@
 - Bundle homepage comparison photos as static WebP imports because the asset proxy has failed image loading in browser checks.- Set per-route title, description, canonical and OG tags in each route's head() via seoHead() reading ROUTE_SEO, so crawlers get them in server-rendered HTML; never reintroduce react-helmet or hidden fallback copy.
 - Keep public URLs in trailing-slash form (router trailingSlash "always"; router-compat useLocation strips it for comparisons) because canonicals, the sitemap and indexed pages use it.
 - Apply permanent page redirects in the server entry: retired shower URLs go directly to Services, and only same-origin GET/HEAD slash-normalization redirects become 301, leaving other responses untouched.
+
+- Keep contact form sorting in send-contact-email as three files: lead-sorter.ts (rules, AI step, fallback; no remote imports), lead-sorter-ai.ts (the only Gateway call) and process-submission.ts (save, CRM, emails through injected deps), so every path is testable with mocks; the sorter must return lead on any AI doubt or failure.
+- Run edge function tests with `DENO_NO_PACKAGE_JSON=1 deno test --no-lock supabase/functions/send-contact-email/` because Deno otherwise resolves npm imports through the web app's package.json; `scripts/test-spam-cleanup.sh` checks the spam cleanup and only runs against a local draft backend.

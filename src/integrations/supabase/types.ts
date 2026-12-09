@@ -7,11 +7,6 @@ export type Json =
   | Json[]
 
 export type Database = {
-  // Allows to automatically instantiate createClient with right options
-  // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
-  __InternalSupabase: {
-    PostgrestVersion: "14.1"
-  }
   public: {
     Tables: {
       calculator_leads: {
@@ -46,6 +41,9 @@ export type Database = {
       }
       contact_submissions: {
         Row: {
+          category: string | null
+          category_method: string | null
+          category_reason: string | null
           created_at: string
           email: string
           first_name: string
@@ -57,6 +55,9 @@ export type Database = {
           sms_consent: boolean
         }
         Insert: {
+          category?: string | null
+          category_method?: string | null
+          category_reason?: string | null
           created_at?: string
           email: string
           first_name: string
@@ -68,6 +69,9 @@ export type Database = {
           sms_consent?: boolean
         }
         Update: {
+          category?: string | null
+          category_method?: string | null
+          category_reason?: string | null
           created_at?: string
           email?: string
           first_name?: string
@@ -124,6 +128,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      delete_old_spam_contact_submissions: { Args: never; Returns: number }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
@@ -265,3 +270,4 @@ export const Constants = {
     },
   },
 } as const
+
