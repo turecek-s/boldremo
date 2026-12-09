@@ -7,6 +7,11 @@ export type Json =
   | Json[]
 
 export type Database = {
+  // Allows to automatically instantiate createClient with right options
+  // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
+  __InternalSupabase: {
+    PostgrestVersion: "14.1"
+  }
   public: {
     Tables: {
       calculator_leads: {
@@ -15,16 +20,17 @@ export type Database = {
           email: string
           high_estimate: number
           id: string
-          inputs: Json
+          inputs: NonNullable<Json>
           low_estimate: number
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
           high_estimate: number
           id?: string
-          inputs: Json
+          inputs: NonNullable<Json>
           low_estimate: number
           name: string
         }
@@ -33,7 +39,7 @@ export type Database = {
           email?: string
           high_estimate?: number
           id?: string
-          inputs?: Json
+          inputs?: NonNullable<Json>
           low_estimate?: number
           name?: string
         }
@@ -54,6 +60,7 @@ export type Database = {
           phone: string
           sms_consent: boolean
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           category_method?: string | null
@@ -91,6 +98,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -111,6 +119,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -128,7 +137,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      delete_old_spam_contact_submissions: { Args: never; Returns: number }
+      delete_old_spam_contact_submissions: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
@@ -270,4 +282,3 @@ export const Constants = {
     },
   },
 } as const
-
