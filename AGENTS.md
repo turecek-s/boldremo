@@ -9,5 +9,3 @@
 
 - Keep contact form sorting in send-contact-email as three files: lead-sorter.ts (rules, AI step, fallback; no remote imports), lead-sorter-ai.ts (the only Gateway call) and process-submission.ts (save, CRM, emails through injected deps), so every path is testable with mocks; the sorter must return lead on any AI doubt or failure.
 - Run edge function tests with `DENO_NO_PACKAGE_JSON=1 deno test --no-lock supabase/functions/send-contact-email/` because Deno otherwise resolves npm imports through the web app's package.json; `scripts/test-spam-cleanup.sh` checks the spam cleanup and only runs against a local draft backend.
-
-- Keep AreasWeServe synchronous and directly rendered outside lazy-loading wrappers so area links are present in the initial server-rendered HTML.
