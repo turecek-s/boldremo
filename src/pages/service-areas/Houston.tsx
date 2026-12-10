@@ -180,7 +180,7 @@ const Houston = () => {
             </h2>
             <ol className="list-decimal pl-6 space-y-3 text-muted-foreground">
               <li>Free rough estimate: call, text or email for ballpark costs. No home visit needed.</li>
-              <li>$75 design consult: Stan visits your home to measure and talk through the scope. The fee is credited toward your project.</li>
+              <li>In-home design consult: Stan visits your home to measure and talk through the scope. The fee is credited toward your project.</li>
               <li>Written proposal: itemized costs, material selections and a clear timeline before any work starts.</li>
             </ol>
             <p className="text-muted-foreground mt-6">
