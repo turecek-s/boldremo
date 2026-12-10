@@ -16,3 +16,9 @@
 ## Open items
 - [ ] Homepage feels visually overwhelming overall per owner feedback (Oct 2026) — revisit layout/hierarchy/spacing holistically in a future session, not urgent.
 - [ ] Restore live review availability (blocked: Google Places project billing is disabled).
+
+## Current SEO updates
+- [x] Update Memorial and Houston metadata and Houston content.
+- [x] Add server-rendered area links to the homepage and five neighborhood pages.
+- [x] Update only the specified sitemap dates and Instagram URL.
+- [x] Verify HTML, appearance, scope and typecheck.

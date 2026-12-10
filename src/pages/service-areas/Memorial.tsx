@@ -7,6 +7,7 @@ import { BrandName } from "@/components/BrandName";
 import { Phone, MapPin, CheckCircle2, ArrowRight } from "lucide-react";
 import serviceBathroom from "@/assets/service-bathroom.jpg";
 import { RelatedPages } from "@/components/RelatedPages";
+import { AreasWeServe } from "@/components/AreasWeServe";
 const relatedLinks = [
   { label: "Tub to shower conversion", to: "/tub-to-shower-conversion-houston/" },
   { label: "Bathroom remodel cost guide", to: "/bathroom-remodel-cost-houston/" },
@@ -199,6 +200,8 @@ const Memorial = () => {
             <RelatedPages links={relatedLinks} />
           </div>
         </section>
+
+        <AreasWeServe exclude="/service-areas/memorial" />
 
         {/* CTA Section */}
         <section className="section-padding bg-primary text-primary-foreground">

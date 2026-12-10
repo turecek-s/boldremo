@@ -159,7 +159,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     path: "/service-areas/houston",
     title: "Bathroom Remodeling Houston TX | BoldREMO",
     description:
-      "Houston's premier bathroom remodeling company. BoldREMO transforms outdated bathrooms into stunning spaces. Serving all Houston neighborhoods. Call (832) 513-5737.",
+      "Bathroom remodeling across Houston by one insured team. Every shower waterproofed, 1-year workmanship warranty. Free rough estimate by phone or text.",
     bodyHtml: `
       <h1>Bathroom Remodeling in Houston, TX</h1>
       <p>A bathroom that stays dry in Houston humidity and is easier to use every day. BoldREMO is one team that handles the whole remodel across Houston neighborhoods including Heights, Bellaire, River Oaks, Kingwood, Memorial, West University, and Montrose. Every shower gets proper waterproofing, plumbing and electrical work is done by licensed and registered plumbers and electricians, and each job is backed by a 1-year workmanship warranty.</p>
@@ -302,9 +302,9 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
   },
   "/service-areas/memorial": {
     path: "/service-areas/memorial",
-    title: "Quality Bathroom Remodels in Memorial, Houston | BoldREMO",
+    title: "Bathroom Remodeling Memorial TX: Showers & Tubs | BoldREMO",
     description:
-      "Bathroom remodeling in Memorial, Houston by BoldREMO. Quality work for older homes and newer builds. Free rough estimates by phone, email, or text.",
+      "Memorial bathroom remodeling and renovation: showers, tubs and full baths by one insured team. 1-year warranty. Free rough estimate by phone or text.",
     bodyHtml: `
       <h1>Bathroom Remodeling in Memorial, Houston</h1>
       <p>A bathroom that finally matches the rest of your Memorial home, with a proposal that reflects what is behind the wall. BoldREMO remodels bathrooms across Memorial, a heavily wooded area of large lots near Memorial Park and the Villages, with a mix of new-builds and older homes from the 1960s through the 1980s that are ready for bathroom updates.</p>

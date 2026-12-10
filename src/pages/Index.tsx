@@ -3,6 +3,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { HeroSection } from "@/components/HeroSection";
 import { FounderCredibility } from "@/components/FounderCredibility";
+import { AreasWeServe } from "@/components/AreasWeServe";
 import LocalBusinessSchema from "@/components/LocalBusinessSchema";
 
 // Lazy load below-the-fold sections to reduce initial JS
@@ -83,6 +84,7 @@ const Index = () => {
             <FAQSection />
           </Suspense>
         </LazySection>
+        <AreasWeServe />
         <LazySection>
           <Suspense fallback={<SectionFallback />}>
             <CTASection />

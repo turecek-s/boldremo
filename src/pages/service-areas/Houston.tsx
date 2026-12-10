@@ -26,11 +26,11 @@ const Houston = () => {
   ];
 
   const serviceAreas = [
-    { name: "Houston Heights", link: "/service-areas/heights" },
-    { name: "Bellaire", link: "/service-areas/bellaire" },
-    { name: "River Oaks", link: "/service-areas/river-oaks" },
-    { name: "Kingwood", link: "/service-areas/kingwood" },
-    { name: "Memorial", link: "/service-areas/memorial" },
+    { name: "Houston Heights", link: "/service-areas/heights", description: "1920s bungalows and newer builds" },
+    { name: "Bellaire", link: "/service-areas/bellaire", description: "Original ranch homes and newer two-stories" },
+    { name: "River Oaks", link: "/service-areas/river-oaks", description: "Built to your designer's drawings" },
+    { name: "Kingwood", link: "/service-areas/kingwood", description: "Garden tubs out, walk-in showers in" },
+    { name: "Memorial", link: "/service-areas/memorial", description: "Showers, tubs and full renovations" },
   ];
 
   return (
@@ -123,6 +123,7 @@ const Houston = () => {
                   <h3 className="text-lg font-serif font-bold mb-2 group-hover:text-primary transition-colors">
                     {area.name}
                   </h3>
+                  <p className="text-sm text-muted-foreground mb-3">{area.description}</p>
                   <span className="text-sm text-muted-foreground flex items-center justify-center gap-1">
                     Learn More
                     <ArrowRight className="h-4 w-4" />
@@ -171,6 +172,25 @@ const Houston = () => {
           </div>
         </section>
 
+
+        <section className="section-padding bg-muted">
+          <div className="container-custom">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6">
+              How a Houston bathroom remodel starts
+            </h2>
+            <ol className="list-decimal pl-6 space-y-3 text-muted-foreground">
+              <li>Free rough estimate: call, text or email for ballpark costs. No home visit needed.</li>
+              <li>$75 design consult: Stan visits your home to measure and talk through the scope. The fee is credited toward your project.</li>
+              <li>Written proposal: itemized costs, material selections and a clear timeline before any work starts.</li>
+            </ol>
+            <p className="text-muted-foreground mt-6">
+              Looking for something specific? See all of our{" "}
+              <Link to="/services" className="text-primary underline underline-offset-2 hover:text-primary/80">
+                bathroom remodeling services
+              </Link>.
+            </p>
+          </div>
+        </section>
 
         <section className="pb-16 bg-background">
           <div className="container-custom max-w-3xl">
