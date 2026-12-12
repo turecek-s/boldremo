@@ -35,6 +35,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>Plumbing Fixtures</h2>
       <p>Faucets, toilets, and sinks that work right and keep working. Every fixture is installed by licensed and registered plumbers.</p>
       <p>Call BoldREMO at (832) 513-5737 or email info@boldremo.com to book your bathroom consult.</p>
+      <p>Full master bath remodels from $30,000. Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.</p>
 
     `,
   },
@@ -49,11 +50,13 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>How BoldREMO Pricing Works</h2>
       <p>BoldREMO charges for labor and installation materials, waterproofing, GoBoard, thinset, grout, shower glass, and everything needed to do the job right. You purchase your own finish materials, tile, toilet, vanity, faucets, fixtures, mirror, and hardware.</p>
       <h2>What You Pay BoldREMO</h2>
-      <p>Full master bath remodels from $30,000. Spa-style master bath $35,000 and up.</p>
+      <p>Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays. Full master bath remodels from $30,000. Spa-style master bath $35,000 and up.</p>
+      <p>Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
       <h2>What You Budget for Finish Materials</h2>
       <p>Smaller bathroom $2,000 to $6,000. Master bathroom $5,000 to $20,000+. Material costs vary significantly based on where you shop.</p>
       <h2>Total All-In Investment</h2>
-      <p>Full master bath remodels from $30,000. Spa-style master bath $50,000 and up.</p>
+      <p>Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays. Full master bath remodels from $30,000. Spa-style master bath $50,000 and up.</p>
+      <p>Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
       <h2>What Drives Cost Up</h2>
       <p>Layout changes, larger tile formats, custom shower details, heated floors, quality stone, and bathroom size.</p>
       <h2>A Few Things People Ask</h2>

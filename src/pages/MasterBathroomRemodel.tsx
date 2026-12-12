@@ -72,6 +72,22 @@ const jsonLd = {
         },
       },
     },
+    {
+      "@type": "Service",
+      name: "Guest & Hall Bath Remodel",
+      serviceType: "Guest and hall bathroom remodeling",
+      areaServed: "Houston, TX",
+      provider: { "@id": "https://www.boldremo.com/#organization" },
+      offers: {
+        "@type": "Offer",
+        priceCurrency: "USD",
+        priceSpecification: {
+          "@type": "PriceSpecification",
+          minPrice: 15000,
+          priceCurrency: "USD",
+        },
+      },
+    },
   ],
 };
 

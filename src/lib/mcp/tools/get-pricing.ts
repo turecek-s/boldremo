@@ -13,6 +13,12 @@ const tiers = [
     description: "Heated floors, premium finishes, custom showers",
     features: ["Heated flooring", "Frameless glass shower", "Premium materials", "Smart home features"],
   },
+  {
+    title: "Guest & Hall Bath Remodel",
+    priceRange: "from $15,000",
+    description: "Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.",
+    features: [],
+  },
 ];
 
 export default defineTool({

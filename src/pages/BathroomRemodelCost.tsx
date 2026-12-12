@@ -88,11 +88,13 @@ const BathroomRemodelCost = () => {
                 What You Pay BoldREMO, Labor and Installation Materials
               </h2>
               <div className="space-y-3 text-muted-foreground leading-relaxed">
+                <p>Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.</p>
                 <p>Full master bath remodels from $30,000.</p>
                 <p>
                   <strong className="text-foreground">Spa-style master bath</strong> with premium
                   finishes, heated floors, and custom details: $35,000 and up.
                 </p>
+                <p>Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
               </div>
             </article>
 
@@ -122,6 +124,7 @@ const BathroomRemodelCost = () => {
                 Total All-In Investment
               </h2>
               <div className="space-y-3 text-muted-foreground leading-relaxed">
+                <p>Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.</p>
                 <p>Full master bath remodels from $30,000.</p>
                 <p>
                   <strong className="text-foreground">Spa-style master bath:</strong> $50,000 and up.
@@ -129,6 +132,7 @@ const BathroomRemodelCost = () => {
                 <p>
                   These are realistic ranges based on completed BoldREMO projects in Houston.
                 </p>
+                <p>Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
               </div>
             </article>
 

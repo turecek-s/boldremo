@@ -97,6 +97,10 @@ function generateGuideEmailHtml(name: string): string {
         </div>
         <table style="width: 100%; border-collapse: collapse; margin-bottom: 16px;">
           <tr style="background-color: #faf9f7;">
+            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Guest &amp; Hall Bath Remodel</td>
+            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; color: #2d3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">from $15,000</td>
+          </tr>
+          <tr style="background-color: #faf9f7;">
             <td style="padding: 16px 20px; border: 1px solid #e8e5e0; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Full Master Bath Remodel</td>
             <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; color: #2d3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">From $30,000</td>
           </tr>
@@ -105,6 +109,9 @@ function generateGuideEmailHtml(name: string): string {
             <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; color: #2d3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">$35,000+</td>
           </tr>
         </table>
+        <p style="font-size: 14px; color: #718096; margin: 12px 0 0; line-height: 1.7; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+          Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.
+        </p>
         <p style="font-size: 14px; color: #718096; margin: 12px 0 0; line-height: 1.7; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
           <strong style="color: #4a5568;">Cost breakdown:</strong> Labor (40-50%), Tile ($10-50/sqft), Vanity ($500-$5,000+)<br>
           <strong style="color: #4a5568;">Pro tip:</strong> Always budget 15-20% contingency for unexpected issues.

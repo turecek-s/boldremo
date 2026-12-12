@@ -1,6 +1,6 @@
 import { Link } from "@/lib/router-compat";
 import { Button } from "@/components/ui/button";
-import { Sparkles, Crown, Phone } from "lucide-react";
+import { Sparkles, Crown, Phone, Bath } from "lucide-react";
 
 const pricingTiers = [
   {
@@ -19,6 +19,14 @@ const pricingTiers = [
     description: "Heated floors, premium finishes, custom showers",
     features: ["Heated flooring", "Frameless glass shower", "Premium materials", "Smart home features"],
   },
+  {
+    icon: Bath,
+    title: "Guest & Hall Bath Remodel",
+    priceRange: "from $15,000",
+    description: "Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.",
+    features: [],
+    compact: true,
+  },
 ];
 
 export const PricingSection = () => {
@@ -34,7 +42,7 @@ export const PricingSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto mb-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-10">
           {pricingTiers.map((tier) => (
             <div
               key={tier.title}
@@ -66,20 +74,28 @@ export const PricingSection = () => {
                   </Link>
                 </p>
               )}
-              <ul className="text-left space-y-2 mb-6">
-                {tier.features.map((feature) => (
-                  <li key={feature} className="flex items-center gap-2 text-sm text-muted-foreground">
-                    <span className="w-1.5 h-1.5 bg-primary rounded-full flex-shrink-0" />
-                    {feature}
-                  </li>
-                ))}
-              </ul>
-              <Button asChild variant={tier.popular ? "default" : "outline"} className="w-full">
-                <Link to="/contact">Get Started</Link>
-              </Button>
+              {!tier.compact && (
+                <>
+                  <ul className="text-left space-y-2 mb-6">
+                    {tier.features.map((feature) => (
+                      <li key={feature} className="flex items-center gap-2 text-sm text-muted-foreground">
+                        <span className="w-1.5 h-1.5 bg-primary rounded-full flex-shrink-0" />
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+                  <Button asChild variant={tier.popular ? "default" : "outline"} className="w-full">
+                    <Link to="/contact">Get Started</Link>
+                  </Button>
+                </>
+              )}
             </div>
           ))}
         </div>
+
+        <p className="text-center text-muted-foreground text-sm max-w-2xl mx-auto mb-6">
+          Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.
+        </p>
 
         <p className="text-center text-muted-foreground text-sm max-w-2xl mx-auto">
           <em>Every home is different. Final pricing is confirmed after an in-home consult.</em>

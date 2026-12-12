@@ -118,6 +118,20 @@ const LocalBusinessSchema = () => {
             "name": "Spa-style Master Bath",
             "description": "Spa-inspired bathroom design and build with quality finishes"
           }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Guest & Hall Bath Remodel",
+            "description": "Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays."
+          },
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 15000,
+            "priceCurrency": "USD"
+          }
         }
       ]
     },
