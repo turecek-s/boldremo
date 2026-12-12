@@ -108,7 +108,7 @@ const Services = () => {
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">How a Bathroom Project Works</h2>
               <ul className="space-y-4 text-muted-foreground leading-relaxed list-disc pl-5">
-                <li><strong className="text-foreground">Rough estimate.</strong> Know roughly where you stand before anyone visits. Tell us about your bathroom by phone, email or with our cost calculator and we will give you a free rough price range.</li>
+                <li><strong className="text-foreground">Rough estimate.</strong> Know roughly where you stand before anyone visits. Tell us about your bathroom by phone or email and we will give you a free rough price range.</li>
                 <li><strong className="text-foreground">Design consultation.</strong> Get a plan that fits your home and how you use the room. We visit, measure the space and talk through layout, tile and fixtures. The consultation fee is credited toward your project if you move forward with us.</li>
                 <li><strong className="text-foreground">Final price.</strong> No guesswork. Exact pricing is set after the consultation, once we have seen your space and agreed on the scope.</li>
                 <li><strong className="text-foreground">Build.</strong> One team handles it all, so you are not managing several contractors. We take care of demolition, plumbing, waterproofing, tile, and the vanity and fixture installation.</li>
@@ -120,7 +120,7 @@ const Services = () => {
           <div className="container-custom">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">What Bathroom Remodeling Costs in Houston</h2>
-              <p className="text-muted-foreground leading-relaxed">Full master bath remodels from $30,000. Use our <Link to="/cost-calculator/" className="text-primary underline underline-offset-2 hover:text-primary/80">cost calculator</Link> for a range based on your own bathroom, or read our <Link to="/bathroom-remodel-cost-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">bathroom remodel cost guide</Link>.</p>
+              <p className="text-muted-foreground leading-relaxed">Full master bath remodels from $30,000. <Link to="/bathroom-fit/" className="text-primary underline underline-offset-2 hover:text-primary/80">See if BoldREMO is a fit for your bathroom</Link>, or read our <Link to="/bathroom-remodel-cost-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">bathroom remodel cost guide</Link>.</p>
               <p className="text-muted-foreground leading-relaxed">Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.</p>
               <p className="text-muted-foreground leading-relaxed">Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
 

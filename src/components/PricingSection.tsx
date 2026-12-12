@@ -101,12 +101,12 @@ export const PricingSection = () => {
           <em>Every home is different. Final pricing is confirmed after an in-home consult.</em>
         </p>
         <p className="text-center text-muted-foreground text-sm max-w-2xl mx-auto mt-2">
-          You can also get a range based on your bathroom with our{" "}
+          Not sure which one fits your bathroom?{" "}
           <Link
-            to="/cost-calculator/"
+            to="/bathroom-fit/"
             className="text-primary underline underline-offset-2 hover:text-primary/80"
           >
-            cost calculator
+            See if BoldREMO is a fit
           </Link>
           .
         </p>

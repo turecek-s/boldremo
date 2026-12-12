@@ -1,8 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
-import CostCalculator from "@/pages/CostCalculator";
-import { seoHead } from "@/lib/seo-head";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
+// The calculator is retired. In-app fallback; the server entry answers direct visits with a 301.
 export const Route = createFileRoute("/cost-calculator")({
-  head: () => seoHead("/cost-calculator"),
-  component: CostCalculator,
+  beforeLoad: () => {
+    throw redirect({ to: "/bathroom-fit/", statusCode: 301 });
+  },
 });

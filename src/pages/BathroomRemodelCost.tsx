@@ -55,14 +55,14 @@ const BathroomRemodelCost = () => {
               expect before you call anyone.
             </p>
             <p className="text-lg text-foreground mt-4">
-              Want a faster estimate? Try our{" "}
+              Not sure which option fits your bathroom?{" "}
               <Link
-                to="/cost-calculator/"
+                to="/bathroom-fit/"
                 className="text-primary underline font-medium"
               >
-                Cost Calculator
-              </Link>{" "}
-              for an instant range based on your project details.
+                See if BoldREMO is a fit
+              </Link>
+              .
             </p>
           </div>
         </section>
@@ -212,14 +212,14 @@ const BathroomRemodelCost = () => {
 
             <div className="bg-card border border-border rounded-lg p-8 text-center">
               <p className="text-lg text-foreground mb-6">
-                Want a faster estimate? Try our{" "}
+                Not sure which option fits your bathroom?{" "}
                 <Link
-                  to="/cost-calculator/"
+                  to="/bathroom-fit/"
                   className="text-primary underline font-medium"
                 >
-                  Cost Calculator
-                </Link>{" "}
-                for an instant range based on your project details.
+                  See if BoldREMO is a fit
+                </Link>
+                .
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg">

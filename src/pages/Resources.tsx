@@ -15,7 +15,7 @@ import {
   Shield,
   Leaf,
   Download,
-  Calculator
+  ClipboardCheck
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/lib/router-compat";
@@ -197,22 +197,21 @@ const Resources = () => {
           </div>
         </section>
 
-        {/* Cost Calculator Highlight */}
-        <section id="cost-calculator" className="section-padding bg-background scroll-mt-28">
+        {/* Fit Page Highlight */}
+        <section id="bathroom-fit" className="section-padding bg-background scroll-mt-28">
           <div className="container-custom">
             <div className="max-w-4xl mx-auto bg-gradient-to-br from-primary to-primary/85 text-primary-foreground rounded-lg p-8 md:p-12 text-center shadow-lg">
               <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary-foreground/15 mb-5">
-                <Calculator className="h-7 w-7" />
+                <ClipboardCheck className="h-7 w-7" />
               </div>
               <h2 className="text-3xl md:text-4xl font-serif font-bold mb-3">
-                Houston Bathroom Cost Calculator
+                Is BoldREMO a Fit for Your Bathroom?
               </h2>
               <p className="text-primary-foreground/85 text-lg max-w-2xl mx-auto mb-7">
-                Get a realistic price range for your bathroom remodel in under 60 seconds,
-                tailored to your size, scope, neighborhood, and finishes.
+                Answer a few quick questions and see which option matches your bathroom.
               </p>
               <Button asChild size="lg" variant="secondary">
-                <Link to="/cost-calculator">Try the Free Calculator</Link>
+                <Link to="/bathroom-fit">See If We Are a Fit</Link>
               </Button>
             </div>
           </div>

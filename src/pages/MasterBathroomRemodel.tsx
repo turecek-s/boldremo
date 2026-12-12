@@ -192,7 +192,7 @@ const MasterBathroomRemodel = () => (
           <RelatedPages
             links={[
               { label: "Bathroom remodel cost guide", to: "/bathroom-remodel-cost-houston/" },
-              { label: "Cost calculator", to: "/cost-calculator/" },
+              { label: "Is BoldREMO a fit?", to: "/bathroom-fit/" },
               { label: "Our work gallery", to: "/gallery/" },
             ]}
           />

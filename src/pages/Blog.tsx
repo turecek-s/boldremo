@@ -96,7 +96,7 @@ const Blog = () => {
               <ul className="space-y-3 text-muted-foreground leading-relaxed list-disc pl-5">
                 <li><Link to="/bathroom-remodel-cost-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">Bathroom remodel cost guide</Link>: What bathroom remodeling costs in Houston and what drives the price.</li>
                 <li><Link to="/tub-to-shower-conversion-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">Tub to shower conversion</Link>: How a conversion works and what it costs.</li>
-                <li><Link to="/cost-calculator" className="text-primary underline underline-offset-2 hover:text-primary/80">Cost calculator</Link>: Get a price range for your own bathroom in under a minute.</li>
+                <li><Link to="/bathroom-fit/" className="text-primary underline underline-offset-2 hover:text-primary/80">Is BoldREMO a fit?</Link>: Answer a few quick questions about your bathroom.</li>
                 <li><Link to="/resources" className="text-primary underline underline-offset-2 hover:text-primary/80">Resources</Link>: More planning help for Houston homeowners.</li>
               </ul>
             </div>

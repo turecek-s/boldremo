@@ -14,7 +14,7 @@ const serviceLinks = [
 ];
 
 const resourceLinks = [
-  { name: "Cost Calculator", path: "/cost-calculator/" },
+  { name: "Is BoldREMO a Fit?", path: "/bathroom-fit/" },
   { name: "Blog", path: "/blog/" },
   { name: "In-Depth Guides", path: "/resources#guides" },
   { name: "Remodel Checklist", path: "/resources#checklist" },

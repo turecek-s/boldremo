@@ -275,24 +275,6 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <p>Insured Texas contractor, with licensed and registered plumbers and electricians. Call (832) 513-5737.</p>
     `,
   },
-  "/cost-calculator": {
-    path: "/cost-calculator",
-    title: "Houston Bathroom Remodel Cost Calculator | BoldREMO",
-    description:
-      "Free Houston bathroom remodel cost calculator. Instant price range by size, scope, neighborhood & finishes. Built on real Houston project data.",
-    bodyHtml: `
-      <h1>Houston Bathroom Remodel Cost Calculator</h1>
-      <p>Use BoldREMO's free Houston bathroom remodel cost calculator to get a realistic price range for your project in under 60 seconds. Pricing is based on real Houston-area labor and material costs from our completed projects in Heights, Bellaire, River Oaks, Kingwood, Memorial, and across the greater Houston area.</p>
-      <h2>How the Calculator Works</h2>
-      <p>Answer 7 quick questions about your master bathroom: size, scope (mid-range or full master bath renovation), Houston neighborhood, shower type, vanity count, tile grade, and any plumbing changes. The calculator returns a price range for your master bath based on size, shower, tile, vanity and plumbing choices. Your written proposal after we see the space has the exact numbers.</p>
-      <h2>Houston Bathroom Remodel Cost Ranges</h2>
-      <p>Full master bath remodels start at $30,000. Spa-style master baths start at $35,000+. The calculator never shows a range that starts below $30,000.</p>
-      <h2>What Drives Bathroom Remodel Costs in Houston</h2>
-      <p>Labor accounts for 40-50% of total cost. Tile material (ceramic, porcelain, or large-format premium porcelain) and the square footage covered have the biggest material impact. Walk-in glass showers and double vanities each add several thousand dollars. Moving plumbing fixtures requires opening walls and adds $1,200 – $4,500.</p>
-      <h2>Get an Exact Quote</h2>
-      <p>For an exact written proposal, book a $75 in-home design consult with BoldREMO. We'll measure, discuss material selections, and deliver a detailed proposal. The $75 is credited toward your project. Call (832) 513-5737 or email info@boldremo.com.</p>
-    `,
-  },
   "/realtors-designers": {
     path: "/realtors-designers",
     title: "Realtor & Designer Partnerships | BoldREMO Houston",

@@ -1,4 +1,5 @@
 const LEGACY_EXACT: Record<string, string> = {
+  "/cost-calculator": "/bathroom-fit/",
   "/custom-shower-installation-houston": "/services/",
   "/post/eco-friendly-luxury-bathroom-remodeling-in-houston": "/services/",
   "/post/the-best-storage-solutions-for-modern-houston-master-bathrooms": "/blog/",

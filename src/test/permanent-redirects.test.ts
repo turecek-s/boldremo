@@ -72,3 +72,17 @@ describe("File-like paths", () => {
     expect(result?.headers.get("location")).toBeNull();
   });
 });
+
+describe("Retired cost calculator", () => {
+  it.each(["/cost-calculator", "/cost-calculator/"])("redirects %s to /bathroom-fit/ with 301", (path) => {
+    const result = permanentPageRedirect(new Request(`https://www.boldremo.com${path}`));
+    expect(result?.status).toBe(301);
+    expect(result?.headers.get("location")).toBe("/bathroom-fit/");
+  });
+
+  it.each(["/cost-calculator", "/cost-calculator/"])("keeps the query string for %s", (path) => {
+    const result = permanentPageRedirect(new Request(`https://www.boldremo.com${path}?x=1`));
+    expect(result?.status).toBe(301);
+    expect(result?.headers.get("location")).toBe("/bathroom-fit/?x=1");
+  });
+});
