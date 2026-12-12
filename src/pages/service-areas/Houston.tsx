@@ -156,7 +156,7 @@ const Houston = () => {
                 </div>
                 <h3 className="text-xl font-serif font-bold mb-4">Quality Craftsmanship</h3>
                 <p className="text-muted-foreground">
-                  Done right the first time. Full bathroom remodels are our core work, and each job is backed by a 1-year workmanship warranty. If something we installed is not right, we come back and fix it.
+                  Done right the first time. Full bathroom remodels are our core work, and each job is backed by a 2-year workmanship warranty. If something we installed is not right, we come back and fix it.
                 </p>
               </div>
               <div className="text-center">

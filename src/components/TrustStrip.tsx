@@ -23,7 +23,7 @@ const trustItems = [
   },
   {
     icon: BadgeCheck,
-    title: "1-Year Workmanship Warranty",
+    title: "2-Year Workmanship Warranty",
     description: "If something we installed isn't right, we come back and make it right.",
   },
 ];

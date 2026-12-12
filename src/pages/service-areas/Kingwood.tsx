@@ -128,7 +128,7 @@ const Kingwood = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Transparent Pricing</h3>
                 <p className="text-muted-foreground">
-                  No surprises. You get a detailed estimate upfront and daily updates during the job. After we finish, a 1-year workmanship warranty means we come back if our work needs fixing.
+                  No surprises. You get a detailed estimate upfront and daily updates during the job. After we finish, a 2-year workmanship warranty means we come back if our work needs fixing.
                 </p>
               </div>
             </div>

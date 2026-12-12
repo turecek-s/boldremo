@@ -121,7 +121,7 @@ const Memorial = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Quality Materials</h3>
                 <p className="text-muted-foreground">
-                  A bathroom that holds up on a shaded, slow-drying lot. We detail the waterproofing properly the first time, and a 1-year workmanship warranty covers you in case anything we installed needs a second look.
+                  A bathroom that holds up on a shaded, slow-drying lot. We detail the waterproofing properly the first time, and a 2-year workmanship warranty covers you in case anything we installed needs a second look.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">

@@ -121,7 +121,7 @@ const Bellaire = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Done Right Behind the Tile</h3>
                 <p className="text-muted-foreground">
-                  No leaks to worry about later. Every shower is properly waterproofed before tile goes on, and our workmanship carries a 1-year warranty. If something we installed fails, we return and put it right.
+                  No leaks to worry about later. Every shower is properly waterproofed before tile goes on, and our workmanship carries a 2-year warranty. If something we installed fails, we return and put it right.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">

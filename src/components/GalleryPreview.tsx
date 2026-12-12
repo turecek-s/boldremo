@@ -45,7 +45,7 @@ export const GalleryPreview = () => {
           </li>
         </ul>
         <p className="max-w-4xl mx-auto text-foreground leading-relaxed mb-10">
-          Every BoldREMO job comes with a 1-year workmanship warranty. If something we installed isn't right, we come back and make it right.
+          Every BoldREMO job comes with a 2-year workmanship warranty. If something we installed isn't right, we come back and make it right.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 mb-10">

@@ -127,7 +127,7 @@ const Heights = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Respectful Process</h3>
                 <p className="text-muted-foreground">
-                  Your home is looked after while we work. We keep work areas clean, give you clear updates, and stand behind the finished job with a 1-year workmanship warranty.
+                  Your home is looked after while we work. We keep work areas clean, give you clear updates, and stand behind the finished job with a 2-year workmanship warranty.
                 </p>
               </div>
             </div>

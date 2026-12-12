@@ -126,7 +126,7 @@ const RiverOaks = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Discreet Service</h3>
                 <p className="text-muted-foreground">
-                  Your home and your privacy are respected. We protect finished floors, art, and woodwork, and our work is covered by a 1-year workmanship warranty, so we return if anything we installed needs attention.
+                  Your home and your privacy are respected. We protect finished floors, art, and woodwork, and our work is covered by a 2-year workmanship warranty, so we return if anything we installed needs attention.
                 </p>
               </div>
             </div>

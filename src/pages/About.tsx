@@ -14,7 +14,7 @@ const values = [
   "Peace of mind: fully insured, with licensed and registered plumbers and electricians",
   "A bathroom that fits your home, designed around your space",
   "Clear updates while the work is underway",
-  "1-year workmanship warranty",
+  "2-year workmanship warranty",
 ];
 
 const About = () => {
@@ -48,7 +48,7 @@ const About = () => {
                   At <BrandName />, we build bathrooms that feel good to use, stay dry, and get finished without you managing several contractors. One team handles the job, and Stan is in your home from the first measurement to the final walkthrough.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  You are covered along the way. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians. Every BoldREMO job comes with a 1-year workmanship warranty. If something we installed isn't right, we come back and make it right. Full bathroom remodels in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial are the core of our work.
+                  You are covered along the way. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians. Every BoldREMO job comes with a 2-year workmanship warranty. If something we installed isn't right, we come back and make it right. Full bathroom remodels in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial are the core of our work.
                 </p>
                 <ul className="space-y-3">
                   {values.map((value) => (

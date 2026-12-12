@@ -121,9 +121,9 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>About BoldREMO, Houston's Bathroom Remodeling Team</h1>
       <p>BoldREMO builds bathrooms that feel good to use, stay dry, and get finished without you managing several contractors. Founded by Stan, our team brings over a decade of hands-on experience to full bathroom remodels across Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial.</p>
       <h2>Our Values</h2>
-      <p>Done right the first time, with careful work on every project. No surprises, with transparent pricing and no hidden costs. Peace of mind: fully insured, with licensed and registered plumbers and electricians. A bathroom that fits your home, designed around your space. Clear updates while the work is underway. 1-year workmanship warranty.</p>
+      <p>Done right the first time, with careful work on every project. No surprises, with transparent pricing and no hidden costs. Peace of mind: fully insured, with licensed and registered plumbers and electricians. A bathroom that fits your home, designed around your space. Clear updates while the work is underway. 2-year workmanship warranty.</p>
       <h2>Why Homeowners Choose BoldREMO</h2>
-      <p>One team handles your job, and Stan is in your home from the first measurement to the final walkthrough. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians. Every BoldREMO job comes with a 1-year workmanship warranty. If something we installed isn't right, we come back and make it right.</p>
+      <p>One team handles your job, and Stan is in your home from the first measurement to the final walkthrough. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians. Every BoldREMO job comes with a 2-year workmanship warranty. If something we installed isn't right, we come back and make it right.</p>
       <h2>Get In Touch</h2>
       <p>Call Stan and the BoldREMO team at (832) 513-5737 or email info@boldremo.com to book your bathroom consult.</p>
     `,
@@ -169,10 +169,10 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     path: "/service-areas/houston",
     title: "Bathroom Remodeling Houston TX | BoldREMO",
     description:
-      "Bathroom remodeling across Houston by one insured team. Every shower waterproofed, 1-year workmanship warranty. Free rough estimate by phone or text.",
+      "Bathroom remodeling across Houston by one insured team. Every shower waterproofed, 2-year workmanship warranty. Free rough estimate by phone or text.",
     bodyHtml: `
       <h1>Bathroom Remodeling in Houston, TX</h1>
-      <p>A bathroom that stays dry in Houston humidity and is easier to use every day. BoldREMO is one team that handles the whole remodel across Houston neighborhoods including Heights, Bellaire, River Oaks, Kingwood, Memorial, West University, and Montrose. Every shower gets proper waterproofing, plumbing and electrical work is done by licensed and registered plumbers and electricians, and each job is backed by a 1-year workmanship warranty.</p>
+      <p>A bathroom that stays dry in Houston humidity and is easier to use every day. BoldREMO is one team that handles the whole remodel across Houston neighborhoods including Heights, Bellaire, River Oaks, Kingwood, Memorial, West University, and Montrose. Every shower gets proper waterproofing, plumbing and electrical work is done by licensed and registered plumbers and electricians, and each job is backed by a 2-year workmanship warranty.</p>
       <h2>Houston Bathroom Remodeling Services</h2>
       <p>Complete bathroom renovations, custom tile installation, shower and tub conversions, vanity and countertop installation, plumbing fixture upgrades, and flooring services.</p>
       <p>Call BoldREMO at (832) 513-5737 or email info@boldremo.com to book your Houston bathroom consult.</p>
@@ -187,7 +187,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Bathroom Remodeling in Houston Heights</h1>
       <p>Keep the character of your Heights home and get a bathroom that works for today. BoldREMO remodels bathrooms in Houston Heights bungalows and craftsman homes, and checks the older plumbing before work starts so there are fewer surprises.</p>
       <h2>Heights-Specific Expertise</h2>
-      <p>Older Heights homes need careful planning around existing plumbing, original tile, and tight layouts. One team handles the whole job, keeps work areas clean, gives you clear updates, and stands behind the finished bathroom with a 1-year workmanship warranty.</p>
+      <p>Older Heights homes need careful planning around existing plumbing, original tile, and tight layouts. One team handles the whole job, keeps work areas clean, gives you clear updates, and stands behind the finished bathroom with a 2-year workmanship warranty.</p>
       <p>Call BoldREMO at (832) 513-5737 to book your Heights bathroom consult.</p>
     `,
   },
@@ -200,7 +200,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Bathroom Remodeling in Bellaire, TX</h1>
       <p>Hall baths that are easy to clean and hold up to daily family use, and master baths that make mornings easier. BoldREMO remodels bathrooms for Bellaire families, with one team handling the job and work planned around the school day.</p>
       <h2>Bellaire Bathroom Renovation</h2>
-      <p>From master baths to durable, family-friendly hall bathrooms, our Bellaire projects include custom tile, walk-in showers, and double vanities. Every shower is properly waterproofed before tile goes on, and our workmanship carries a 1-year warranty.</p>
+      <p>From master baths to durable, family-friendly hall bathrooms, our Bellaire projects include custom tile, walk-in showers, and double vanities. Every shower is properly waterproofed before tile goes on, and our workmanship carries a 2-year warranty.</p>
       <p>Call BoldREMO at (832) 513-5737 to book your Bellaire bathroom consult.</p>
     `,
   },
@@ -213,7 +213,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Bathroom Remodeling in River Oaks</h1>
       <p>A finished bathroom that matches the plan. BoldREMO builds River Oaks bathrooms to your drawings or your designer's, with careful work in a lived-in home and clear updates along the way. Our River Oaks projects feature porcelain tile, frameless glass, freestanding soaking tubs, and heated floors.</p>
       <h2>Spa-Quality Craftsmanship</h2>
-      <p>Tile lines read straight, grout joints stay consistent, and hardware lands where the drawings put it. We protect finished floors, art, and woodwork in the rest of the house, and our work is covered by a 1-year workmanship warranty.</p>
+      <p>Tile lines read straight, grout joints stay consistent, and hardware lands where the drawings put it. We protect finished floors, art, and woodwork in the rest of the house, and our work is covered by a 2-year workmanship warranty.</p>
       <p>Call BoldREMO at (832) 513-5737 to book your River Oaks bathroom consult.</p>
     `,
   },
@@ -306,7 +306,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Bathroom Remodeling in Kingwood, TX</h1>
       <p>A master bath that is easier to use and a walk-in shower that stays dry, from one team that stays with the job. BoldREMO brings over a decade of hands-on experience to Kingwood, Houston's "Livable Forest," where many bathrooms still have garden tubs nobody uses and worn fiberglass surrounds.</p>
       <h2>Kingwood Bathroom Renovation Services</h2>
-      <p>Full bathroom remodels, custom tile and shower installation, vanity upgrades, and accessibility renovations for Kingwood homes. We work clean, communicate daily, plan tile work around soil movement, and back the job with a 1-year workmanship warranty.</p>
+      <p>Full bathroom remodels, custom tile and shower installation, vanity upgrades, and accessibility renovations for Kingwood homes. We work clean, communicate daily, plan tile work around soil movement, and back the job with a 2-year workmanship warranty.</p>
       <p>Call BoldREMO at (832) 513-5737 to book your Kingwood bathroom consult.</p>
     `,
   },
@@ -314,12 +314,12 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     path: "/service-areas/memorial",
     title: "Bathroom Remodeling Memorial TX: Showers & Tubs | BoldREMO",
     description:
-      "Memorial bathroom remodeling and renovation: showers, tubs and full baths by one insured team. 1-year warranty. Free rough estimate by phone or text.",
+      "Memorial bathroom remodeling and renovation: showers, tubs and full baths by one insured team. 2-year warranty. Free rough estimate by phone or text.",
     bodyHtml: `
       <h1>Bathroom Remodeling in Memorial, Houston</h1>
       <p>A bathroom that finally matches the rest of your Memorial home, with a proposal that reflects what is behind the wall. BoldREMO remodels bathrooms across Memorial, a heavily wooded area of large lots near Memorial Park and the Villages, with a mix of new-builds and older homes from the 1960s through the 1980s that are ready for bathroom updates.</p>
       <h2>Memorial Bathroom Renovation Services</h2>
-      <p>Full bathroom remodels, custom tile and shower installation, tub to shower conversions, and vanity upgrades for Memorial and Memorial Villages homes. We check cast iron and galvanized lines before setting the scope, protect your driveway and landscaping, and cover our work with a 1-year workmanship warranty.</p>
+      <p>Full bathroom remodels, custom tile and shower installation, tub to shower conversions, and vanity upgrades for Memorial and Memorial Villages homes. We check cast iron and galvanized lines before setting the scope, protect your driveway and landscaping, and cover our work with a 2-year workmanship warranty.</p>
       <p>Call BoldREMO at (832) 513-5737 to book your Memorial bathroom consult.</p>
     `,
   },
