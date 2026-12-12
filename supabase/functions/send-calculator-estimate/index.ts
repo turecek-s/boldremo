@@ -319,7 +319,7 @@ const handler = async (req: Request): Promise<Response> => {
       ...splitName(name), email, phone: "", smsConsent: false, formType: "calculator",
       message: "Cost calculator estimate request",
       details: [
-        `Estimate: $${result.low.toLocaleString()} - $${result.high.toLocaleString()}`,
+        `Estimate: ${formatRange(result.low, result.high)}`,
         `Size: ${SIZE_LABELS[inputs.size] || inputs.size}`,
         `Scope: ${SCOPE_LABELS[inputs.scope] || inputs.scope}`,
         `Area: ${NEIGHBORHOOD_LABELS[inputs.neighborhood] || inputs.neighborhood}`,
@@ -352,7 +352,7 @@ const handler = async (req: Request): Promise<Response> => {
       await resend.emails.send({
         from: "BoldREMO Calculator <info@boldremo.com>",
         to: ["info@boldremo.com"],
-        subject: `🧮 New Calculator Lead: ${name} ($${result.low.toLocaleString()}–$${result.high.toLocaleString()})`,
+        subject: `🧮 New Calculator Lead: ${name} (${formatRange(result.low, result.high)})`,
         html: generateOwnerNotification(name, email, inputs, result),
         reply_to: email,
       });
