@@ -261,7 +261,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Houston Bathroom Remodel Cost Calculator</h1>
       <p>Use BoldREMO's free Houston bathroom remodel cost calculator to get a realistic price range for your project in under 60 seconds. Pricing is based on real Houston-area labor and material costs from our completed projects in Heights, Bellaire, River Oaks, Kingwood, Memorial, and across the greater Houston area.</p>
       <h2>How the Calculator Works</h2>
-      <p>Answer 7 quick questions about your master bathroom: size, scope (mid-range or full master bath renovation), Houston neighborhood, shower type, vanity count, tile grade, and any plumbing changes. The calculator returns a low–high price range with a complete cost breakdown across labor, tile, fixtures, vanity, plumbing, and contingency.</p>
+      <p>Answer 7 quick questions about your master bathroom: size, scope (mid-range or full master bath renovation), Houston neighborhood, shower type, vanity count, tile grade, and any plumbing changes. The calculator returns a price range for your master bath based on size, shower, tile, vanity and plumbing choices. Your written proposal after we see the space has the exact numbers.</p>
       <h2>Houston Bathroom Remodel Cost Ranges</h2>
       <p>Full master bath remodels start at $30,000. Spa-style master baths start at $35,000+. The calculator never shows a range that starts below $30,000.</p>
       <h2>What Drives Bathroom Remodel Costs in Houston</h2>
