@@ -124,7 +124,7 @@ const LocalBusinessSchema = () => {
           "itemOffered": {
             "@type": "Service",
             "name": "Guest & Hall Bath Remodel",
-            "description": "Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays."
+            "description": "Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you."
           },
           "priceCurrency": "USD",
           "priceSpecification": {
