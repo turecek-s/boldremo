@@ -154,7 +154,7 @@ const Heights = () => {
                 How Our Pricing Works
               </h3>
               <p>
-                Old houses hide enough surprises without the bill adding more. Our labor and installation materials are priced on their own line, apart from your finishes. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. We put them in. We never mark up materials we didn't purchase.
+                Old houses hide enough surprises without the bill adding more. Our labor and installation materials are priced on their own line, apart from your finishes. You choose your finishes (tile, vanity, fixtures, lighting, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. We put them in. We never mark up materials we didn't purchase.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How to Get Started

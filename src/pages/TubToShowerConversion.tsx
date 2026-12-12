@@ -89,7 +89,7 @@ const TubToShowerConversion = () => {
 
             <article>
               <h2 className="text-3xl font-serif font-semibold text-foreground mb-4">
-                What You Supply
+                Your Finishes
               </h2>
               <p className="text-muted-foreground leading-relaxed">
                 You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. These are the pieces you

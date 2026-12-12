@@ -86,7 +86,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <p>Most bathtubs in Houston stop being used long before anyone does something about them. When you're ready, BoldREMO turns that unused tub into a custom walk-in shower, and while we're there, we transform the whole bathroom. New floor tile, vanity, toilet, fixtures, mirror, and paint.</p>
       <h2>What's Included</h2>
       <p>Custom shower build with Schluter waterproofing and GoBoard backer, tile walls, center drain, frameless glass. New floor tile, vanity and sink, toilet, light fixtures, mirror, and paint. Optional linen cabinet. We supply all labor and installation materials.</p>
-      <h2>What You Supply</h2>
+      <h2>Your Finishes</h2>
       <p>You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. Finishes include: tile, toilet, vanity and sink, faucet and hardware, light fixtures, mirror, and paint color.</p>
       <h2>What It Costs</h2>
       <p>Most of our projects are full master bath remodels, which start at $30,000. Finish materials are on top of that. Written proposal with exact numbers before work begins. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
