@@ -10,6 +10,7 @@ const pricingTiers = [
     description: "A full gut master bath with a new shower, proper waterproofing, tile, vanity and fixtures.",
     features: ["New shower with proper waterproofing", "New tile", "New vanity", "New fixtures"],
     popular: true,
+    href: "/master-bathroom-remodel-houston/",
   },
   {
     icon: Crown,
@@ -58,6 +59,13 @@ export const PricingSection = () => {
               <p className="text-muted-foreground text-sm mb-6">
                 {tier.description}
               </p>
+              {tier.href && (
+                <p className="mb-6">
+                  <Link to={tier.href} className="text-primary underline underline-offset-2 hover:text-primary/80 text-sm">
+                    See what's included
+                  </Link>
+                </p>
+              )}
               <ul className="text-left space-y-2 mb-6">
                 {tier.features.map((feature) => (
                   <li key={feature} className="flex items-center gap-2 text-sm text-muted-foreground">

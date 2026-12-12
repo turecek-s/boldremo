@@ -62,6 +62,16 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <p>Call (832) 513-5737 for a free rough estimate by phone. For exact pricing, schedule a $75 in-person consultation. The $75 is credited to your project.</p>
     `,
   },
+  "/master-bathroom-remodel-houston": {
+    path: "/master-bathroom-remodel-houston",
+    title: "Master Bathroom Remodel in Houston | BoldREMO",
+    description:
+      "Full master bath remodels in Houston from $30,000. One team, hands-on owner, written scope and price, 2-year workmanship warranty.",
+    bodyHtml: `
+      <h1>Master Bathroom Remodel in Houston</h1>
+      <p>Full master bath remodels from $30,000.</p>
+    `,
+  },
     "/tub-to-shower-conversion-houston": {
     path: "/tub-to-shower-conversion-houston",
     title:

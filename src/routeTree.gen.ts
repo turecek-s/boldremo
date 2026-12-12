@@ -16,6 +16,7 @@ import { Route as BathroomRemodelCostHoustonRouteImport } from './routes/bathroo
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CostCalculatorRouteImport } from './routes/cost-calculator'
 import { Route as GalleryRouteImport } from './routes/gallery'
+import { Route as MasterBathroomRemodelHoustonRouteImport } from './routes/master-bathroom-remodel-houston'
 import { Route as PressRouteImport } from './routes/press'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RealtorsDesignersRouteImport } from './routes/realtors-designers'
@@ -69,6 +70,12 @@ const GalleryRoute = GalleryRouteImport.update({
   path: '/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MasterBathroomRemodelHoustonRoute =
+  MasterBathroomRemodelHoustonRouteImport.update({
+    id: '/master-bathroom-remodel-houston',
+    path: '/master-bathroom-remodel-houston',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PressRoute = PressRouteImport.update({
   id: '/press',
   path: '/press',
@@ -159,6 +166,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/cost-calculator': typeof CostCalculatorRoute
   '/gallery': typeof GalleryRoute
+  '/master-bathroom-remodel-houston': typeof MasterBathroomRemodelHoustonRoute
   '/press': typeof PressRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/realtors-designers': typeof RealtorsDesignersRoute
@@ -184,6 +192,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/cost-calculator': typeof CostCalculatorRoute
   '/gallery': typeof GalleryRoute
+  '/master-bathroom-remodel-houston': typeof MasterBathroomRemodelHoustonRoute
   '/press': typeof PressRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/realtors-designers': typeof RealtorsDesignersRoute
@@ -210,6 +219,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/cost-calculator': typeof CostCalculatorRoute
   '/gallery': typeof GalleryRoute
+  '/master-bathroom-remodel-houston': typeof MasterBathroomRemodelHoustonRoute
   '/press': typeof PressRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/realtors-designers': typeof RealtorsDesignersRoute
@@ -237,6 +247,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cost-calculator'
     | '/gallery'
+    | '/master-bathroom-remodel-houston'
     | '/press'
     | '/privacy-policy'
     | '/realtors-designers'
@@ -262,6 +273,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cost-calculator'
     | '/gallery'
+    | '/master-bathroom-remodel-houston'
     | '/press'
     | '/privacy-policy'
     | '/realtors-designers'
@@ -287,6 +299,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/cost-calculator'
     | '/gallery'
+    | '/master-bathroom-remodel-houston'
     | '/press'
     | '/privacy-policy'
     | '/realtors-designers'
@@ -313,6 +326,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   CostCalculatorRoute: typeof CostCalculatorRoute
   GalleryRoute: typeof GalleryRoute
+  MasterBathroomRemodelHoustonRoute: typeof MasterBathroomRemodelHoustonRoute
   PressRoute: typeof PressRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   RealtorsDesignersRoute: typeof RealtorsDesignersRoute
@@ -380,6 +394,13 @@ declare module '@tanstack/react-router' {
       path: '/gallery'
       fullPath: '/gallery'
       preLoaderRoute: typeof GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/master-bathroom-remodel-houston': {
+      id: '/master-bathroom-remodel-houston'
+      path: '/master-bathroom-remodel-houston'
+      fullPath: '/master-bathroom-remodel-houston'
+      preLoaderRoute: typeof MasterBathroomRemodelHoustonRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/press': {
@@ -505,6 +526,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   CostCalculatorRoute: CostCalculatorRoute,
   GalleryRoute: GalleryRoute,
+  MasterBathroomRemodelHoustonRoute: MasterBathroomRemodelHoustonRoute,
   PressRoute: PressRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   RealtorsDesignersRoute: RealtorsDesignersRoute,
