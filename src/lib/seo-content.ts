@@ -263,7 +263,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>How the Calculator Works</h2>
       <p>Answer 7 quick questions about your bathroom: size, scope (refresh, mid-range, or full master bath renovation), Houston neighborhood, shower type, vanity count, tile grade, and any plumbing changes. The calculator returns a low–high price range with a complete cost breakdown across labor, tile, fixtures, vanity, plumbing, and contingency.</p>
       <h2>Houston Bathroom Remodel Cost Ranges</h2>
-      <p>Half bath refresh: $4,500 – $9,000. Small full bath mid-range remodel: $14,000 – $22,000. Standard bathroom mid-range remodel: $18,000 – $28,000. Large master bath, full master bath renovation: $45,000 – $85,000+. River Oaks and Memorial projects typically run 15-25% higher due to local rates and material expectations.</p>
+      <p>Half bath refresh: $4,500 – $9,000. Small full bath mid-range remodel: $14,000 – $22,000. Standard bathroom mid-range remodel: $18,000 – $28,000. Large master bath renovation: $45,000 – $85,000+. River Oaks and Memorial projects typically run 15-25% higher due to local rates and material expectations.</p>
       <h2>What Drives Bathroom Remodel Costs in Houston</h2>
       <p>Labor accounts for 40-50% of total cost. Tile material (ceramic, porcelain, or large-format premium porcelain) and the square footage covered have the biggest material impact. Walk-in glass showers and double vanities each add several thousand dollars. Moving plumbing fixtures requires opening walls and adds $1,200 – $4,500.</p>
       <h2>Get an Exact Quote</h2>
