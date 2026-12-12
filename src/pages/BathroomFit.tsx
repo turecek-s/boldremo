@@ -169,6 +169,7 @@ const BathroomFit = () => {
       trackEvent("generate_lead", { job_type: "fit_form", area });
       trackEvent("fit_form_submit", { tier: tierShown });
       setMatchedTierTitles(tierTitles);
+      window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (error) {
       console.error("Error submitting fit form:", error);
       toast({
@@ -341,7 +342,7 @@ const BathroomFit = () => {
 
                   <div className="space-y-2">
                     <Label htmlFor="phone">Phone</Label>
-                    <Input id="phone" name="phone" type="tel" autoComplete="tel" maxLength={30} required />
+                    <Input id="phone" name="phone" type="tel" autoComplete="tel" maxLength={20} required />
                   </div>
 
                   <Button type="submit" className="w-full" disabled={isSubmitting}>
