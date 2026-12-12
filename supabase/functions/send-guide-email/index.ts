@@ -105,7 +105,7 @@ function generateGuideEmailHtml(name: string): string {
             <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; color: #2d3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">$18,000 – $32,000</td>
           </tr>
           <tr style="background-color: #faf9f7;">
-            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Luxury Spa Bathroom</td>
+            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Spa-style Master Bath</td>
             <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; color: #2d3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">$35,000+</td>
           </tr>
         </table>
@@ -170,7 +170,7 @@ function generateGuideEmailHtml(name: string): string {
             <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">14-21 days</td>
           </tr>
           <tr style="background-color: #faf9f7;">
-            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; color: #4a5568; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Luxury Spa Remodel</td>
+            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; color: #4a5568; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Spa-style Master Bath Remodel</td>
             <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">21+ days</td>
           </tr>
         </table>

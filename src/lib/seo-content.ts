@@ -49,11 +49,11 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>How BoldREMO Pricing Works</h2>
       <p>BoldREMO charges for labor and installation materials, waterproofing, GoBoard, thinset, grout, shower glass, and everything needed to do the job right. You purchase your own finish materials, tile, toilet, vanity, faucets, fixtures, mirror, and hardware.</p>
       <h2>What You Pay BoldREMO</h2>
-      <p>Shower-only conversion starting at $7,000. Full bathroom transformation $8,000 to $15,000. Master bathroom renovation $15,000 to $35,000. Luxury spa build $35,000 and up.</p>
+      <p>Shower-only conversion starting at $7,000. Full bathroom transformation $8,000 to $15,000. Master bathroom renovation $15,000 to $35,000. Spa-style master bath $35,000 and up.</p>
       <h2>What You Budget for Finish Materials</h2>
       <p>Smaller bathroom $2,000 to $6,000. Master bathroom $5,000 to $20,000+. Material costs vary significantly based on where you shop.</p>
       <h2>Total All-In Investment</h2>
-      <p>Smaller full bathroom transformation $10,000 to $21,000 total. Master bathroom renovation $20,000 to $55,000+ total. Luxury spa build $50,000 and up.</p>
+      <p>Smaller full bathroom transformation $10,000 to $21,000 total. Master bathroom renovation $20,000 to $55,000+ total. Spa-style master bath $50,000 and up.</p>
       <h2>What Drives Cost Up</h2>
       <p>Layout changes, larger tile formats, custom shower details, heated floors, quality stone, and bathroom size.</p>
       <h2>A Few Things People Ask</h2>
@@ -261,9 +261,9 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Houston Bathroom Remodel Cost Calculator</h1>
       <p>Use BoldREMO's free Houston bathroom remodel cost calculator to get a realistic price range for your project in under 60 seconds. Pricing is based on real Houston-area labor and material costs from our completed projects in Heights, Bellaire, River Oaks, Kingwood, Memorial, and across the greater Houston area.</p>
       <h2>How the Calculator Works</h2>
-      <p>Answer 7 quick questions about your bathroom: size, scope (refresh, mid-range, or luxury), Houston neighborhood, shower type, vanity count, tile grade, and any plumbing changes. The calculator returns a low–high price range with a complete cost breakdown across labor, tile, fixtures, vanity, plumbing, and contingency.</p>
+      <p>Answer 7 quick questions about your bathroom: size, scope (refresh, mid-range, or full master bath renovation), Houston neighborhood, shower type, vanity count, tile grade, and any plumbing changes. The calculator returns a low–high price range with a complete cost breakdown across labor, tile, fixtures, vanity, plumbing, and contingency.</p>
       <h2>Houston Bathroom Remodel Cost Ranges</h2>
-      <p>Half bath refresh: $4,500 – $9,000. Small full bath mid-range remodel: $14,000 – $22,000. Standard bathroom mid-range remodel: $18,000 – $28,000. Large master bath full luxury renovation: $45,000 – $85,000+. River Oaks and Memorial projects typically run 15-25% higher due to local rates and material expectations.</p>
+      <p>Half bath refresh: $4,500 – $9,000. Small full bath mid-range remodel: $14,000 – $22,000. Standard bathroom mid-range remodel: $18,000 – $28,000. Large master bath, full master bath renovation: $45,000 – $85,000+. River Oaks and Memorial projects typically run 15-25% higher due to local rates and material expectations.</p>
       <h2>What Drives Bathroom Remodel Costs in Houston</h2>
       <p>Labor accounts for 40-50% of total cost. Tile material (ceramic, porcelain, or large-format premium porcelain) and the square footage covered have the biggest material impact. Walk-in glass showers and double vanities each add several thousand dollars. Moving plumbing fixtures requires opening walls and adds $1,200 – $4,500.</p>
       <h2>Get an Exact Quote</h2>

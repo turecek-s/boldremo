@@ -105,7 +105,7 @@ const NEIGHBORHOOD_LABEL: Record<Neighborhood, string> = {
 const SCOPE_LABEL: Record<ScopeLevel, string> = {
   refresh: "refresh",
   midrange: "mid-range remodel",
-  luxury: "full luxury renovation",
+  luxury: "full master bath renovation",
 };
 
 const SIZE_LABEL: Record<BathroomSize, string> = {

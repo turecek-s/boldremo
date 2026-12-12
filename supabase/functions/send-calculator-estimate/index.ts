@@ -82,7 +82,7 @@ const SIZE_LABELS: Record<string, string> = {
 const SCOPE_LABELS: Record<string, string> = {
   refresh: "Refresh",
   midrange: "Mid-range remodel",
-  luxury: "Full luxury renovation",
+  luxury: "Full master bath renovation",
 };
 const NEIGHBORHOOD_LABELS: Record<string, string> = {
   houston: "Houston",

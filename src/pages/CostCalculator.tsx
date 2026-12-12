@@ -47,7 +47,7 @@ const STEPS: Step[] = [
     options: [
       { value: "refresh", label: "Refresh", description: "New paint, fixtures, vanity, light updates" },
       { value: "midrange", label: "Mid-range remodel", description: "New tile, vanity, shower, lighting" },
-      { value: "luxury", label: "Full luxury renovation", description: "Premium finishes, custom features, spa-level" },
+      { value: "luxury", label: "Full master bath renovation", description: "Premium finishes, custom features, spa-level" },
     ],
   },
   {
@@ -300,7 +300,7 @@ const CostCalculator = () => {
               <p className="text-muted-foreground leading-relaxed mb-4">Five choices drive most of the price:</p>
               <ul className="space-y-4 text-muted-foreground leading-relaxed list-disc pl-5">
                 <li><strong className="text-foreground">Size.</strong> A half bath is about 25 sq ft and a large master bath is 100+ sq ft, and more floor and wall area means more tile and labor.</li>
-                <li><strong className="text-foreground">Scope.</strong> A refresh updates paint, fixtures and the vanity. A mid-range remodel adds new tile and a new shower. A full luxury renovation adds premium finishes and custom features.</li>
+                <li><strong className="text-foreground">Scope.</strong> A refresh updates paint, fixtures and the vanity. A mid-range remodel adds new tile and a new shower. A full master bath renovation adds premium finishes and custom features.</li>
                 <li><strong className="text-foreground">Shower.</strong> Shower work is one of the biggest cost drivers, from keeping what you have to a walk-in glass shower with custom tile.</li>
                 <li><strong className="text-foreground">Tile.</strong> Standard ceramic runs about $12 to $20 per sq ft installed, porcelain about $18 to $32, and large-format premium porcelain about $35 to $70.</li>
                 <li><strong className="text-foreground">Plumbing changes.</strong> Keeping fixtures where they are costs less than moving the toilet, shower or sink, which means opening walls and re-routing pipes.</li>

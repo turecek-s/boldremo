@@ -20,7 +20,7 @@ const faqs = [
   {
     question: "How long does a typical bathroom remodel take?",
     answer:
-      "Timeline depends on the scope: Refresh Remodels (cosmetic updates) typically take 7-10 days. Signature Remodels (full renovation with custom tile) usually run 14-21 days. Luxury Spa Remodels with heated floors, frameless glass, and premium materials may take 21+ days. We provide a detailed timeline during your consultation and keep you informed throughout.",
+      "Timeline depends on the scope: Refresh Remodels (cosmetic updates) typically take 7-10 days. Signature Remodels (full renovation with custom tile) usually run 14-21 days. Spa-style Master Bath Remodels with heated floors, frameless glass, and premium materials may take 21+ days. We provide a detailed timeline during your consultation and keep you informed throughout.",
   },
   {
     question: "Do you help with design decisions?",

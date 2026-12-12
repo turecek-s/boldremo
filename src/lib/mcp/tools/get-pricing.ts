@@ -14,7 +14,7 @@ const tiers = [
     features: ["Complete demolition", "Layout modifications", "Custom tile work", "New vanity & storage"],
   },
   {
-    title: "Luxury Spa Bathroom",
+    title: "Spa-style Master Bath",
     priceRange: "$35,000+",
     description: "Heated floors, premium finishes, custom showers",
     features: ["Heated flooring", "Frameless glass shower", "Premium materials", "Smart home features"],

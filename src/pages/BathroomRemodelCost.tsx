@@ -102,7 +102,7 @@ const BathroomRemodelCost = () => {
                   $15,000 to $35,000 depending on size, layout changes, and scope.
                 </p>
                 <p>
-                  <strong className="text-foreground">Luxury spa build</strong> with premium
+                  <strong className="text-foreground">Spa-style master bath</strong> with premium
                   finishes, heated floors, and custom details: $35,000 and up.
                 </p>
               </div>
@@ -143,7 +143,7 @@ const BathroomRemodelCost = () => {
                   $20,000 to $55,000+ total.
                 </p>
                 <p>
-                  <strong className="text-foreground">Luxury spa build:</strong> $50,000 and up.
+                  <strong className="text-foreground">Spa-style master bath:</strong> $50,000 and up.
                 </p>
                 <p>
                   These are realistic ranges based on completed BoldREMO projects in Houston.

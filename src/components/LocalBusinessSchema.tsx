@@ -79,7 +79,6 @@ const LocalBusinessSchema = () => {
       "Walk-in Shower Installation",
       "Tile Installation",
       "Flooring Installation",
-      "Custom Vanity Installation",
       "Shower Remodel",
       "Bathtub to Shower Conversion",
       "Spa Bathroom Design"
@@ -116,7 +115,7 @@ const LocalBusinessSchema = () => {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Luxury Spa Bathroom",
+            "name": "Spa-style Master Bath",
             "description": "Spa-inspired bathroom design and build with quality finishes"
           }
         }

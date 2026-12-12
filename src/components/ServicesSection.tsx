@@ -25,12 +25,12 @@ const packages = [
     popular: true,
   },
   {
-    title: "Luxury Spa Remodel",
+    title: "Spa-style Master Bath Remodel",
     description: "A more comfortable bathroom you actually look forward to using, with the extras already listed in this package.",
     features: ["Heated flooring", "Frameless glass shower", "Premium materials", "Smart home integration"],
     timeline: "21+ days",
     image: serviceBathroom,
-    alt: "Luxury spa bathroom remodel with heated floors and frameless shower in River Oaks",
+    alt: "Spa-style master bath remodel with heated floors and frameless shower in River Oaks",
   },
 ];
 
