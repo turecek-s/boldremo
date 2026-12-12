@@ -1,21 +1,14 @@
 import { Link } from "@/lib/router-compat";
 import { Button } from "@/components/ui/button";
-import { Bath, Sparkles, Crown, Phone } from "lucide-react";
+import { Sparkles, Crown, Phone } from "lucide-react";
 
 const pricingTiers = [
   {
-    icon: Bath,
-    title: "Guest / Hall Bathroom Remodel",
-    priceRange: "Full master bath remodels from $30,000.",
-    description: "Cosmetic updates, tile, fixtures, lighting",
-    features: ["New tile flooring", "Updated fixtures", "Modern lighting", "Fresh paint & finishes"],
-  },
-  {
     icon: Sparkles,
-    title: "Full Bathroom Renovation",
-    priceRange: "$18,000 – $32,000",
-    description: "Full demo, layout updates, custom tile",
-    features: ["Complete demolition", "Layout modifications", "Custom tile work", "New vanity & storage"],
+    title: "Full Master Bath Remodel",
+    priceRange: "From $30,000",
+    description: "A full gut master bath with a new shower, proper waterproofing, tile, vanity and fixtures.",
+    features: ["New shower with proper waterproofing", "New tile", "New vanity", "New fixtures"],
     popular: true,
   },
   {
@@ -40,7 +33,7 @@ export const PricingSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto mb-10">
           {pricingTiers.map((tier) => (
             <div
               key={tier.title}

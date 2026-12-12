@@ -97,12 +97,8 @@ function generateGuideEmailHtml(name: string): string {
         </div>
         <table style="width: 100%; border-collapse: collapse; margin-bottom: 16px;">
           <tr style="background-color: #faf9f7;">
-            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Guest/Hall Bathroom</td>
-            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; color: #2d3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">$8,500 – $16,000</td>
-          </tr>
-          <tr style="background-color: #ffffff;">
-            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Full Renovation</td>
-            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; color: #2d3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">$18,000 – $32,000</td>
+            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Full Master Bath Remodel</td>
+            <td style="padding: 16px 20px; border: 1px solid #e8e5e0; text-align: right; color: #2d3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">From $30,000</td>
           </tr>
           <tr style="background-color: #faf9f7;">
             <td style="padding: 16px 20px; border: 1px solid #e8e5e0; font-weight: 600; color: #1a365d; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Spa-style Master Bath</td>

@@ -17,7 +17,7 @@ const TubToShowerConversion = () => {
         name: "Can I just do the shower and skip the rest?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Full master bath remodels from $30,000.",
+          text: "Yes, we can do shower-only work. Most of our projects are full master bath remodels, which start at $30,000. For a shower-only job you get a written proposal with exact numbers after we see the space.",
         },
       },
       {
@@ -106,7 +106,7 @@ const TubToShowerConversion = () => {
                 What It Costs
               </h2>
               <p className="text-muted-foreground leading-relaxed">
-                Full master bath remodels from $30,000. Your finish materials, tile, toilet, vanity, fixtures, mirror, are on top of that. You get a written proposal with exact numbers before any work begins.
+                Most of our projects are full master bath remodels, which start at $30,000. Your finish materials, tile, toilet, vanity, fixtures, mirror, are on top of that. You get a written proposal with exact numbers before any work begins.
               </p>
             </article>
 
@@ -130,7 +130,7 @@ const TubToShowerConversion = () => {
                     Can I just do the shower and skip the rest?
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    Full master bath remodels from $30,000.
+                    Yes, we can do shower-only work. Most of our projects are full master bath remodels, which start at $30,000. For a shower-only job you get a written proposal with exact numbers after we see the space.
                   </p>
                 </div>
                 <div>

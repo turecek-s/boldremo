@@ -90,10 +90,6 @@ const BathroomRemodelCost = () => {
               <div className="space-y-3 text-muted-foreground leading-relaxed">
                 <p>Full master bath remodels from $30,000.</p>
                 <p>
-                  <strong className="text-foreground">Master bathroom full renovation:</strong>{" "}
-                  $15,000 to $35,000 depending on size, layout changes, and scope.
-                </p>
-                <p>
                   <strong className="text-foreground">Spa-style master bath</strong> with premium
                   finishes, heated floors, and custom details: $35,000 and up.
                 </p>
@@ -126,14 +122,7 @@ const BathroomRemodelCost = () => {
                 Total All-In Investment
               </h2>
               <div className="space-y-3 text-muted-foreground leading-relaxed">
-                <p>
-                  <strong className="text-foreground">Smaller full bathroom transformation:</strong>{" "}
-                  $10,000 to $21,000 total.
-                </p>
-                <p>
-                  <strong className="text-foreground">Master bathroom renovation:</strong>{" "}
-                  $20,000 to $55,000+ total.
-                </p>
+                <p>Full master bath remodels from $30,000.</p>
                 <p>
                   <strong className="text-foreground">Spa-style master bath:</strong> $50,000 and up.
                 </p>

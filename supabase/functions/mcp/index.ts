@@ -40,16 +40,10 @@ var get_company_info_default = defineTool({
 import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@0.25.1";
 var tiers = [
   {
-    title: "Guest / Hall Bathroom Remodel",
-    priceRange: "$8,000 \u2013 $15,000",
-    description: "Cosmetic updates, tile, fixtures, lighting",
-    features: ["New tile flooring", "Updated fixtures", "Modern lighting", "Fresh paint & finishes"]
-  },
-  {
-    title: "Full Bathroom Renovation",
-    priceRange: "$18,000 \u2013 $32,000",
-    description: "Full demo, layout updates, custom tile",
-    features: ["Complete demolition", "Layout modifications", "Custom tile work", "New vanity & storage"]
+    title: "Full Master Bath Remodel",
+    priceRange: "From $30,000",
+    description: "A full gut master bath with a new shower, proper waterproofing, tile, vanity and fixtures.",
+    features: ["New shower with proper waterproofing", "New tile", "New vanity", "New fixtures"]
   },
   {
     title: "Spa-style Master Bath",
