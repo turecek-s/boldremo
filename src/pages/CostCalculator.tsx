@@ -31,12 +31,10 @@ interface Step {
 const STEPS: Step[] = [
   {
     key: "size",
-    label: "How big is your bathroom?",
+    label: "How big is your master bathroom?",
     helper: "Approximate square footage of the room.",
     options: [
-      { value: "half", label: "Half bath", description: "~25 sq ft, toilet & sink only" },
-      { value: "small", label: "Small full bath", description: "~40 sq ft" },
-      { value: "standard", label: "Standard bathroom", description: "~60 sq ft" },
+      { value: "standard", label: "Standard master bath", description: "~60 sq ft" },
       { value: "large", label: "Large master bath", description: "~100+ sq ft" },
     ],
   },
@@ -45,7 +43,6 @@ const STEPS: Step[] = [
     label: "What scope are you planning?",
     helper: "This sets material quality and project complexity.",
     options: [
-      { value: "refresh", label: "Refresh", description: "New paint, fixtures, vanity, light updates" },
       { value: "midrange", label: "Mid-range remodel", description: "New tile, vanity, shower, lighting" },
       { value: "luxury", label: "Full master bath renovation", description: "Premium finishes, custom features, spa-level" },
     ],
@@ -108,7 +105,7 @@ const STEPS: Step[] = [
 
 const CostCalculator = () => {
   const [step, setStep] = useState(0);
-  const [answers, setAnswers] = useState<Partial<CalculatorInputs>>({});
+  const [answers, setAnswers] = useState<Partial<CalculatorInputs>>({ size: "large" });
   const [result, setResult] = useState<Result | null>(null);
 
   const currentStep = STEPS[step] ?? STEPS[0]!;
@@ -141,7 +138,7 @@ const CostCalculator = () => {
   };
 
   const handleReset = () => {
-    setAnswers({});
+    setAnswers({ size: "large" });
     setStep(0);
     setResult(null);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -299,8 +296,8 @@ const CostCalculator = () => {
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">What Affects the Cost of a Bathroom Remodel in Houston</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">Five choices drive most of the price:</p>
               <ul className="space-y-4 text-muted-foreground leading-relaxed list-disc pl-5">
-                <li><strong className="text-foreground">Size.</strong> A half bath is about 25 sq ft and a large master bath is 100+ sq ft, and more floor and wall area means more tile and labor.</li>
-                <li><strong className="text-foreground">Scope.</strong> A refresh updates paint, fixtures and the vanity. A mid-range remodel adds new tile and a new shower. A full master bath renovation adds premium finishes and custom features.</li>
+                <li><strong className="text-foreground">Size.</strong> A standard master bath is about 60 sq ft and a large master bath is 100+ sq ft, and more floor and wall area means more tile and labor.</li>
+                <li><strong className="text-foreground">Scope.</strong> A mid-range remodel adds new tile and a new shower. A full master bath renovation adds premium finishes and custom features.</li>
                 <li><strong className="text-foreground">Shower.</strong> Shower work is one of the biggest cost drivers, from keeping what you have to a walk-in glass shower with custom tile.</li>
                 <li><strong className="text-foreground">Tile.</strong> Standard ceramic runs about $12 to $20 per sq ft installed, porcelain about $18 to $32, and large-format premium porcelain about $35 to $70.</li>
                 <li><strong className="text-foreground">Plumbing changes.</strong> Keeping fixtures where they are costs less than moving the toilet, shower or sink, which means opening walls and re-routing pipes.</li>
@@ -312,7 +309,7 @@ const CostCalculator = () => {
           <div className="container-custom">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">How to Use Your Estimate</h2>
-              <p className="text-muted-foreground leading-relaxed">The calculator gives a range, not a quote. Exact pricing is set at an in-home consultation, where we see your space and agree on the scope. For a sense of typical numbers, tub to shower conversions start at $7,000 and most full bathroom remodels come in around $10,000 to $21,000 all in. You can read more in our <Link to="/bathroom-remodel-cost-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">bathroom remodel cost guide</Link>, or <Link to="/contact" className="text-primary underline underline-offset-2 hover:text-primary/80">contact us</Link> to book a consultation.</p>
+              <p className="text-muted-foreground leading-relaxed">The calculator gives a range, not a quote. Exact pricing is set at an in-home consultation, where we see your space and agree on the scope. For a sense of typical numbers, full master bath remodels start at $30,000, and spa-style master baths start at $35,000+. You can read more in our <Link to="/bathroom-remodel-cost-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">bathroom remodel cost guide</Link>, or <Link to="/contact" className="text-primary underline underline-offset-2 hover:text-primary/80">contact us</Link> to book a consultation.</p>
 
             </div>
           </div>

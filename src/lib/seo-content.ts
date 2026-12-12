@@ -224,7 +224,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Considering a walk-in tub for aging in place? See what a proper walk-in tub installation actually involves in a Houston bathroom remodel, from waterproofing to door seal testing.",
     bodyHtml: `
       <h1>Walk-In Tub Installation Houston: What Goes Into an Aging-in-Place Bathroom Remodel</h1>
-      <p>A walk-in tub installation in Houston involves floor leveling, full waterproofing, plumbing changes, door seal testing, and finish tile work. Labor and installation typically fall in the $8,000 to $15,000 range, with the tub unit and finish materials adding to that. BoldREMO installs walk-in tubs across Houston, the Heights, Bellaire, River Oaks, Kingwood, and Memorial. Call (832) 513-5737.</p>
+      <p>A walk-in tub installation in Houston involves floor leveling, full waterproofing, plumbing changes, door seal testing, and finish tile work. We install walk-in tubs as part of a full bathroom remodel. Full master bath remodels start at $30,000, and you get a written proposal with exact numbers after we see the space. BoldREMO serves Houston, the Heights, Bellaire, River Oaks, Kingwood, and Memorial. Call (832) 513-5737.</p>
     `,
   },
   "/blog/kingwood-bathroom-remodel": {
@@ -261,9 +261,9 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Houston Bathroom Remodel Cost Calculator</h1>
       <p>Use BoldREMO's free Houston bathroom remodel cost calculator to get a realistic price range for your project in under 60 seconds. Pricing is based on real Houston-area labor and material costs from our completed projects in Heights, Bellaire, River Oaks, Kingwood, Memorial, and across the greater Houston area.</p>
       <h2>How the Calculator Works</h2>
-      <p>Answer 7 quick questions about your bathroom: size, scope (refresh, mid-range, or full master bath renovation), Houston neighborhood, shower type, vanity count, tile grade, and any plumbing changes. The calculator returns a low–high price range with a complete cost breakdown across labor, tile, fixtures, vanity, plumbing, and contingency.</p>
+      <p>Answer 7 quick questions about your master bathroom: size, scope (mid-range or full master bath renovation), Houston neighborhood, shower type, vanity count, tile grade, and any plumbing changes. The calculator returns a low–high price range with a complete cost breakdown across labor, tile, fixtures, vanity, plumbing, and contingency.</p>
       <h2>Houston Bathroom Remodel Cost Ranges</h2>
-      <p>Half bath refresh: $4,500 – $9,000. Small full bath mid-range remodel: $14,000 – $22,000. Standard bathroom mid-range remodel: $18,000 – $28,000. Large master bath renovation: $45,000 – $85,000+. River Oaks and Memorial projects typically run 15-25% higher due to local rates and material expectations.</p>
+      <p>Full master bath remodels start at $30,000. Spa-style master baths start at $35,000+. The calculator never shows a range that starts below $30,000.</p>
       <h2>What Drives Bathroom Remodel Costs in Houston</h2>
       <p>Labor accounts for 40-50% of total cost. Tile material (ceramic, porcelain, or large-format premium porcelain) and the square footage covered have the biggest material impact. Walk-in glass showers and double vanities each add several thousand dollars. Moving plumbing fixtures requires opening walls and adds $1,200 – $4,500.</p>
       <h2>Get an Exact Quote</h2>

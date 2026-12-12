@@ -6,6 +6,7 @@ import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 import { Mail, RotateCcw, Calendar, CheckCircle2 } from "lucide-react";
+import { formatPriceRange } from "@/lib/calculator-pricing";
 import type { CalculatorInputs, CalculatorResult as Result } from "@/lib/calculator-pricing";
 
 interface Props {
@@ -75,7 +76,7 @@ export const CalculatorResult = ({ inputs, result, onReset }: Props) => {
           Estimated Project Range
         </p>
         <p className="text-4xl md:text-6xl font-serif font-bold text-primary mb-4">
-          ${result.low.toLocaleString()} – ${result.high.toLocaleString()}
+          {formatPriceRange(result.low, result.high)}
         </p>
         <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed">
           {result.summary}

@@ -40,6 +40,9 @@ export interface CalculatorResult {
   summary: string;
 }
 
+// No estimate may start below this amount
+export const MIN_REMODEL_PRICE = 30000;
+
 // Base costs by size (mid-point estimate before scope multiplier)
 const SIZE_BASE: Record<BathroomSize, number> = {
   half: 6500,
@@ -111,9 +114,14 @@ const SCOPE_LABEL: Record<ScopeLevel, string> = {
 const SIZE_LABEL: Record<BathroomSize, string> = {
   half: "half bath",
   small: "small full bath",
-  standard: "standard bathroom",
+  standard: "standard master bathroom",
   large: "large master bathroom",
 };
+
+export function formatPriceRange(low: number, high: number): string {
+  if (high <= low) return "From $" + low.toLocaleString();
+  return "$" + low.toLocaleString() + " – $" + high.toLocaleString();
+}
 
 export function calculateEstimate(inputs: CalculatorInputs): CalculatorResult {
   const sqft = SIZE_SQFT[inputs.size];
@@ -164,10 +172,17 @@ export function calculateEstimate(inputs: CalculatorInputs): CalculatorResult {
   breakdown.contingency = Math.round(subtotal * 0.12);
 
   const mid = subtotal + breakdown.contingency;
-  const low = Math.round(mid * 0.85 / 500) * 500;
-  const high = Math.round(mid * 1.15 / 500) * 500;
+  let low = Math.round(mid * 0.85 / 500) * 500;
+  let high = Math.round(mid * 1.15 / 500) * 500;
+  low = Math.max(low, MIN_REMODEL_PRICE);
+  high = Math.max(high, low);
 
-  const summary = `Based on a ${SIZE_LABEL[inputs.size]} ${SCOPE_LABEL[inputs.scope]} in ${NEIGHBORHOOD_LABEL[inputs.neighborhood]}, your project is estimated between $${low.toLocaleString()} and $${high.toLocaleString()}. This range reflects current Houston-area labor and material costs, includes a typical 12% contingency, and assumes mid-quality finishes within your selected scope. Final pricing depends on exact material selections, on-site conditions, and any change orders during the project.`;
+  const rangeText =
+    high <= low
+      ? `from $${low.toLocaleString()}`
+      : `between $${low.toLocaleString()} and $${high.toLocaleString()}`;
+
+  const summary = `Based on a ${SIZE_LABEL[inputs.size]} ${SCOPE_LABEL[inputs.scope]} in ${NEIGHBORHOOD_LABEL[inputs.neighborhood]}, your project is estimated ${rangeText}. This range reflects current Houston-area labor and material costs, includes a typical 12% contingency, and assumes mid-quality finishes within your selected scope. Final pricing depends on exact material selections, on-site conditions, and any change orders during the project.`;
 
   return { low, high, breakdown, summary };
 }

@@ -124,6 +124,11 @@ const BREAKDOWN_LABELS: Record<string, string> = {
   contingency: "12% Contingency",
 };
 
+function formatRange(low: number, high: number): string {
+  if (high <= low) return "From $" + low.toLocaleString();
+  return "$" + low.toLocaleString() + " – $" + high.toLocaleString();
+}
+
 function generateCustomerEmail(name: string, inputs: any, result: any): string {
   const safeName = escapeHtml(name);
   const breakdownRows = Object.entries(result.breakdown)
@@ -160,7 +165,7 @@ function generateCustomerEmail(name: string, inputs: any, result: any): string {
 
       <div style="background:linear-gradient(135deg,#fefcf3 0%,#faf6eb 100%);padding:32px;border-radius:4px;border-left:4px solid #c9a227;text-align:center;margin-bottom:36px;">
         <p style="margin:0 0 8px;font-size:13px;color:#8b6914;text-transform:uppercase;letter-spacing:2px;font-family:'Segoe UI',sans-serif;">Estimated Range</p>
-        <p style="margin:0;font-size:36px;font-weight:600;color:#1a365d;">$${result.low.toLocaleString()} – $${result.high.toLocaleString()}</p>
+        <p style="margin:0;font-size:36px;font-weight:600;color:#1a365d;">${formatRange(result.low, result.high)}</p>
       </div>
 
       <div style="margin-bottom:36px;">
@@ -208,7 +213,7 @@ function generateOwnerNotification(name: string, email: string, inputs: any, res
   <h2 style="color:#1a365d;border-bottom:2px solid #c9a227;padding-bottom:10px;">🧮 New Calculator Lead</h2>
   <p><strong>Name:</strong> ${escapeHtml(name)}</p>
   <p><strong>Email:</strong> <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></p>
-  <p><strong>Estimate range:</strong> $${result.low.toLocaleString()} – $${result.high.toLocaleString()}</p>
+  <p><strong>Estimate range:</strong> ${formatRange(result.low, result.high)}</p>
   <h3 style="color:#1a365d;margin-top:24px;">Inputs</h3>
   <ul style="line-height:1.8;">
     <li><strong>Size:</strong> ${SIZE_LABELS[inputs.size] || inputs.size}</li>
