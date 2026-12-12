@@ -12,6 +12,20 @@ export interface ContactSubmission {
   formType: "contact" | "partnership";
   /** Qualifying answers, one per line, already labeled. */
   detailLines: string[];
+  /** "bathroom-fit" for the fit form; absent for every other form. */
+  source?: string;
+  /** Fit form answers. They are already written out in the message. */
+  fitForm?: FitFormAnswers;
+}
+
+export const FIT_SOURCE = "bathroom-fit";
+
+export interface FitFormAnswers {
+  bathroom: string;
+  ownerOccupied: string;
+  budget: string;
+  heardFrom: string;
+  tierShown: string;
 }
 
 export interface CrmLead {
@@ -24,6 +38,13 @@ export interface CrmLead {
   formType: string;
   details: string;
   category?: "vendor";
+  // Sent only for fit form submissions.
+  source?: string;
+  bathroom?: string;
+  ownerOccupied?: string;
+  budget?: string;
+  heardFrom?: string;
+  tierShown?: string;
 }
 
 export interface SubmissionRow {
@@ -84,7 +105,7 @@ export function buildConfirmationEmail(firstName: string): { subject: string; te
     "",
     "In the meantime, feel free to look around:",
     "- Our bathroom remodeling work: https://www.boldremo.com",
-    "- Our bathroom cost calculator: https://www.boldremo.com/cost-calculator/",
+    "- See if BoldREMO is a fit for your bathroom: https://www.boldremo.com/bathroom-fit/",
     "",
     "Best regards,",
     "Stan Turecek",
@@ -97,7 +118,7 @@ export function buildConfirmationEmail(firstName: string): { subject: string; te
     "<p>In the meantime, feel free to look around:</p>",
     "<ul>",
     '<li>Our bathroom remodeling work: <a href="https://www.boldremo.com">https://www.boldremo.com</a></li>',
-    '<li>Our bathroom cost calculator: <a href="https://www.boldremo.com/cost-calculator/">https://www.boldremo.com/cost-calculator/</a></li>',
+    '<li>See if BoldREMO is a fit for your bathroom: <a href="https://www.boldremo.com/bathroom-fit/">https://www.boldremo.com/bathroom-fit/</a></li>',
     "</ul>",
     "<p>Best regards,<br>",
     "Stan Turecek<br>",
@@ -116,16 +137,24 @@ export async function processSubmission(sub: ContactSubmission, deps: FlowDeps):
   const details = sub.detailLines.join(" | ");
   const savedMessage = sub.detailLines.length > 0 ? `${sub.message}\n\n${sub.detailLines.join("\n")}` : sub.message;
 
+  // The fit form is always a contact form lead and is never sent through the sorter.
+  const isFit = sub.source === FIT_SOURCE;
+  const formType = isFit ? "contact" : sub.formType;
+
   // The sorter never throws on its own, but a possible client must survive any surprise.
   let result: Classification;
-  try {
-    result = await deps.classify({
-      firstName: sub.firstName, lastName: sub.lastName, email: sub.email, phone: sub.phone,
-      message: sub.message, details, formType: sub.formType,
-    });
-  } catch (e) {
-    logError(`Sorter failed: ${errorName(e)}`);
-    result = { category: "lead", reason: "Sorter failed, kept as lead", method: "fallback" };
+  if (isFit) {
+    result = { category: "lead", reason: "Fit form", method: "rules" };
+  } else {
+    try {
+      result = await deps.classify({
+        firstName: sub.firstName, lastName: sub.lastName, email: sub.email, phone: sub.phone,
+        message: sub.message, details, formType: sub.formType,
+      });
+    } catch (e) {
+      logError(`Sorter failed: ${errorName(e)}`);
+      result = { category: "lead", reason: "Sorter failed, kept as lead", method: "fallback" };
+    }
   }
 
   try {
@@ -150,9 +179,17 @@ export async function processSubmission(sub: ContactSubmission, deps: FlowDeps):
 
   const lead: CrmLead = {
     firstName: sub.firstName, lastName: sub.lastName, email: sub.email, phone: sub.phone,
-    message: sub.message, smsConsent: sub.smsConsent, formType: sub.formType, details,
+    message: sub.message, smsConsent: sub.smsConsent, formType, details,
   };
   if (result.category === "vendor") lead.category = "vendor";
+  if (isFit) {
+    lead.source = FIT_SOURCE;
+    lead.bathroom = sub.fitForm?.bathroom ?? "";
+    lead.ownerOccupied = sub.fitForm?.ownerOccupied ?? "";
+    lead.budget = sub.fitForm?.budget ?? "";
+    lead.heardFrom = sub.fitForm?.heardFrom ?? "";
+    lead.tierShown = sub.fitForm?.tierShown ?? "";
+  }
   try {
     await deps.forwardToCrm(lead);
   } catch (e) {
@@ -162,12 +199,15 @@ export async function processSubmission(sub: ContactSubmission, deps: FlowDeps):
   const safeFirstName = escapeHtml(sub.firstName);
   const safeLastName = escapeHtml(sub.lastName);
   const prefix = result.category === "vendor" ? "[Vendor]" : "[Lead]";
+  const subjectLabel = isFit ? "Fit form: " : "";
+  // Fit answers sit in the message one per line, so the owner email keeps those line breaks.
+  const messageHtml = isFit ? escapeHtml(sub.message).replace(/\r?\n/g, "<br>") : escapeHtml(sub.message);
   const submittedAt = (deps.now?.() ?? new Date()).toLocaleString();
   try {
     await deps.sendEmail({
       from: deps.gmailUser,
       to: deps.gmailUser,
-      subject: `${prefix} New Contact Form Submission from ${safeFirstName} ${safeLastName}`,
+      subject: `${prefix} ${subjectLabel}New Contact Form Submission from ${safeFirstName} ${safeLastName}`,
       html: `
           <h2>New Contact Form Submission</h2>
           <p><strong>Name:</strong> ${safeFirstName} ${safeLastName}</p>
@@ -176,7 +216,7 @@ export async function processSubmission(sub: ContactSubmission, deps: FlowDeps):
           <p><strong>SMS Consent:</strong> ${sub.smsConsent ? "Yes" : "No"}</p>
           ${sub.detailLines.map((line) => `<p>${escapeHtml(line)}</p>`).join("")}
           <h3>Message:</h3>
-          <p>${escapeHtml(sub.message)}</p>
+          <p>${messageHtml}</p>
           <hr>
           <p style="color: #666; font-size: 12px;">Submitted at: ${submittedAt}</p>
         `,
@@ -186,7 +226,7 @@ export async function processSubmission(sub: ContactSubmission, deps: FlowDeps):
   }
 
   // Only real leads from the contact form get a confirmation.
-  if (result.category === "lead" && sub.formType === "contact") {
+  if (result.category === "lead" && formType === "contact") {
     const mail = buildConfirmationEmail(sub.firstName);
     try {
       await deps.sendEmail({

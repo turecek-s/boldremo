@@ -1,7 +1,7 @@
 import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
-import { z } from "https://deno.land/x/zod@v3.22.4/mod.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { SMTPClient } from "https://deno.land/x/denomailer@1.6.0/mod.ts";
+import { FIT_SOURCE, parseContactRequest } from "./contact-schema.ts";
 import { classifySubmission } from "./lead-sorter.ts";
 import { processSubmission, type CrmLead, type OutgoingEmail } from "./process-submission.ts";
 
@@ -15,25 +15,6 @@ const corsHeaders = {
   "Access-Control-Allow-Headers":
     "authorization, x-client-info, apikey, content-type",
 };
-
-// Input validation schema
-const ContactSchema = z.object({
-  firstName: z.string().min(1, "First name is required").max(50, "First name too long").trim(),
-  lastName: z.string().min(1, "Last name is required").max(50, "Last name too long").trim(),
-  email: z.string().email("Invalid email address").max(100, "Email too long"),
-  phone: z.union([
-    z.literal(""),
-    z.string().min(10, "Phone number too short").max(20, "Phone number too long").regex(/^[\d\s\-\+\(\)]+$/, "Invalid phone format"),
-  ]).optional().default(""),
-  message: z.string().min(10, "Message too short").max(2000, "Message too long").trim(),
-  smsConsent: z.boolean().optional().default(false),
-  // Qualifying answers from the contact form. Optional so older callers keep working.
-  jobType: z.string().max(60, "Job type too long").trim().optional(),
-  area: z.string().max(60, "Area too long").trim().optional(),
-  timing: z.string().max(40, "Timing too long").trim().optional(),
-  designIdea: z.string().max(40, "Design answer too long").trim().optional(),
-});
-
 
 // Simple in-memory rate limiting (resets on function cold start)
 const rateLimitMap = new Map<string, { count: number; resetTime: number }>();
@@ -55,12 +36,6 @@ function checkRateLimit(clientIP: string): boolean {
 
   record.count++;
   return true;
-}
-
-// Honeypot check - if filled, it's a bot
-function isHoneypotFilled(data: Record<string, unknown>): boolean {
-  const honeypotValue = data.website;
-  return typeof honeypotValue === 'string' && honeypotValue.trim().length > 0;
 }
 
 // Forward a copy of the lead to the CRM. Never throws; never logs token or personal data.
@@ -137,7 +112,8 @@ const handler = async (req: Request): Promise<Response> => {
     const rawData = await req.json();
     
     // Honeypot check - silently reject bot submissions
-    if (isHoneypotFilled(rawData)) {
+    const parsed = parseContactRequest(rawData);
+    if (parsed.kind === "honeypot") {
       console.warn("Honeypot triggered - likely bot submission");
       // Return success to not alert the bot
       return new Response(JSON.stringify({ success: true }), {
@@ -147,14 +123,12 @@ const handler = async (req: Request): Promise<Response> => {
     }
 
     // Validate input
-    const validationResult = ContactSchema.safeParse(rawData);
-    
-    if (!validationResult.success) {
-      console.warn("Validation failed:", validationResult.error.errors);
+    if (parsed.kind === "invalid") {
+      console.warn("Validation failed:", parsed.issues);
       return new Response(
         JSON.stringify({ 
           error: "Invalid form data. Please check your inputs.",
-          details: validationResult.error.errors.map(e => e.message)
+          details: parsed.details
         }),
         {
           status: 400,
@@ -163,7 +137,8 @@ const handler = async (req: Request): Promise<Response> => {
       );
     }
 
-    const { firstName, lastName, email, phone, message, smsConsent, jobType, area, timing, designIdea } = validationResult.data;
+    const { firstName, lastName, email, phone, message, smsConsent, jobType, area, timing, designIdea } = parsed.data;
+    const isFitForm = parsed.data.source === FIT_SOURCE;
 
     // Qualifying answers, only the ones that were filled in
     const detailLines = [
@@ -180,8 +155,22 @@ const handler = async (req: Request): Promise<Response> => {
     const result = await processSubmission(
       {
         firstName, lastName, email, phone: phone ?? "", message, smsConsent: smsConsent ?? false,
-        formType: rawData?.formType === "partnership" ? "partnership" : "contact",
+        formType: !isFitForm && rawData?.formType === "partnership" ? "partnership" : "contact",
         detailLines,
+        // Fit form answers travel on their own; they are not added to detailLines
+        // because the message already lists them.
+        ...(isFitForm
+          ? {
+            source: FIT_SOURCE,
+            fitForm: {
+              bathroom: parsed.data.bathroom ?? "",
+              ownerOccupied: parsed.data.ownerOccupied ?? "",
+              budget: parsed.data.budget ?? "",
+              heardFrom: parsed.data.heardFrom ?? "",
+              tierShown: parsed.data.tierShown ?? "",
+            },
+          }
+          : {}),
       },
       {
         classify: (input) => classifySubmission(input),
