@@ -122,6 +122,7 @@ const Services = () => {
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">What Bathroom Remodeling Costs in Houston</h2>
               <p className="text-muted-foreground leading-relaxed">Full master bath remodels from $30,000. Use our <Link to="/cost-calculator/" className="text-primary underline underline-offset-2 hover:text-primary/80">cost calculator</Link> for a range based on your own bathroom, or read our <Link to="/bathroom-remodel-cost-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">bathroom remodel cost guide</Link>.</p>
               <p className="text-muted-foreground leading-relaxed">Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.</p>
+              <p className="text-muted-foreground leading-relaxed">Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
 
             </div>
           </div>

@@ -86,7 +86,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "What a Walk-In Tub Remodel Costs in Houston",
         paragraph:
-          "Because a walk-in tub install includes the tub unit itself plus plumbing changes, floor leveling, waterproofing, and finish work, pricing runs closer to a full bathroom transformation than a simple swap. We install walk-in tubs as part of a full bathroom remodel. Full master bath remodels start at $30,000, and you get a written proposal with exact numbers after we see the space.",
+          "Because a walk-in tub install includes the tub unit itself plus plumbing changes, floor leveling, waterproofing, and finish work, pricing runs closer to a full bathroom transformation than a simple swap. We install walk-in tubs as part of a full bathroom remodel. Full master bath remodels start at $30,000, and you get a written proposal with exact numbers after we see the space. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.",
       },
       {
         heading: "Questions to Ask Before You Hire",

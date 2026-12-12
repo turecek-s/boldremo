@@ -66,7 +66,7 @@ var get_pricing_default = defineTool2({
   annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false },
   handler: () => ({
     content: [{ type: "text", text: JSON.stringify(tiers, null, 2) }],
-    structuredContent: { tiers }
+    structuredContent: { tiers, materials: "Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you." }
   })
 });
 

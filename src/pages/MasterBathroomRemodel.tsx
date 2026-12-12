@@ -41,7 +41,7 @@ const questions = [
   },
   {
     question: "How much does a master bath remodel cost?",
-    answer: "Full master bath remodels from $30,000. The exact numbers are in your written proposal after we see the space.",
+    answer: "Full master bath remodels from $30,000. The exact numbers are in your written proposal after we see the space. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.",
   },
 ];
 
@@ -59,6 +59,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Master Bathroom Remodel",
+      description: "Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.",
       serviceType: "Master bathroom remodeling",
       areaServed: "Houston, TX",
       provider: { "@id": "https://www.boldremo.com/#organization" },
@@ -75,6 +76,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Guest & Hall Bath Remodel",
+      description: "Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.",
       serviceType: "Guest and hall bathroom remodeling",
       areaServed: "Houston, TX",
       provider: { "@id": "https://www.boldremo.com/#organization" },
@@ -103,6 +105,9 @@ const MasterBathroomRemodel = () => (
           </h1>
           <p className="text-lg text-foreground/85 leading-relaxed mb-6">
             Full master bath remodels from $30,000. One team does the work, and the owner, Stan, is hands-on. This is for homeowners who want a full master bath done right, with a smooth process.
+          </p>
+          <p className="text-base text-foreground/80 leading-relaxed mb-6">
+            Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.
           </p>
           <Button asChild size="lg">
             <Link to="/contact">Book Bathroom Consult</Link>

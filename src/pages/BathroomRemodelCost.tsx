@@ -77,8 +77,7 @@ const BathroomRemodelCost = () => {
               <p className="text-muted-foreground leading-relaxed">
                 BoldREMO charges for labor and installation materials, waterproofing,
                 GoBoard, thinset, grout, shower glass, and everything needed to do the
-                job right. You purchase your own finish materials, tile, toilet, vanity,
-                faucets, fixtures, mirror, and hardware. This means you control the look
+                job right. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers. This means you control the look
                 and the material budget. We control the quality of the work.
               </p>
             </article>

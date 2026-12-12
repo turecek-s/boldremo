@@ -35,7 +35,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>Plumbing Fixtures</h2>
       <p>Faucets, toilets, and sinks that work right and keep working. Every fixture is installed by licensed and registered plumbers.</p>
       <p>Call BoldREMO at (832) 513-5737 or email info@boldremo.com to book your bathroom consult.</p>
-      <p>Full master bath remodels from $30,000. Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.</p>
+      <p>Full master bath remodels from $30,000. Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
 
     `,
   },
@@ -43,12 +43,12 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     path: "/bathroom-remodel-cost-houston",
     title: "Bathroom Remodel Cost in Houston: What to Budget | BoldREMO",
     description:
-      "Real Houston bathroom remodel cost ranges from BoldREMO. See labor, materials you buy, and typical totals. Free rough estimates by phone or text.",
+      "Real Houston bathroom remodel cost ranges from BoldREMO. See labor, finish materials, and typical totals. Free rough estimates by phone or text.",
     bodyHtml: `
       <h1>How Much Does a Bathroom Remodel Cost in Houston?</h1>
       <p>The honest answer is it depends, but here's how BoldREMO breaks it down so you know what to expect before you call anyone.</p>
       <h2>How BoldREMO Pricing Works</h2>
-      <p>BoldREMO charges for labor and installation materials, waterproofing, GoBoard, thinset, grout, shower glass, and everything needed to do the job right. You purchase your own finish materials, tile, toilet, vanity, faucets, fixtures, mirror, and hardware.</p>
+      <p>BoldREMO charges for labor and installation materials, waterproofing, GoBoard, thinset, grout, shower glass, and everything needed to do the job right. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers.</p>
       <h2>What You Pay BoldREMO</h2>
       <p>Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays. Full master bath remodels from $30,000. Spa-style master bath $35,000 and up.</p>
       <p>Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
@@ -72,7 +72,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Full master bath remodels in Houston from $30,000. One team, hands-on owner, written scope and price, 2-year workmanship warranty.",
     bodyHtml: `
       <h1>Master Bathroom Remodel in Houston</h1>
-      <p>Full master bath remodels from $30,000.</p>
+      <p>Full master bath remodels from $30,000. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
     `,
   },
     "/tub-to-shower-conversion-houston": {
@@ -89,7 +89,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>What You Supply</h2>
       <p>You pick finish materials: tile, toilet, vanity and sink, faucet and hardware, light fixtures, mirror, and paint color.</p>
       <h2>What It Costs</h2>
-      <p>Most of our projects are full master bath remodels, which start at $30,000. Finish materials are on top of that. Written proposal with exact numbers before work begins.</p>
+      <p>Most of our projects are full master bath remodels, which start at $30,000. Finish materials are on top of that. Written proposal with exact numbers before work begins. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
       <h2>How Long It Takes</h2>
       <p>Most full bathroom transformations take 7 to 12 days.</p>
       <h2>FAQs</h2>
@@ -237,7 +237,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Considering a walk-in tub for aging in place? See what a proper walk-in tub installation actually involves in a Houston bathroom remodel, from waterproofing to door seal testing.",
     bodyHtml: `
       <h1>Walk-In Tub Installation Houston: What Goes Into an Aging-in-Place Bathroom Remodel</h1>
-      <p>A walk-in tub installation in Houston involves floor leveling, full waterproofing, plumbing changes, door seal testing, and finish tile work. We install walk-in tubs as part of a full bathroom remodel. Full master bath remodels start at $30,000, and you get a written proposal with exact numbers after we see the space. BoldREMO serves Houston, the Heights, Bellaire, River Oaks, Kingwood, and Memorial. Call (832) 513-5737.</p>
+      <p>A walk-in tub installation in Houston involves floor leveling, full waterproofing, plumbing changes, door seal testing, and finish tile work. We install walk-in tubs as part of a full bathroom remodel. Full master bath remodels start at $30,000, and you get a written proposal with exact numbers after we see the space. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. BoldREMO serves Houston, the Heights, Bellaire, River Oaks, Kingwood, and Memorial. Call (832) 513-5737.</p>
     `,
   },
   "/blog/kingwood-bathroom-remodel": {

@@ -106,7 +106,7 @@ const TubToShowerConversion = () => {
                 What It Costs
               </h2>
               <p className="text-muted-foreground leading-relaxed">
-                Most of our projects are full master bath remodels, which start at $30,000. Your finish materials, tile, toilet, vanity, fixtures, mirror, are on top of that. You get a written proposal with exact numbers before any work begins.
+                Most of our projects are full master bath remodels, which start at $30,000. Your finish materials, tile, toilet, vanity, fixtures, mirror, are on top of that. You get a written proposal with exact numbers before any work begins. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.
               </p>
             </article>
 

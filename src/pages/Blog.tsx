@@ -106,7 +106,7 @@ const Blog = () => {
           <div className="container-custom">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">Why We Publish Our Pricing</h2>
-              <p className="text-muted-foreground leading-relaxed mb-4">Quotes from different contractors can be hard to compare. We share our typical ranges so you know what to expect before you call. Full master bath remodels from $30,000.</p>
+              <p className="text-muted-foreground leading-relaxed mb-4">Quotes from different contractors can be hard to compare. We share our typical ranges so you know what to expect before you call. Full master bath remodels from $30,000. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
               <p className="text-muted-foreground leading-relaxed"><AreaLinkedText text="BoldREMO serves Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial." /></p>
 
             </div>
