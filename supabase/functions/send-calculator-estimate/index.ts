@@ -131,13 +131,6 @@ function formatRange(low: number, high: number): string {
 
 function generateCustomerEmail(name: string, inputs: any, result: any): string {
   const safeName = escapeHtml(name);
-  const breakdownRows = Object.entries(result.breakdown)
-    .map(([key, value]) => {
-      const label = BREAKDOWN_LABELS[key] || key;
-      return `<tr><td style="padding:14px 20px;border-bottom:1px solid #e8e5e0;color:#4a5568;font-family:'Segoe UI',sans-serif;">${label}</td><td style="padding:14px 20px;border-bottom:1px solid #e8e5e0;text-align:right;font-weight:600;color:#1a365d;font-family:'Segoe UI',sans-serif;">$${(value as number).toLocaleString()}</td></tr>`;
-    })
-    .join("");
-
   const inputRows = `
     <tr><td style="padding:10px 16px;border-bottom:1px solid #e8e5e0;color:#718096;font-size:13px;font-family:'Segoe UI',sans-serif;">Bathroom size</td><td style="padding:10px 16px;border-bottom:1px solid #e8e5e0;text-align:right;color:#1a365d;font-size:13px;font-family:'Segoe UI',sans-serif;">${SIZE_LABELS[inputs.size] || inputs.size}</td></tr>
     <tr><td style="padding:10px 16px;border-bottom:1px solid #e8e5e0;color:#718096;font-size:13px;font-family:'Segoe UI',sans-serif;">Scope</td><td style="padding:10px 16px;border-bottom:1px solid #e8e5e0;text-align:right;color:#1a365d;font-size:13px;font-family:'Segoe UI',sans-serif;">${SCOPE_LABELS[inputs.scope] || inputs.scope}</td></tr>
@@ -173,11 +166,9 @@ function generateCustomerEmail(name: string, inputs: any, result: any): string {
         <table style="width:100%;border-collapse:collapse;background-color:#faf9f7;border-radius:4px;overflow:hidden;">${inputRows}</table>
       </div>
 
-      <div style="margin-bottom:36px;">
-        <h2 style="color:#1a365d;font-size:20px;margin:0 0 16px;font-weight:400;border-left:4px solid #c9a227;padding-left:14px;">Estimated Cost Breakdown</h2>
-        <table style="width:100%;border-collapse:collapse;">${breakdownRows}</table>
-        <p style="font-size:13px;color:#718096;margin:14px 0 0;font-style:italic;font-family:'Segoe UI',sans-serif;">Breakdown shows the mid-point of your estimated range. Final pricing depends on exact selections and site conditions.</p>
-      </div>
+      <p style="font-size:16px;line-height:1.8;margin:0 0 36px;color:#4a5568;font-family:'Segoe UI',sans-serif;">
+        Your written proposal after we see the space has the exact numbers.
+      </p>
 
       <div style="background:linear-gradient(135deg,#1a365d 0%,#2c5282 100%);padding:36px;border-radius:4px;text-align:center;margin-top:40px;">
         <h2 style="color:#ffffff;margin:0 0 12px;font-size:24px;font-weight:400;">Ready for an exact quote?</h2>

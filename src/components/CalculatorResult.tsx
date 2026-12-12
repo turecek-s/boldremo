@@ -15,24 +15,12 @@ interface Props {
   onReset: () => void;
 }
 
-const BREAKDOWN_LABELS: Record<keyof Result["breakdown"], string> = {
-  labor: "Labor & Installation",
-  tile: "Tile",
-  fixtures: "Fixtures & Lighting",
-  vanity: "Vanity & Cabinetry",
-  plumbing: "Plumbing Changes",
-  shower: "Shower / Tub Conversion",
-  contingency: "12% Contingency",
-};
-
 export const CalculatorResult = ({ inputs, result, onReset }: Props) => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [emailSent, setEmailSent] = useState(false);
   const { toast } = useToast();
-
-  const total = Object.values(result.breakdown).reduce((a, b) => a + b, 0);
 
   const handleEmailSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -83,69 +71,9 @@ export const CalculatorResult = ({ inputs, result, onReset }: Props) => {
         </p>
       </div>
 
-      {/* Breakdown bar */}
-      <div className="bg-background rounded-lg p-6 md:p-8 border border-border">
-        <h3 className="text-xl font-serif font-semibold text-foreground mb-6">
-          Estimated Cost Breakdown
-        </h3>
-
-        {/* Visual bar */}
-        <div className="flex h-4 rounded-full overflow-hidden mb-6 bg-muted">
-          {(Object.keys(result.breakdown) as Array<keyof Result["breakdown"]>).map((key, idx) => {
-            const value = result.breakdown[key];
-            const pct = (value / total) * 100;
-            const colors = [
-              "bg-primary",
-              "bg-primary/80",
-              "bg-primary/60",
-              "bg-primary/45",
-              "bg-primary/30",
-              "bg-primary/20",
-              "bg-muted-foreground/40",
-            ];
-            return (
-              <div
-                key={key}
-                className={colors[idx]}
-                style={{ width: `${pct}%` }}
-                title={`${BREAKDOWN_LABELS[key]}: $${value.toLocaleString()}`}
-              />
-            );
-          })}
-        </div>
-
-        {/* Itemized list */}
-        <div className="grid sm:grid-cols-2 gap-3">
-          {(Object.keys(result.breakdown) as Array<keyof Result["breakdown"]>).map((key, idx) => {
-            const value = result.breakdown[key];
-            const colors = [
-              "bg-primary",
-              "bg-primary/80",
-              "bg-primary/60",
-              "bg-primary/45",
-              "bg-primary/30",
-              "bg-primary/20",
-              "bg-muted-foreground/40",
-            ];
-            return (
-              <div key={key} className="flex items-center justify-between text-sm">
-                <div className="flex items-center gap-3">
-                  <span className={`w-3 h-3 rounded-sm ${colors[idx]}`} />
-                  <span className="text-foreground">{BREAKDOWN_LABELS[key]}</span>
-                </div>
-                <span className="font-medium text-foreground">
-                  ${value.toLocaleString()}
-                </span>
-              </div>
-            );
-          })}
-        </div>
-
-        <p className="text-xs text-muted-foreground mt-6 leading-relaxed">
-          Breakdown shows the mid-point of your estimated range. Actual costs vary based on
-          specific selections, site conditions, and any scope changes.
-        </p>
-      </div>
+      <p className="text-center text-muted-foreground">
+        Your written proposal after we see the space has the exact numbers.
+      </p>
 
       {/* CTAs */}
       <div className="bg-primary text-primary-foreground rounded-lg p-8 md:p-10 text-center">
