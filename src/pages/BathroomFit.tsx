@@ -34,19 +34,19 @@ const spaMasterTier = pricingTiers[1]!;
 const guestHallTier = pricingTiers[2]!;
 
 export function getMatchingTierTitles(bathroom: string, budget: string): string[] {
-  if (bathroom === "Guest/hall" || budget === "$15k+") {
+  if (bathroom === "Guest/hall") {
     return [guestHallTier.title];
   }
 
-  if (bathroom === "Master" && budget === "$35k+") {
-    return [spaMasterTier.title];
-  }
-
-  if (bathroom === "Master" && (budget === "$30k+" || budget === "Not sure")) {
-    return [fullMasterTier.title];
+  if (bathroom === "Master") {
+    if (budget === "$35k+") return [spaMasterTier.title];
+    if (budget === "$15k+" || budget === "$30k+" || budget === "Not sure") {
+      return [fullMasterTier.title];
+    }
   }
 
   if (bathroom === "Other") {
+    if (budget === "$15k+") return [guestHallTier.title];
     if (budget === "$30k+") return [fullMasterTier.title];
     if (budget === "$35k+") return [spaMasterTier.title];
     if (budget === "Not sure") {
