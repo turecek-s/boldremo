@@ -17,7 +17,7 @@ const TubToShowerConversion = () => {
         name: "Can I just do the shower and skip the rest?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, shower-only conversions start at $7,000 for labor and installation materials.",
+          text: "Full master bath remodels from $30,000.",
         },
       },
       {
@@ -106,14 +106,7 @@ const TubToShowerConversion = () => {
                 What It Costs
               </h2>
               <p className="text-muted-foreground leading-relaxed">
-                BoldREMO's labor and installation materials for a full
-                tub-to-shower bathroom transformation run $8,000 to $15,000
-                depending on bathroom size and scope. Your finish materials,
-                tile, toilet, vanity, fixtures, mirror, are on top of that. A
-                realistic budget for finish materials on a smaller bathroom runs
-                $2,000 to $6,000 depending on what you choose. So your total
-                all-in investment is typically $10,000 to $21,000. You get a
-                written proposal with exact numbers before any work begins.
+                Full master bath remodels from $30,000. Your finish materials, tile, toilet, vanity, fixtures, mirror, are on top of that. You get a written proposal with exact numbers before any work begins.
               </p>
             </article>
 
@@ -137,8 +130,7 @@ const TubToShowerConversion = () => {
                     Can I just do the shower and skip the rest?
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    Yes, shower-only conversions start at $7,000 for labor and
-                    installation materials.
+                    Full master bath remodels from $30,000.
                   </p>
                 </div>
                 <div>

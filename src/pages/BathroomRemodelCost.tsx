@@ -88,15 +88,7 @@ const BathroomRemodelCost = () => {
                 What You Pay BoldREMO, Labor and Installation Materials
               </h2>
               <div className="space-y-3 text-muted-foreground leading-relaxed">
-                <p>
-                  <strong className="text-foreground">Shower-only conversion:</strong>{" "}
-                  starting at $7,000.
-                </p>
-                <p>
-                  <strong className="text-foreground">Full bathroom transformation</strong>{" "}
-                  (shower, floor tile, vanity, toilet, fixtures, mirror, paint): $8,000 to
-                  $15,000 depending on size and scope.
-                </p>
+                <p>Full master bath remodels from $30,000.</p>
                 <p>
                   <strong className="text-foreground">Master bathroom full renovation:</strong>{" "}
                   $15,000 to $35,000 depending on size, layout changes, and scope.

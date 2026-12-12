@@ -49,7 +49,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>How BoldREMO Pricing Works</h2>
       <p>BoldREMO charges for labor and installation materials, waterproofing, GoBoard, thinset, grout, shower glass, and everything needed to do the job right. You purchase your own finish materials, tile, toilet, vanity, faucets, fixtures, mirror, and hardware.</p>
       <h2>What You Pay BoldREMO</h2>
-      <p>Shower-only conversion starting at $7,000. Full bathroom transformation $8,000 to $15,000. Master bathroom renovation $15,000 to $35,000. Spa-style master bath $35,000 and up.</p>
+      <p>Full master bath remodels from $30,000. Master bathroom renovation $15,000 to $35,000. Spa-style master bath $35,000 and up.</p>
       <h2>What You Budget for Finish Materials</h2>
       <p>Smaller bathroom $2,000 to $6,000. Master bathroom $5,000 to $20,000+. Material costs vary significantly based on where you shop.</p>
       <h2>Total All-In Investment</h2>
@@ -76,11 +76,11 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>What You Supply</h2>
       <p>You pick finish materials: tile, toilet, vanity and sink, faucet and hardware, light fixtures, mirror, and paint color.</p>
       <h2>What It Costs</h2>
-      <p>Labor and installation materials run $8,000 to $15,000. Finish materials typically $2,000 to $6,000 on top. Total all-in $10,000 to $21,000. Written proposal with exact numbers before work begins.</p>
+      <p>Full master bath remodels from $30,000. Finish materials are on top of that. Written proposal with exact numbers before work begins.</p>
       <h2>How Long It Takes</h2>
       <p>Most full bathroom transformations take 7 to 12 days.</p>
       <h2>FAQs</h2>
-      <p>Shower-only conversions start at $7,000. We work with tile you've purchased. We install frameless glass through a local Houston supplier.</p>
+      <p>Full master bath remodels from $30,000. We work with tile you've purchased. We install frameless glass through a local Houston supplier.</p>
       <p>Call BoldREMO at (832) 513-5737 or email info@boldremo.com. Serving Heights, Bellaire, River Oaks, Kingwood, Memorial, and all of Houston.</p>
     `,
   },
