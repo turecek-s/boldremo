@@ -2,7 +2,7 @@ import { Link } from "@/lib/router-compat";
 import { Button } from "@/components/ui/button";
 import { Sparkles, Crown, Phone, Bath } from "lucide-react";
 
-const pricingTiers = [
+export const pricingTiers = [
   {
     icon: Sparkles,
     title: "Full Master Bath Remodel",

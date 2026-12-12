@@ -150,6 +150,16 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <p>Download our free planning checklist or call BoldREMO at (832) 513-5737.</p>
     `,
   },
+  "/bathroom-fit": {
+    path: "/bathroom-fit",
+    title: "Is BoldREMO a Fit? | BoldREMO",
+    description:
+      "Answer a few quick questions to see which BoldREMO bathroom remodel option fits your Houston home.",
+    bodyHtml: `
+      <h1>Is BoldREMO a fit for your bathroom?</h1>
+      <p>Answer a few quick questions to see which bathroom remodel option fits your home.</p>
+    `,
+  },
   "/contact": {
     path: "/contact",
     title: "Contact BoldREMO | Houston Bathroom Remodeling Consultation",

@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as BathroomFitRouteImport } from './routes/bathroom-fit'
 import { Route as BathroomRemodelCostHoustonRouteImport } from './routes/bathroom-remodel-cost-houston'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CostCalculatorRouteImport } from './routes/cost-calculator'
@@ -47,6 +48,11 @@ const AboutRoute = AboutRouteImport.update({
 const AdminRoute = AdminRouteImport.update({
   id: '/admin',
   path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BathroomFitRoute = BathroomFitRouteImport.update({
+  id: '/bathroom-fit',
+  path: '/bathroom-fit',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BathroomRemodelCostHoustonRoute =
@@ -162,6 +168,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
+  '/bathroom-fit': typeof BathroomFitRoute
   '/bathroom-remodel-cost-houston': typeof BathroomRemodelCostHoustonRoute
   '/contact': typeof ContactRoute
   '/cost-calculator': typeof CostCalculatorRoute
@@ -188,6 +195,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
+  '/bathroom-fit': typeof BathroomFitRoute
   '/bathroom-remodel-cost-houston': typeof BathroomRemodelCostHoustonRoute
   '/contact': typeof ContactRoute
   '/cost-calculator': typeof CostCalculatorRoute
@@ -215,6 +223,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
+  '/bathroom-fit': typeof BathroomFitRoute
   '/bathroom-remodel-cost-houston': typeof BathroomRemodelCostHoustonRoute
   '/contact': typeof ContactRoute
   '/cost-calculator': typeof CostCalculatorRoute
@@ -243,6 +252,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin'
+    | '/bathroom-fit'
     | '/bathroom-remodel-cost-houston'
     | '/contact'
     | '/cost-calculator'
@@ -269,6 +279,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin'
+    | '/bathroom-fit'
     | '/bathroom-remodel-cost-houston'
     | '/contact'
     | '/cost-calculator'
@@ -295,6 +306,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin'
+    | '/bathroom-fit'
     | '/bathroom-remodel-cost-houston'
     | '/contact'
     | '/cost-calculator'
@@ -322,6 +334,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AdminRoute: typeof AdminRoute
+  BathroomFitRoute: typeof BathroomFitRoute
   BathroomRemodelCostHoustonRoute: typeof BathroomRemodelCostHoustonRoute
   ContactRoute: typeof ContactRoute
   CostCalculatorRoute: typeof CostCalculatorRoute
@@ -366,6 +379,13 @@ declare module '@tanstack/react-router' {
       path: '/admin'
       fullPath: '/admin'
       preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bathroom-fit': {
+      id: '/bathroom-fit'
+      path: '/bathroom-fit'
+      fullPath: '/bathroom-fit'
+      preLoaderRoute: typeof BathroomFitRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/bathroom-remodel-cost-houston': {
@@ -522,6 +542,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AdminRoute: AdminRoute,
+  BathroomFitRoute: BathroomFitRoute,
   BathroomRemodelCostHoustonRoute: BathroomRemodelCostHoustonRoute,
   ContactRoute: ContactRoute,
   CostCalculatorRoute: CostCalculatorRoute,
