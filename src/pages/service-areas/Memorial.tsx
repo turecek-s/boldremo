@@ -157,7 +157,7 @@ const Memorial = () => {
                 How Our Pricing Works
               </h3>
               <p>
-                You stay in control of the finish budget. You pick and buy the tile, vanity, fixtures, and lighting, and our invoice covers labor plus the installation materials that hold it all together: thinset, grout, backerboard, fasteners, and plumbing rough-in parts. Two separate numbers, and no markup on anything we didn't buy.
+                You stay in control of the finish budget. You choose your finishes (tile, vanity, fixtures, glass), and you can buy them yourself or let us source them through our trade suppliers, ordered, checked and delivered for you, and our invoice covers labor plus the installation materials that hold it all together: thinset, grout, backerboard, fasteners, and plumbing rough-in parts. Two separate numbers, and no markup on anything we didn't buy.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How to Get Started

@@ -92,7 +92,7 @@ const TubToShowerConversion = () => {
                 What You Supply
               </h2>
               <p className="text-muted-foreground leading-relaxed">
-                You choose and purchase your finish materials, the pieces you
+                You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. These are the pieces you
                 actually see every day. That includes: tile (floor and shower
                 walls), toilet, vanity and sink, faucet and hardware, light
                 fixtures, mirror, and paint color. We can help you think through

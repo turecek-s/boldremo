@@ -155,7 +155,7 @@ const Kingwood = () => {
                 How Our Pricing Works
               </h3>
               <p>
-                Here's how it works. You buy the finish materials, tile, vanity, fixtures, lighting, at whatever price fits your budget. We bill separately for labor and the installation materials that go behind them: thinset, grout, backerboard, fasteners, and plumbing rough-in parts. If we didn't buy it, we don't mark it up.
+                Here's how it works. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. We bill separately for labor and the installation materials that go behind them: thinset, grout, backerboard, fasteners, and plumbing rough-in parts. If we didn't buy it, we don't mark it up.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How to Get Started

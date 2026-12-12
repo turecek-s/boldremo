@@ -154,7 +154,7 @@ const Bellaire = () => {
                 How Our Pricing Works
               </h3>
               <p>
-                Family budgets deserve clear numbers. We price our labor and installation materials as one part of the bill, and the finish materials you supply as another. You shop for tile, a vanity, fixtures, and lighting at the price points that suit your household, and we handle the installation. There's no markup on materials we didn't buy.
+                Family budgets deserve clear numbers. We price our labor and installation materials as one part of the bill, and your finishes as another. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. We handle the installation. There's no markup on materials we didn't buy.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How to Get Started

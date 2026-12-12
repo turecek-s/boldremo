@@ -153,7 +153,7 @@ const RiverOaks = () => {
                 How Our Pricing Works
               </h3>
               <p>
-                Our pricing is built to sit cleanly alongside your design team's budget. Labor and installation materials are billed by us; finish materials come from you, either through your designer or purchased directly. That way the line between our work and your tile, fixtures, and cabinetry is always visible, and we never mark up materials we didn't buy.
+                Our pricing is built to sit cleanly alongside your design team's budget. Labor and installation materials are billed by us; you choose your finishes (tile, vanity, fixtures, glass), and you can buy them yourself or let us source them through our trade suppliers, ordered, checked and delivered for you. That way the line between our work and your tile, fixtures, and cabinetry is always visible, and we never mark up materials we didn't buy.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How to Get Started
