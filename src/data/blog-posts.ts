@@ -14,6 +14,8 @@ export type BlogSection = {
   bullets?: BlogBullet[];
   /** Area names to link to their area pages (first mention each). */
   linkAreas?: string[];
+  /** Optional inline link for the first matching phrase in this paragraph. */
+  inlineLink?: { text: string; to: string };
 };
 
 export type BlogPost = {
@@ -168,7 +170,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Planning a Bathroom Remodel in Kingwood or Houston?',
         linkAreas: ['Kingwood'],
-        paragraph: 'Our team has remodeled 200+ bathrooms across the Houston area, including Kingwood, the Heights, Bellaire, Memorial and River Oaks. If your bathroom has dated tile, an old tub or a vanity that no longer works for you, contact BoldREMO to talk about your Kingwood bathroom remodel and get an estimate.',
+        inlineLink: { text: 'master bathroom remodel', to: '/master-bathroom-remodel-houston/' },
+        paragraph: 'Our team has remodeled 200+ bathrooms across the Houston area, including Kingwood, the Heights, Bellaire, Memorial and River Oaks. If your bathroom has dated tile, an old tub or a vanity that no longer works for you, contact BoldREMO to talk about your Kingwood bathroom remodel and get an estimate. If you are planning a full master bathroom remodel, see our master bathroom remodel page.',
       },
     ],
     gallery: [

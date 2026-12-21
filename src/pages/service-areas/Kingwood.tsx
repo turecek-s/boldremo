@@ -80,7 +80,7 @@ const Kingwood = () => {
                   Kingwood's Trusted Bathroom Remodeling Experts
                 </h2>
                 <p className="text-muted-foreground mb-6">
-                  If your Kingwood bathroom still has a garden tub nobody uses or a worn fiberglass surround, you can have a room that works better every day. Whether you're updating a master bath in Kings Manor or renovating a guest bathroom in Forest Cove, BoldREMO brings over a decade of hands-on experience to every project.
+                  If your Kingwood bathroom still has a garden tub nobody uses or a worn fiberglass surround, you can have a room that works better every day. Whether you're updating a <Link to="/master-bathroom-remodel-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">master bath</Link> in Kings Manor or renovating a guest bathroom in Forest Cove, BoldREMO brings over a decade of hands-on experience to every project.
                 </p>
                 <p className="text-muted-foreground mb-8">
                   We build for Kingwood conditions. Showers are properly waterproofed to handle the humidity, and tile work is planned around the soil movement that affects older foundations here, so the finished bathroom holds up.

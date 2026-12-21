@@ -48,6 +48,34 @@ const TikTokEmbed = ({ url }: { url: string }) => {
   );
 };
 
+const InlineLinkedText = ({
+  text,
+  inlineLink,
+  linkAreas,
+}: {
+  text: string;
+  inlineLink: { text: string; to: string };
+  linkAreas?: string[];
+}) => {
+  const linkIndex = text.indexOf(inlineLink.text);
+  if (linkIndex === -1) {
+    return linkAreas ? <AreaLinkedText text={text} only={linkAreas} /> : <>{text}</>;
+  }
+
+  const before = text.slice(0, linkIndex);
+  const after = text.slice(linkIndex + inlineLink.text.length);
+
+  return (
+    <>
+      {linkAreas ? <AreaLinkedText text={before} only={linkAreas} /> : before}
+      <Link to={inlineLink.to} className="text-primary underline underline-offset-2 hover:text-primary/80">
+        {inlineLink.text}
+      </Link>
+      {linkAreas ? <AreaLinkedText text={after} only={linkAreas} /> : after}
+    </>
+  );
+};
+
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
   const post = getBlogPost(slug);
@@ -142,7 +170,13 @@ const BlogPost = () => {
                   </h2>
                 )}
                 <p className="text-muted-foreground leading-relaxed">
-                  {section.linkAreas ? (
+                  {section.inlineLink ? (
+                    <InlineLinkedText
+                      text={section.paragraph}
+                      inlineLink={section.inlineLink}
+                      linkAreas={section.linkAreas}
+                    />
+                  ) : section.linkAreas ? (
                     <AreaLinkedText text={section.paragraph} only={section.linkAreas} />
                   ) : (
                     section.paragraph

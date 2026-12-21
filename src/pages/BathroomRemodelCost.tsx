@@ -88,7 +88,7 @@ const BathroomRemodelCost = () => {
               </h2>
               <div className="space-y-3 text-muted-foreground leading-relaxed">
                 <p>Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.</p>
-                <p>Full master bath remodels from $30,000.</p>
+                <p>Full <Link to="/master-bathroom-remodel-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">master bath remodels</Link> from $30,000.</p>
                 <p>
                   <strong className="text-foreground">Spa-style master bath</strong> with premium
                   finishes, heated floors, and custom details: $35,000 and up.

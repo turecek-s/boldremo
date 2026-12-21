@@ -89,6 +89,7 @@ export const Footer = () => {
                   { name: "About Us", path: "/about" },
                   { name: "Services", path: "/services" },
                   { name: "Tub to Shower Conversion", path: "/tub-to-shower-conversion-houston" },
+                  { name: "Master Bathroom Remodel", path: "/master-bathroom-remodel-houston/" },
                   { name: "Bathroom Remodel Cost", path: "/bathroom-remodel-cost-houston" },
                   { name: "Is BoldREMO a Fit?", path: "/bathroom-fit" },
                   { name: "Blog", path: "/blog" },

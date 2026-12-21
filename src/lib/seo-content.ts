@@ -50,7 +50,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>How BoldREMO Pricing Works</h2>
       <p>BoldREMO charges for labor and installation materials, waterproofing, GoBoard, thinset, grout, shower glass, and everything needed to do the job right. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers.</p>
       <h2>What You Pay BoldREMO</h2>
-      <p>Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays. Full master bath remodels from $30,000. Spa-style master bath $35,000 and up.</p>
+      <p>Guest &amp; Hall Bath Remodel, from $15,000. Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays. Full <a href="/master-bathroom-remodel-houston/">master bath remodels</a> from $30,000. Spa-style master bath $35,000 and up.</p>
       <p>Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
       <h2>What You Budget for Finish Materials</h2>
       <p>Smaller bathroom $2,000 to $6,000. Master bathroom $5,000 to $20,000+. Material costs vary significantly based on where you shop.</p>
@@ -89,7 +89,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h2>Your Finishes</h2>
       <p>You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. Finishes include: tile, toilet, vanity and sink, faucet and hardware, light fixtures, mirror, and paint color.</p>
       <h2>What It Costs</h2>
-      <p>Most of our projects are full master bath remodels, which start at $30,000. Finish materials are on top of that. Written proposal with exact numbers before work begins. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
+      <p>Most of our projects are full <a href="/master-bathroom-remodel-houston/">master bath remodels</a>, which start at $30,000. Finish materials are on top of that. Written proposal with exact numbers before work begins. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
       <h2>How Long It Takes</h2>
       <p>Most full bathroom transformations take 7 to 12 days.</p>
       <h2>FAQs</h2>
@@ -188,6 +188,11 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <p>A bathroom that stays dry in Houston humidity and is easier to use every day. BoldREMO is one team that handles the whole remodel across Houston neighborhoods including Heights, Bellaire, River Oaks, Kingwood, Memorial, West University, and Montrose. Every shower gets proper waterproofing, plumbing and electrical work is done by licensed and registered plumbers and electricians, and each job is backed by a 2-year workmanship warranty.</p>
       <h2>Houston Bathroom Remodeling Services</h2>
       <p>Complete bathroom renovations, custom tile installation, shower and tub conversions, vanity and countertop installation, plumbing fixture upgrades, and flooring services.</p>
+      <h2>What Houston homeowners deal with in older bathrooms</h2>
+      <p>Older Houston homes often have aging plumbing, worn subfloors, and bathrooms that were not waterproofed well. In Houston humidity, moisture behind tile can lead to soft floors and mold, so the prep matters as much as the finish. A new surface cannot solve a problem that is still hidden underneath it.</p>
+      <p>Many homeowners want to replace a dated tub they rarely use with a walk-in shower that is easier to get in and out of. Full <a href="/master-bathroom-remodel-houston/">master bathroom remodels</a> and guest or hall bathroom remodels are common projects, especially when several finishes and fixtures are ready to be updated together. The right scope depends on how the room is used and what needs attention behind the walls.</p>
+      <p>We check the subfloor and plumbing before new tile goes in, and every shower gets proper waterproof prep. Plumbing and electrical work is done by licensed and registered plumbers and electricians. You get a clear written scope before work starts, one team handles the job start to finish, and every job is backed by a 2-year workmanship warranty.</p>
+      <p>That process helps us deal with the cause of wear, not just cover it up. It also gives you a clear picture of what is included before you approve the work. If you are comparing options for an older bathroom, <a href="/bathroom-fit/">see if BoldREMO is a fit for your project</a> and tell us what you want to change.</p>
       <p>Call BoldREMO at (832) 513-5737 or email info@boldremo.com to book your Houston bathroom consult.</p>
     `,
   },
@@ -237,7 +242,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       "Bathroom remodeling guides, project breakdowns, and honest cost information from BoldREMO, Houston's bathroom remodeling company.",
     bodyHtml: `
       <h1>BoldREMO Blog</h1>
-      <p>Project breakdowns, honest pricing, and practical guidance from the BoldREMO bathroom remodeling crew serving Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial. Call (832) 513-5737.</p>
+      <p>Project breakdowns, honest pricing, and practical guidance from the BoldREMO bathroom remodeling crew serving Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial. Call (832) 513-5737. Planning a <a href="/master-bathroom-remodel-houston/">master bathroom remodel</a>?</p>
     `,
   },
   "/blog/walk-in-tub-installation-houston": {
@@ -259,6 +264,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     bodyHtml: `
       <h1>Kingwood Bathroom Remodel: Dated Tile Tub Surround to a Bright Modern Bath</h1>
       <p>In this Kingwood bathroom remodel, we replaced a dated square-tile tub surround, speckled floor tile and a tired vanity with large-format wall tile to the ceiling, a full-width blush tile niche, brushed gold fixtures and a furniture-style vanity. For this Kingwood bathroom remodel, the goal was a bathroom that feels bright and calm, is easy to clean in Houston humidity, and shows the kind of finish work we do for clients every day. The whole remodel took two weeks. Our team has remodeled 200+ bathrooms across the Houston area, including Kingwood, the Heights, Bellaire, Memorial and River Oaks.</p>
+      <p>If you are planning a full master bathroom remodel, see our <a href="/master-bathroom-remodel-houston/">master bathroom remodel</a> page.</p>
     `,
   },
   "/press": {
@@ -301,7 +307,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
       <h1>Bathroom Remodeling in Kingwood, TX</h1>
       <p>A master bath that is easier to use and a walk-in shower that stays dry, from one team that stays with the job. BoldREMO brings over a decade of hands-on experience to Kingwood, Houston's "Livable Forest," where many bathrooms still have garden tubs nobody uses and worn fiberglass surrounds.</p>
       <h2>Kingwood Bathroom Renovation Services</h2>
-      <p>Full bathroom remodels, custom tile and shower installation, vanity upgrades, and accessibility renovations for Kingwood homes. We work clean, communicate daily, plan tile work around soil movement, and back the job with a 2-year workmanship warranty.</p>
+      <p>Full bathroom remodels, custom tile and shower installation, vanity upgrades, and accessibility renovations for Kingwood homes. We work clean, communicate daily, plan tile work around soil movement, and back the job with a 2-year workmanship warranty. Whether you're updating a <a href="/master-bathroom-remodel-houston/">master bath</a> in Kings Manor or renovating a guest bathroom in Forest Cove, BoldREMO brings over a decade of hands-on experience to every project.</p>
       <p>Call BoldREMO at (832) 513-5737 to book your Kingwood bathroom consult.</p>
     `,
   },

@@ -103,6 +103,28 @@ const Houston = () => {
           </div>
         </section>
 
+        <section className="section-padding bg-muted">
+          <div className="container-custom max-w-3xl">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6">
+              What Houston homeowners deal with in older bathrooms
+            </h2>
+            <div className="space-y-6 text-muted-foreground">
+              <p>
+                Older Houston homes often have aging plumbing, worn subfloors, and bathrooms that were not waterproofed well. In Houston humidity, moisture behind tile can lead to soft floors and mold, so the prep matters as much as the finish. A new surface cannot solve a problem that is still hidden underneath it.
+              </p>
+              <p>
+                Many homeowners want to replace a dated tub they rarely use with a walk-in shower that is easier to get in and out of. Full <Link to="/master-bathroom-remodel-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">master bathroom remodels</Link> and guest or hall bathroom remodels are common projects, especially when several finishes and fixtures are ready to be updated together. The right scope depends on how the room is used and what needs attention behind the walls.
+              </p>
+              <p>
+                We check the subfloor and plumbing before new tile goes in, and every shower gets proper waterproof prep. Plumbing and electrical work is done by licensed and registered plumbers and electricians. You get a clear written scope before work starts, one team handles the job start to finish, and every job is backed by a 2-year workmanship warranty.
+              </p>
+              <p>
+                That process helps us deal with the cause of wear, not just cover it up. It also gives you a clear picture of what is included before you approve the work. If you are comparing options for an older bathroom, <Link to="/bathroom-fit/" className="text-primary underline underline-offset-2 hover:text-primary/80">see if BoldREMO is a fit for your project</Link> and tell us what you want to change.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Service Areas */}
         <section className="section-padding bg-muted">
           <div className="container-custom">
