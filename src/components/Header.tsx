@@ -30,6 +30,8 @@ const serviceAreaLinks = [
   { name: "Bellaire", path: "/service-areas/bellaire" },
   { name: "Kingwood", path: "/service-areas/kingwood" },
   { name: "Memorial", path: "/service-areas/memorial" },
+  { name: "Humble", path: "/service-areas/humble" },
+  { name: "Rice Military", path: "/service-areas/rice-military" },
 ];
 
 export const Header = () => {

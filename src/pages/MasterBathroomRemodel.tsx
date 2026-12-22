@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { Link } from "@/lib/router-compat";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -5,6 +6,7 @@ import { CTASection } from "@/components/CTASection";
 import { RelatedPages } from "@/components/RelatedPages";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
 import { SeoHead } from "@/components/SeoHead";
+import { AreaLinkedText } from "@/components/AreaLinkedText";
 import { Button } from "@/components/ui/button";
 import boldremo1 from "@/assets/boldremo-1.webp";
 import boldremo9 from "@/assets/boldremo-9.webp";
@@ -37,7 +39,7 @@ const questions = [
   },
   {
     question: "Which areas do you serve?",
-    answer: "The Heights, River Oaks, Memorial, Bellaire, West University, Kingwood, Humble, Atascocita and west Houston.",
+    answer: "Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble and Rice Military.",
   },
   {
     question: "How much does a master bath remodel cost?",
@@ -96,6 +98,7 @@ const jsonLd = {
 const MasterBathroomRemodel = () => (
   <>
     <SeoHead path="/master-bathroom-remodel-houston" jsonLd={jsonLd} />
+    <BreadcrumbSchema items={[{ name: "Master Bathroom Remodel", path: "/master-bathroom-remodel-houston" }]} />
     <Header />
     <main>
       <section className="pt-32 pb-16 bg-muted">
@@ -179,7 +182,9 @@ const MasterBathroomRemodel = () => (
               {questions.map(({ question, answer }) => (
                 <div key={question}>
                   <p className="font-medium text-foreground">{question}</p>
-                  <p className="text-muted-foreground leading-relaxed">{answer}</p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {question === "Which areas do you serve?" ? <AreaLinkedText text={answer} /> : answer}
+                  </p>
                 </div>
               ))}
             </div>

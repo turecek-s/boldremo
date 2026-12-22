@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { Link } from "@/lib/router-compat";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -37,6 +38,7 @@ const RiverOaks = () => {
   return (
     <>
       <LocalBusinessSchema />
+      <BreadcrumbSchema items={[{ name: "Bathroom Remodeling in River Oaks", path: "/service-areas/river-oaks" }]} />
       <Header />
 
       <main>

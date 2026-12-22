@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { useRef, useState } from "react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -26,7 +27,7 @@ const AREA_OPTIONS = [
   "Other",
 ];
 const OWNER_OPTIONS = ["Yes", "No"];
-const BUDGET_OPTIONS = ["$15k+", "$30k+", "$35k+", "Not sure"];
+const BUDGET_OPTIONS = ["$15k+", "$30k+", "$50k+", "Not sure"];
 const HEARD_OPTIONS = ["Google", "Referral", "Nextdoor", "Facebook", "Yelp", "Drove by", "Other"];
 
 const fullMasterTier = pricingTiers[0]!;
@@ -39,7 +40,7 @@ export function getMatchingTierTitles(bathroom: string, budget: string): string[
   }
 
   if (bathroom === "Master") {
-    if (budget === "$35k+") return [spaMasterTier.title];
+    if (budget === "$50k+") return [spaMasterTier.title];
     if (budget === "$15k+" || budget === "$30k+" || budget === "Not sure") {
       return [fullMasterTier.title];
     }
@@ -48,7 +49,7 @@ export function getMatchingTierTitles(bathroom: string, budget: string): string[
   if (bathroom === "Other") {
     if (budget === "$15k+") return [guestHallTier.title];
     if (budget === "$30k+") return [fullMasterTier.title];
-    if (budget === "$35k+") return [spaMasterTier.title];
+    if (budget === "$50k+") return [spaMasterTier.title];
     if (budget === "Not sure") {
       return [fullMasterTier.title, spaMasterTier.title, guestHallTier.title];
     }
@@ -195,6 +196,7 @@ const BathroomFit = () => {
   return (
     <>
       <SeoHead path="/bathroom-fit" />
+      <BreadcrumbSchema items={[{ name: "Bathroom Fit Check", path: "/bathroom-fit" }]} />
       <Header />
       <main>
         <section className="pt-32 pb-16 bg-muted">

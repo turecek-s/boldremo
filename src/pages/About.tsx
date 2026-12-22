@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CTASection } from "@/components/CTASection";
@@ -15,6 +16,7 @@ const values = [
   "A bathroom that fits your home, designed around your space",
   "Clear updates while the work is underway",
   "2-year workmanship warranty",
+  "City of Bellaire Registered Builder / General Contractor (Registration #REG14189)",
 ];
 
 const About = () => {
@@ -22,6 +24,7 @@ const About = () => {
     <>
       <SeoHead path="/about" />
       <LocalBusinessSchema />
+      <BreadcrumbSchema items={[{ name: "About", path: "/about" }]} />
       <Header />
       <main>
         {/* Hero */}
@@ -48,7 +51,7 @@ const About = () => {
                   At <BrandName />, we build bathrooms that feel good to use, stay dry, and get finished without you managing several contractors. One team handles the job, and Stan is in your home from the first measurement to the final walkthrough.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-8">
-                  You are covered along the way. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians. Every BoldREMO job comes with a 2-year workmanship warranty. If something we installed isn't right, we come back and make it right. Full bathroom remodels in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial are the core of our work.
+                  You are covered along the way. We are fully insured, and plumbing and electrical work is done by licensed and registered plumbers and electricians. Every BoldREMO job comes with a 2-year workmanship warranty. If something we installed isn't right, we come back and make it right. BoldREMO is a City of Bellaire Registered Builder / General Contractor (Registration #REG14189). This is a city registration, not a state license. Full bathroom remodels in Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military are the core of our work.
                 </p>
                 <ul className="space-y-3">
                   {values.map((value) => (
@@ -96,7 +99,7 @@ const About = () => {
                   Meet the Founder
                 </h2>
                 <h3 className="text-xl font-semibold text-primary mb-6">
-                  Stan – Lead Craftsman & Owner
+                  Stan, Lead Craftsman & Owner
                 </h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   Hi, I'm Stan, and I started <BrandName /> with a simple mission: to bring honest, high-quality craftsmanship to every home I work in. With over a decade of hands-on experience in bathroom remodeling and tile installation, I've built my reputation on doing the job right, the first time.
@@ -105,7 +108,7 @@ const About = () => {
                   I believe every project is personal. When you invite me into your home, you're trusting me with your vision, and I take that seriously. I'm not just a contractor. I'm the one who will be there from the first measurement to the final tile, making sure every detail exceeds your expectations.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  When I'm not transforming bathrooms across Houston, you'll find me spending time with my family and staying up-to-date on the latest design trends and materials. I'm proud to serve Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial, and I'd love to help bring your dream bathroom to life.
+                  When I'm not transforming bathrooms across Houston, you'll find me spending time with my family and staying up-to-date on the latest design trends and materials. I'm proud to serve Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military, and I'd love to help bring your dream bathroom to life.
                 </p>
               </div>
             </div>

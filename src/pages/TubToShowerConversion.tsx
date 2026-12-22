@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { Link } from "@/lib/router-compat";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -47,6 +48,7 @@ const TubToShowerConversion = () => {
   return (
     <>
       <SeoHead path="/tub-to-shower-conversion-houston" jsonLd={faqJsonLd} />
+      <BreadcrumbSchema items={[{ name: "Tub to Shower Conversion", path: "/tub-to-shower-conversion-houston" }]} />
       <Header />
       <main>
         {/* Hero */}
@@ -173,7 +175,7 @@ const TubToShowerConversion = () => {
 
             <div className="bg-card border border-border rounded-lg p-8 text-center">
               <p className="text-lg text-foreground mb-6">
-                We serve Heights, Bellaire, River Oaks, Kingwood, Memorial, and all of
+                We serve The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble, Rice Military and all of
                 Houston.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">

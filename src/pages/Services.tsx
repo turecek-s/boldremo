@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { Link } from "@/lib/router-compat";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -40,6 +41,7 @@ const Services = () => {
   return (
     <>
       <SeoHead path="/services" />
+      <BreadcrumbSchema items={[{ name: "Services", path: "/services" }]} />
       <Header />
       <main>
         {/* Hero */}
@@ -49,7 +51,7 @@ const Services = () => {
               Our Services
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              <AreaLinkedText text="Bathrooms that stay dry and are easier to use every day, built by one team. Bathroom remodeling in Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial." />
+              <AreaLinkedText text="Bathrooms that stay dry and are easier to use every day, built by one team. Bathroom remodeling in Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military." />
             </p>
           </div>
         </section>
@@ -85,7 +87,9 @@ const Services = () => {
                 <Link to="/service-areas/bellaire/" className="text-primary underline underline-offset-2 hover:text-primary/80">Bellaire</Link>,{" "}
                 <Link to="/service-areas/river-oaks/" className="text-primary underline underline-offset-2 hover:text-primary/80">River Oaks</Link>,{" "}
                 <Link to="/service-areas/kingwood/" className="text-primary underline underline-offset-2 hover:text-primary/80">Kingwood</Link>,{" "}
-                <Link to="/service-areas/memorial/" className="text-primary underline underline-offset-2 hover:text-primary/80">Memorial</Link>
+                <Link to="/service-areas/memorial/" className="text-primary underline underline-offset-2 hover:text-primary/80">Memorial</Link>,{" "}
+                <Link to="/service-areas/humble/" className="text-primary underline underline-offset-2 hover:text-primary/80">Humble</Link>,{" "}
+                <Link to="/service-areas/rice-military/" className="text-primary underline underline-offset-2 hover:text-primary/80">Rice Military</Link>
               </p>
               <p>
                 <Link to="/blog/kingwood-bathroom-remodel/" className="text-primary underline underline-offset-2 hover:text-primary/80">Before and after: a Kingwood bathroom remodel</Link>
@@ -134,7 +138,7 @@ const Services = () => {
               <p className="text-muted-foreground leading-relaxed mb-4">A tub to shower conversion gives you a shower that is easier to step into and easier to clean. It is one of our most requested projects. See how the conversion works and what it costs on our <Link to="/tub-to-shower-conversion-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">tub to shower conversion page</Link>.</p>
               <p className="text-muted-foreground leading-relaxed mb-4">Walk-in tubs and aging-in-place bathrooms make bathing safer at home. They need extra care with floor leveling, waterproofing and door seal testing. Read <Link to="/blog/walk-in-tub-installation-houston" className="text-primary underline underline-offset-2 hover:text-primary/80">what goes into a walk-in tub installation</Link>.</p>
               <p className="text-muted-foreground leading-relaxed mb-4">Our main project is the full master bath. See what is included on our <Link to="/master-bathroom-remodel-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">master bathroom remodel page</Link>.</p>
-              <p className="text-muted-foreground leading-relaxed"><AreaLinkedText text="We serve Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial." /></p>
+              <p className="text-muted-foreground leading-relaxed"><AreaLinkedText text="We serve Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military." /></p>
 
             </div>
           </div>

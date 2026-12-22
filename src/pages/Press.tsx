@@ -25,8 +25,8 @@ const Press = () => {
             </h1>
             <p className="text-muted-foreground text-lg leading-relaxed">
               BoldREMO partners with Houston's leading suppliers
-              to deliver bathroom remodels across Heights, Bellaire, River Oaks,
-              Kingwood, Memorial, and beyond.
+              to deliver bathroom remodels across Houston, The Heights, River Oaks, Bellaire,
+              Kingwood, Memorial, Humble and Rice Military.
             </p>
           </div>
         </section>

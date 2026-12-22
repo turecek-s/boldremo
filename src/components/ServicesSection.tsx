@@ -8,26 +8,29 @@ import serviceBathroom from "@/assets/service-bathroom.jpg";
 
 const packages = [
   {
-    title: "Refresh Remodel",
-    description: "A fresher bathroom that looks new, without tearing the whole room apart.",
-    features: ["New tile flooring & walls", "Updated fixtures & hardware", "Modern lighting design", "Fresh paint & finishes"],
+    title: "Guest & Hall Bath Remodel",
+    price: "from $15,000",
+    description: "Most guest and hall baths run $15,000 to $22,000, about 5 to 10 workdays.",
+    features: ["Full demolition", "Proper waterproofing", "New tile flooring & walls", "Updated fixtures & hardware"],
     image: boldremo8,
-    alt: "Refresh bathroom remodel with updated tile and fixtures in Houston TX",
+    alt: "Guest bathroom remodel with new tile and fixtures in Houston TX",
   },
   {
-    title: "Signature Remodel",
-    description: "A bathroom that works the way you live, with a layout and tile that feel like they belong in your home.",
+    title: "Full Master Bath Remodel",
+    price: "from $30,000",
+    description: "A full gut master bath with a new shower, proper waterproofing, tile, vanity and fixtures.",
     features: ["Full demolition", "Custom tile work", "New vanity & storage", "Layout modifications"],
     image: boldremo7,
-    alt: "Signature bathroom remodel with custom tile and vanity in Houston Heights",
+    alt: "Full master bathroom remodel with custom tile and new vanity in Houston TX",
     popular: true,
   },
   {
-    title: "Spa-style Master Bath Remodel",
+    title: "Spa-style Master Bath",
+    price: "$50,000+",
     description: "A more comfortable bathroom you actually look forward to using, with the extras already listed in this package.",
     features: ["Heated flooring", "Frameless glass shower", "Premium materials", "Smart home integration"],
     image: serviceBathroom,
-    alt: "Spa-style master bath remodel with heated floors and frameless shower in River Oaks",
+    alt: "Spa-style master bath remodel with heated floors and frameless glass shower in Houston TX",
   },
 ];
 
@@ -44,7 +47,7 @@ export const ServicesSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {packages.map((pkg) => (
             <div
               key={pkg.title}
@@ -66,9 +69,10 @@ export const ServicesSection = () => {
                 />
               </div>
               <div className="p-6 flex flex-col flex-grow">
-                <h3 className="text-xl font-serif font-semibold text-foreground mb-3">
+                <h3 className="text-xl font-serif font-semibold text-foreground mb-1">
                   {pkg.title}
                 </h3>
+                <p className="text-lg font-serif font-bold text-primary mb-3">{pkg.price}</p>
                 <p className="text-muted-foreground text-sm mb-4">
                   {pkg.description}
                 </p>
@@ -80,8 +84,8 @@ export const ServicesSection = () => {
                     </li>
                   ))}
                 </ul>
-                <Button asChild variant={pkg.popular ? "default" : "outline"} className="w-full">
-                  <Link to="/contact" className="flex items-center justify-center gap-2">
+                <Button asChild variant={pkg.popular ? "default" : "outline"} className="w-full h-auto min-h-10 whitespace-normal py-2">
+                  <Link to="/contact" className="flex items-center justify-center gap-2 text-center">
                     See If This Fits My Home
                     <ArrowRight className="h-4 w-4" />
                   </Link>

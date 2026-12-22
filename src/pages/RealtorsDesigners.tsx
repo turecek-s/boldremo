@@ -179,7 +179,7 @@ const RealtorsDesigners = () => {
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
                 For realtors and designers who want referrals they do not have to worry
-                about, serving Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial.
+                about, serving Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble and Rice Military.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">

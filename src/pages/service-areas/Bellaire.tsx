@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { Link } from "@/lib/router-compat";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -29,7 +30,6 @@ const Bellaire = () => {
   const neighborhoods = [
     "Bellaire",
     "Meyerland",
-    "West University Place",
     "Braeswood Place",
     "Southside Place",
     "Medical Center Area",
@@ -38,6 +38,7 @@ const Bellaire = () => {
   return (
     <>
       <LocalBusinessSchema />
+      <BreadcrumbSchema items={[{ name: "Bathroom Remodeling in Bellaire", path: "/service-areas/bellaire" }]} />
       <Header />
 
       <main>
@@ -84,6 +85,9 @@ const Bellaire = () => {
                 <p className="text-muted-foreground mb-8">
                   We plan the bathroom around how your household lives. One team does the work, with plumbing and electrical handled by licensed and registered plumbers and electricians.
                 </p>
+                <p className="text-foreground font-medium mb-8">
+                  City of Bellaire Registered Builder / General Contractor (Registration #REG14189)
+                </p>
                 <ul className="space-y-3">
                   {services.map((service) => (
                     <li key={service} className="flex items-center gap-3">
@@ -121,7 +125,7 @@ const Bellaire = () => {
               <div className="bg-card p-8 rounded-lg shadow-sm">
                 <h3 className="text-xl font-serif font-bold mb-4">Done Right Behind the Tile</h3>
                 <p className="text-muted-foreground">
-                  No leaks to worry about later. Every shower is properly waterproofed before tile goes on, and our workmanship carries a 2-year warranty. If something we installed fails, we return and put it right.
+                  No leaks to worry about later. Every shower is properly waterproofed before tile goes on, and every job carries a 2-year workmanship warranty. If something we installed fails, we return and put it right.
                 </p>
               </div>
               <div className="bg-card p-8 rounded-lg shadow-sm">
@@ -148,7 +152,7 @@ const Bellaire = () => {
                 What <BrandName /> Brings to Bellaire
               </h3>
               <p>
-                Your house stays livable while the bathroom is being rebuilt. We protect floors, woodwork, and stair railings on the way to second-floor bathrooms, we keep dust contained, and we work around the school-day schedule for families who can't have a job site loud at pickup time. We're used to coordinating with the City of Bellaire's permitting process when scope requires it.
+                Your house stays livable while the bathroom is being rebuilt. We protect floors, woodwork, and stair railings on the way to second-floor bathrooms, we keep dust contained, and we work around the school-day schedule for families who can't have a job site loud at pickup time. We're used to coordinating with the City of Bellaire's permitting process when scope requires it. BoldREMO is a City of Bellaire Registered Builder / General Contractor (Registration #REG14189). This is a city registration, not a state license.
               </p>
               <h3 className="text-2xl font-serif font-bold text-foreground pt-4">
                 How Our Pricing Works

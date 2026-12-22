@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { Link } from "@/lib/router-compat";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -41,6 +42,7 @@ const BathroomRemodelCost = () => {
   return (
     <>
       <SeoHead path="/bathroom-remodel-cost-houston" jsonLd={faqJsonLd} />
+      <BreadcrumbSchema items={[{ name: "Bathroom Remodel Cost", path: "/bathroom-remodel-cost-houston" }]} />
       <Header />
       <main>
         {/* Hero */}
@@ -235,7 +237,7 @@ const BathroomRemodelCost = () => {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-muted-foreground">
-                We serve Heights, Bellaire, River Oaks, Kingwood, Memorial, and all of Houston.
+                We serve The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble, Rice Military and all of Houston.
               </p>
             </div>
           </div>

@@ -3,11 +3,14 @@ import { Link } from "@/lib/router-compat";
 
 const AREA_ROUTES: Record<string, string> = {
   Houston: "/service-areas/houston/",
+  "The Heights": "/service-areas/heights/",
   Heights: "/service-areas/heights/",
   Bellaire: "/service-areas/bellaire/",
   "River Oaks": "/service-areas/river-oaks/",
   Kingwood: "/service-areas/kingwood/",
   Memorial: "/service-areas/memorial/",
+  Humble: "/service-areas/humble/",
+  "Rice Military": "/service-areas/rice-military/",
 };
 
 const pattern = new RegExp(`\\b(${Object.keys(AREA_ROUTES).join("|")})\\b`, "g");

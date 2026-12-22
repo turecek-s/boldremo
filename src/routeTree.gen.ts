@@ -30,8 +30,10 @@ import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as ServiceAreasBellaireRouteImport } from './routes/service-areas/bellaire'
 import { Route as ServiceAreasHeightsRouteImport } from './routes/service-areas/heights'
 import { Route as ServiceAreasHoustonRouteImport } from './routes/service-areas/houston'
+import { Route as ServiceAreasHumbleRouteImport } from './routes/service-areas/humble'
 import { Route as ServiceAreasKingwoodRouteImport } from './routes/service-areas/kingwood'
 import { Route as ServiceAreasMemorialRouteImport } from './routes/service-areas/memorial'
+import { Route as ServiceAreasRiceMilitaryRouteImport } from './routes/service-areas/rice-military'
 import { Route as ServiceAreasRiverOaksRouteImport } from './routes/service-areas/river-oaks'
 import { Route as DotlovableOauthConsentRouteImport } from './routes/[.]lovable/oauth/consent'
 
@@ -143,6 +145,11 @@ const ServiceAreasHoustonRoute = ServiceAreasHoustonRouteImport.update({
   path: '/service-areas/houston',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServiceAreasHumbleRoute = ServiceAreasHumbleRouteImport.update({
+  id: '/service-areas/humble',
+  path: '/service-areas/humble',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServiceAreasKingwoodRoute = ServiceAreasKingwoodRouteImport.update({
   id: '/service-areas/kingwood',
   path: '/service-areas/kingwood',
@@ -153,6 +160,12 @@ const ServiceAreasMemorialRoute = ServiceAreasMemorialRouteImport.update({
   path: '/service-areas/memorial',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServiceAreasRiceMilitaryRoute =
+  ServiceAreasRiceMilitaryRouteImport.update({
+    id: '/service-areas/rice-military',
+    path: '/service-areas/rice-military',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ServiceAreasRiverOaksRoute = ServiceAreasRiverOaksRouteImport.update({
   id: '/service-areas/river-oaks',
   path: '/service-areas/river-oaks',
@@ -185,8 +198,10 @@ export interface FileRoutesByFullPath {
   '/service-areas/bellaire': typeof ServiceAreasBellaireRoute
   '/service-areas/heights': typeof ServiceAreasHeightsRoute
   '/service-areas/houston': typeof ServiceAreasHoustonRoute
+  '/service-areas/humble': typeof ServiceAreasHumbleRoute
   '/service-areas/kingwood': typeof ServiceAreasKingwoodRoute
   '/service-areas/memorial': typeof ServiceAreasMemorialRoute
+  '/service-areas/rice-military': typeof ServiceAreasRiceMilitaryRoute
   '/service-areas/river-oaks': typeof ServiceAreasRiverOaksRoute
   '/blog/': typeof BlogIndexRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
@@ -212,8 +227,10 @@ export interface FileRoutesByTo {
   '/service-areas/bellaire': typeof ServiceAreasBellaireRoute
   '/service-areas/heights': typeof ServiceAreasHeightsRoute
   '/service-areas/houston': typeof ServiceAreasHoustonRoute
+  '/service-areas/humble': typeof ServiceAreasHumbleRoute
   '/service-areas/kingwood': typeof ServiceAreasKingwoodRoute
   '/service-areas/memorial': typeof ServiceAreasMemorialRoute
+  '/service-areas/rice-military': typeof ServiceAreasRiceMilitaryRoute
   '/service-areas/river-oaks': typeof ServiceAreasRiverOaksRoute
   '/blog': typeof BlogIndexRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
@@ -240,8 +257,10 @@ export interface FileRoutesById {
   '/service-areas/bellaire': typeof ServiceAreasBellaireRoute
   '/service-areas/heights': typeof ServiceAreasHeightsRoute
   '/service-areas/houston': typeof ServiceAreasHoustonRoute
+  '/service-areas/humble': typeof ServiceAreasHumbleRoute
   '/service-areas/kingwood': typeof ServiceAreasKingwoodRoute
   '/service-areas/memorial': typeof ServiceAreasMemorialRoute
+  '/service-areas/rice-military': typeof ServiceAreasRiceMilitaryRoute
   '/service-areas/river-oaks': typeof ServiceAreasRiverOaksRoute
   '/blog/': typeof BlogIndexRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
@@ -269,8 +288,10 @@ export interface FileRouteTypes {
     | '/service-areas/bellaire'
     | '/service-areas/heights'
     | '/service-areas/houston'
+    | '/service-areas/humble'
     | '/service-areas/kingwood'
     | '/service-areas/memorial'
+    | '/service-areas/rice-military'
     | '/service-areas/river-oaks'
     | '/blog/'
     | '/.lovable/oauth/consent'
@@ -296,8 +317,10 @@ export interface FileRouteTypes {
     | '/service-areas/bellaire'
     | '/service-areas/heights'
     | '/service-areas/houston'
+    | '/service-areas/humble'
     | '/service-areas/kingwood'
     | '/service-areas/memorial'
+    | '/service-areas/rice-military'
     | '/service-areas/river-oaks'
     | '/blog'
     | '/.lovable/oauth/consent'
@@ -323,8 +346,10 @@ export interface FileRouteTypes {
     | '/service-areas/bellaire'
     | '/service-areas/heights'
     | '/service-areas/houston'
+    | '/service-areas/humble'
     | '/service-areas/kingwood'
     | '/service-areas/memorial'
+    | '/service-areas/rice-military'
     | '/service-areas/river-oaks'
     | '/blog/'
     | '/.lovable/oauth/consent'
@@ -351,8 +376,10 @@ export interface RootRouteChildren {
   ServiceAreasBellaireRoute: typeof ServiceAreasBellaireRoute
   ServiceAreasHeightsRoute: typeof ServiceAreasHeightsRoute
   ServiceAreasHoustonRoute: typeof ServiceAreasHoustonRoute
+  ServiceAreasHumbleRoute: typeof ServiceAreasHumbleRoute
   ServiceAreasKingwoodRoute: typeof ServiceAreasKingwoodRoute
   ServiceAreasMemorialRoute: typeof ServiceAreasMemorialRoute
+  ServiceAreasRiceMilitaryRoute: typeof ServiceAreasRiceMilitaryRoute
   ServiceAreasRiverOaksRoute: typeof ServiceAreasRiverOaksRoute
   BlogIndexRoute: typeof BlogIndexRoute
   DotlovableOauthConsentRoute: typeof DotlovableOauthConsentRoute
@@ -507,6 +534,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServiceAreasHoustonRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/service-areas/humble': {
+      id: '/service-areas/humble'
+      path: '/service-areas/humble'
+      fullPath: '/service-areas/humble'
+      preLoaderRoute: typeof ServiceAreasHumbleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/service-areas/kingwood': {
       id: '/service-areas/kingwood'
       path: '/service-areas/kingwood'
@@ -519,6 +553,13 @@ declare module '@tanstack/react-router' {
       path: '/service-areas/memorial'
       fullPath: '/service-areas/memorial'
       preLoaderRoute: typeof ServiceAreasMemorialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-areas/rice-military': {
+      id: '/service-areas/rice-military'
+      path: '/service-areas/rice-military'
+      fullPath: '/service-areas/rice-military'
+      preLoaderRoute: typeof ServiceAreasRiceMilitaryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/service-areas/river-oaks': {
@@ -559,8 +600,10 @@ const rootRouteChildren: RootRouteChildren = {
   ServiceAreasBellaireRoute: ServiceAreasBellaireRoute,
   ServiceAreasHeightsRoute: ServiceAreasHeightsRoute,
   ServiceAreasHoustonRoute: ServiceAreasHoustonRoute,
+  ServiceAreasHumbleRoute: ServiceAreasHumbleRoute,
   ServiceAreasKingwoodRoute: ServiceAreasKingwoodRoute,
   ServiceAreasMemorialRoute: ServiceAreasMemorialRoute,
+  ServiceAreasRiceMilitaryRoute: ServiceAreasRiceMilitaryRoute,
   ServiceAreasRiverOaksRoute: ServiceAreasRiverOaksRoute,
   BlogIndexRoute: BlogIndexRoute,
   DotlovableOauthConsentRoute: DotlovableOauthConsentRoute,

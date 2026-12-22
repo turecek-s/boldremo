@@ -81,7 +81,7 @@ const galleryJsonLd = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "BoldREMO Bathroom Remodel Gallery",
-  "description": "Browse real bathroom remodel projects by BoldREMO across Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial. Walk-in showers, soaking tubs, custom tile.",
+  "description": "Browse real bathroom remodel projects by BoldREMO across Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military. Walk-in showers, soaking tubs, custom tile.",
   "url": "https://www.boldremo.com/gallery/",
   "mainEntity": {
     "@type": "ImageGallery",
@@ -112,7 +112,7 @@ const Gallery = () => {
               Our Work
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Real bathrooms we have finished for Houston homeowners: showers that stay dry, layouts that are easier to use, and tile work built to last. Browse projects across Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial.
+              Real bathrooms we have finished for Houston homeowners: showers that stay dry, layouts that are easier to use, and tile work built to last. Browse projects across Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military.
             </p>
           </div>
         </section>
@@ -155,7 +155,7 @@ const Gallery = () => {
           <div className="container-custom">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">About Our Bathroom Remodeling Projects</h2>
-              <p className="text-muted-foreground leading-relaxed mb-4">Every photo here is a bathroom a Houston homeowner now uses every day. These photos come from bathroom remodels we have completed across Houston, including the Heights, Bellaire, River Oaks and Kingwood. The work shown includes glass walk-in showers, freestanding soaking tubs, a walk-in tub with LED lighting, herringbone and mosaic tile, patterned tile floors and new vanities.</p>
+              <p className="text-muted-foreground leading-relaxed mb-4">Every photo here is a bathroom a Houston homeowner now uses every day. These photos come from bathroom remodels we have completed across the Houston area. The work shown includes glass walk-in showers, freestanding soaking tubs, a walk-in tub with LED lighting, herringbone and mosaic tile, patterned tile floors and new vanities.</p>
               <p className="text-muted-foreground leading-relaxed">You get a bathroom planned around your home and how you use it, so no two projects look alike. One team handles the work, with proper waterproofing on every shower. The cost depends on size, tile, shower style and plumbing changes. <Link to="/bathroom-fit/" className="text-primary underline underline-offset-2 hover:text-primary/80">See if BoldREMO is a fit for your bathroom</Link>, browse our <Link to="/services" className="text-primary underline underline-offset-2 hover:text-primary/80">services</Link>, or <Link to="/contact" className="text-primary underline underline-offset-2 hover:text-primary/80">book a consultation</Link> to talk through your own bathroom.</p>
 
             </div>

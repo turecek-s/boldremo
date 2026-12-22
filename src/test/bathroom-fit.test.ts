@@ -7,14 +7,14 @@ const guestHall = "Guest & Hall Bath Remodel";
 
 describe("Bathroom fit tier selection", () => {
   it("shows only the guest and hall option for a guest or hall bathroom", () => {
-    expect(getMatchingTierTitles("Guest/hall", "$35k+")).toEqual([guestHall]);
+    expect(getMatchingTierTitles("Guest/hall", "$50k+")).toEqual([guestHall]);
   });
 
   it("shows only the full master option for a master bathroom and the lowest budget", () => {
     expect(getMatchingTierTitles("Master", "$15k+")).toEqual([fullMaster]);
   });
 
-  it.each(["$15k+", "$30k+", "$35k+", "Not sure"])(
+  it.each(["$15k+", "$30k+", "$50k+", "Not sure"])(
     "never shows the guest and hall option for a master bathroom with budget %s",
     (budget) => {
       expect(getMatchingTierTitles("Master", budget)).not.toContain(guestHall);
@@ -33,7 +33,7 @@ describe("Bathroom fit tier selection", () => {
   });
 
   it("shows only the spa-style master option for a master bathroom and matching budget", () => {
-    expect(getMatchingTierTitles("Master", "$35k+")).toEqual([spaMaster]);
+    expect(getMatchingTierTitles("Master", "$50k+")).toEqual([spaMaster]);
   });
 
   it("shows only the full master option for a master bathroom and middle budget", () => {
@@ -49,7 +49,7 @@ describe("Bathroom fit tier selection", () => {
   });
 
   it("shows only the spa-style master option for another bathroom and highest budget", () => {
-    expect(getMatchingTierTitles("Other", "$35k+")).toEqual([spaMaster]);
+    expect(getMatchingTierTitles("Other", "$50k+")).toEqual([spaMaster]);
   });
 
   it("shows all options in pricing order for another bathroom and an unsure budget", () => {

@@ -7,6 +7,8 @@ const areas = [
   { path: "/service-areas/river-oaks", label: "Bathroom remodeling in River Oaks", description: "Built to your designer's drawings" },
   { path: "/service-areas/kingwood", label: "Bathroom remodeling in Kingwood", description: "Garden tubs out, walk-in showers in" },
   { path: "/service-areas/memorial", label: "Bathroom remodeling in Memorial", description: "Showers, tubs and full renovations" },
+  { path: "/service-areas/humble", label: "Bathroom remodeling in Humble", description: "Full remodels, custom showers and tub-to-shower conversions" },
+  { path: "/service-areas/rice-military", label: "Bathroom remodeling in Rice Military", description: "Custom showers, tile and walk-in tubs" },
 ];
 
 export const AreasWeServe = ({ exclude }: { exclude?: string }) => (

@@ -4,7 +4,7 @@ export const SITE_URL = "https://www.boldremo.com";
 
 export const HOME_TITLE = "Quality Bathroom Remodeling and Tile in Houston | BoldREMO";
 export const HOME_DESCRIPTION =
-  "Quality bathroom remodels and tile work in Houston, Heights, Bellaire, River Oaks, Kingwood, and Memorial. Free rough estimates by phone, email, or text.";
+  "Bathroom remodels and tile work in Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble and Rice Military. Free rough estimates.";
 
 /** Canonical URL for a route path. Public URLs always use the trailing-slash form. */
 export function canonicalUrl(path: string): string {

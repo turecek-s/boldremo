@@ -35,12 +35,12 @@ const faqs = [
   {
     question: "How do payments work?",
     answer:
-      "We bill as the work gets done. A deposit starts the job. After that we bill at the end of each week for the milestones completed. Materials we buy for your project are billed when we buy them. Small jobs get one bill when the work is done. Your proposal shows the full payment plan up front, so there are no surprises.",
+      "We bill as the work gets done. A deposit starts the job. After that we bill at the end of each week for the milestones completed. Materials we buy for your project are billed when we buy them. Small jobs get one bill when the work is done. Your proposal shows the full payment schedule up front, so there are no surprises.",
   },
   {
     question: "What areas of Houston do you serve?",
     answer:
-      "BoldREMO proudly serves Houston, Heights, Bellaire, River Oaks, Kingwood, Memorial, and surrounding communities. Our team of experienced contractors brings quality bathroom remodeling and tile installation services to homeowners throughout these areas.",
+      "BoldREMO serves Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble and Rice Military. One team brings bathroom remodeling and tile installation to homeowners throughout these areas.",
   },
   {
     question: "Can you work with my existing layout or do I need a complete redesign?",
@@ -99,7 +99,7 @@ export const FAQSection = () => {
                 <AccordionTrigger className="text-left text-foreground font-medium">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed">
+                <AccordionContent forceMount className="text-muted-foreground leading-relaxed">
                   <AreaLinkedText text={faq.answer} />
                 </AccordionContent>
               </AccordionItem>

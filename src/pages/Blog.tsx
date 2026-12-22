@@ -107,7 +107,7 @@ const Blog = () => {
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-semibold text-foreground mb-6">Why We Publish Our Pricing</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">Quotes from different contractors can be hard to compare. We share our typical ranges so you know what to expect before you call. Full <Link to="/master-bathroom-remodel-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">master bath remodels</Link> from $30,000. Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
-              <p className="text-muted-foreground leading-relaxed"><AreaLinkedText text="BoldREMO serves Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial." /></p>
+              <p className="text-muted-foreground leading-relaxed"><AreaLinkedText text="BoldREMO serves Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military." /></p>
 
             </div>
           </div>

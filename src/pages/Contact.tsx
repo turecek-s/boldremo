@@ -1,3 +1,4 @@
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SeoHead } from "@/components/SeoHead";
@@ -114,6 +115,7 @@ const Contact = () => {
     <>
       <SeoHead path="/contact" />
       <LocalBusinessSchema />
+      <BreadcrumbSchema items={[{ name: "Contact", path: "/contact" }]} />
       <Header />
       <main>
         {/* Hero */}
@@ -182,7 +184,7 @@ const Contact = () => {
                     <div>
                       <h3 className="font-semibold text-foreground mb-1">Service Areas</h3>
                       <p className="text-muted-foreground">
-                        Houston, Heights, Bellaire, River Oaks, Kingwood & Memorial
+                        Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military
                       </p>
                     </div>
                   </div>
@@ -268,7 +270,7 @@ const Contact = () => {
                       htmlFor="smsConsent"
                       className="text-xs font-normal leading-relaxed text-muted-foreground"
                     >
-                      By providing your phone number and checking this box, you agree to receive SMS communications regarding your project estimate from BoldRemo at (281) 733-2812. Message frequency varies. Message and data rates may apply. Text STOP to unsubscribe or HELP for support. View our{" "}
+                      By providing your phone number and checking this box, you agree to receive SMS communications regarding your project estimate from BoldREMO at (281) 733-2812. Message frequency varies. Message and data rates may apply. Text STOP to unsubscribe or HELP for support. View our{" "}
                       <Link to="/privacy-policy" className="text-primary underline underline-offset-2 hover:opacity-80 transition-opacity">
                         Privacy Policy
                       </Link>{" "}

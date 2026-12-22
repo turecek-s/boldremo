@@ -5,8 +5,12 @@ const LocalBusinessSchema = () => {
     "@type": "HomeAndConstructionBusiness",
     "@id": "https://www.boldremo.com/#organization",
     "name": "BoldREMO LLC",
-"description": "BoldREMO LLC is a professional bathroom remodeling and tile installation contractor serving Houston, The Heights, Bellaire, River Oaks, Kingwood & Memorial TX. Specializing in bathroom renovations, walk-in showers, custom tile work, and flooring installation.",
+"description": "BoldREMO LLC is a professional bathroom remodeling and tile installation contractor serving Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble and Rice Military, TX. Specializing in bathroom renovations, walk-in showers, custom tile work, and flooring installation.",
     "url": "https://www.boldremo.com/",
+    "founder": {
+      "@type": "Person",
+      "name": "Stan"
+    },
     "telephone": "+1-832-513-5737",
     "email": "info@boldremo.com",
     "address": {
@@ -100,7 +104,7 @@ const LocalBusinessSchema = () => {
           "itemOffered": {
             "@type": "Service",
             "name": "Tile & Flooring Installation",
-            "description": "Professional tile and flooring installation for bathrooms, kitchens, and living spaces"
+            "description": "Professional bathroom tile and bathroom floor installation"
           }
         },
         {
@@ -117,6 +121,26 @@ const LocalBusinessSchema = () => {
             "@type": "Service",
             "name": "Spa-style Master Bath",
             "description": "Spa-inspired bathroom design and build with quality finishes"
+          },
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 50000,
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Full Master Bath Remodel",
+            "description": "A full gut master bath with a new shower, proper waterproofing, tile, vanity and fixtures."
+          },
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 30000,
+            "priceCurrency": "USD"
           }
         },
         {
@@ -158,7 +182,8 @@ const LocalBusinessSchema = () => {
       "https://www.linkedin.com/company/boldremo",
       "https://youtube.com/@boldremo",
       "https://share.google/TqWHKU1gwjtyFIbLV",
-      "https://www.tiktok.com/@boldremo_llc"
+      "https://www.tiktok.com/@boldremo_llc",
+      "https://www.yelp.com/biz/boldremo-kingwood-2"
     ],
     "image": "https://www.boldremo.com/og-image.jpg",
     "logo": "https://www.boldremo.com/favicon.png"
