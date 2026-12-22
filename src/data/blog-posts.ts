@@ -43,7 +43,7 @@ export const BLOG_POSTS: BlogPost[] = [
     seoTitle: "Walk-In Tub Installation Houston | BoldREMO",
     focusKeyword: "walk-in tub installation Houston",
     metaDescription:
-      "Considering a walk-in tub for aging in place? See what a proper walk-in tub installation actually involves in a Houston bathroom remodel, from waterproofing to door seal testing.",
+      "Considering a walk-in tub for aging in place? See what a proper walk-in tub installation involves in a Houston bathroom remodel.",
     excerpt:
       "A walk-in tub is one of the most requested aging-in-place upgrades we build in Houston. Here's what actually goes into the install, and what to ask before you hire someone.",
     category: "Accessibility & Aging in Place",
@@ -109,7 +109,7 @@ export const BLOG_POSTS: BlogPost[] = [
     seoTitle: "Kingwood Bathroom Remodel: Before and After | BoldREMO",
     focusKeyword: "Kingwood bathroom remodel",
     metaDescription:
-      "See a Kingwood bathroom remodel by BoldREMO: dated tile and an old tub replaced with large-format wall tile, a full-width niche, gold fixtures and a new vanity.",
+      "See a Kingwood bathroom remodel by BoldREMO: dated tile and an old tub replaced with large-format wall tile, a full-width niche and gold fixtures.",
     excerpt:
       "In this Kingwood bathroom remodel, we replaced a dated square-tile tub surround, speckled floor tile and a tired vanity with large-format wall tile to the ceiling, a full-width blush tile niche, brushed gold fixtures and a furniture-style vanity.",
     category: "Bathroom Remodels",
@@ -164,7 +164,6 @@ export const BLOG_POSTS: BlogPost[] = [
           { label: 'Walls and ceiling', text: 'The old texture was removed, then the walls and ceiling were finished smooth and painted soft lavender.' },
           { label: 'Trim', text: 'New baseboards.' },
           { label: 'Ventilation', text: 'A new exhaust fan to pull out shower steam.' },
-          { label: 'Timeline', text: 'The whole remodel took two weeks.' },
         ],
       },
       {

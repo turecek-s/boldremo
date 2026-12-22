@@ -103,7 +103,7 @@ const Houston = () => {
           </div>
         </section>
 
-        <section className="section-padding bg-muted">
+        <section className="section-padding bg-background">
           <div className="container-custom max-w-3xl">
             <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6">
               What Houston homeowners deal with in older bathrooms

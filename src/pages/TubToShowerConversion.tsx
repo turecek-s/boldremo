@@ -60,7 +60,7 @@ const TubToShowerConversion = () => {
               something about them. When you're ready, BoldREMO turns that
               unused tub into a custom walk-in shower, and while we're there,
               we transform the whole bathroom. New floor tile, vanity, toilet,
-              fixtures, mirror, and paint. When the project is done, you have a
+              fixtures, and mirror. When the project is done, you have a
               completely different bathroom, not just a new shower.
             </p>
           </div>
@@ -80,7 +80,7 @@ const TubToShowerConversion = () => {
                 waterproofing using Schluter system and GoBoard backer, tile
                 walls, center drain, and frameless glass. New floor tile. Vanity
                 and sink installation. Toilet replacement. Light fixtures and
-                mirror. Paint. Optional linen cabinet. We do all the labor and
+                mirror. Optional linen cabinet. We do all the labor and
                 supply all installation materials, waterproofing, thinset,
                 grout, shower glass, GoBoard, and everything needed to do the
                 job right.
@@ -95,7 +95,7 @@ const TubToShowerConversion = () => {
                 You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you. These are the pieces you
                 actually see every day. That includes: tile (floor and shower
                 walls), toilet, vanity and sink, faucet and hardware, light
-                fixtures, mirror, and paint color. We can help you think through
+                fixtures, and mirror. We can help you think through
                 selections and pick up materials for you. This keeps your
                 project personal, you pick what goes in your home.
               </p>
@@ -115,8 +115,8 @@ const TubToShowerConversion = () => {
                 How Long It Takes
               </h2>
               <p className="text-muted-foreground leading-relaxed">
-                Most full bathroom transformations take 7 to 12 days. We give
-                you a clear timeline before we start and we stick to it.
+                The schedule depends on the scope of work and the materials you
+                choose. We set it in your written proposal before work starts.
               </p>
             </article>
 

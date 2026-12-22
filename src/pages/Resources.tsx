@@ -114,7 +114,7 @@ const quickTips = [
   {
     icon: Clock,
     title: "Timeline Expectations",
-    tip: "A standard bathroom remodel takes 2-3 weeks. Add 1-2 weeks for layout changes or custom work."
+    tip: "Timing depends on the scope, layout changes, and materials. Your written proposal confirms the schedule before work starts."
   },
   {
     icon: Shield,

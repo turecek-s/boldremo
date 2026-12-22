@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SeoHead } from "@/components/SeoHead";
@@ -57,9 +57,19 @@ export function getMatchingTierTitles(bathroom: string, budget: string): string[
   return [];
 }
 
+type SendStatus = "idle" | "sending" | "sent" | "failed";
+
+interface FitSubmission {
+  body: Record<string, unknown>;
+  tierShown: string;
+  area: string;
+}
+
 const BathroomFit = () => {
   const { toast } = useToast();
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [sendStatus, setSendStatus] = useState<SendStatus>("idle");
+  const sendingRef = useRef(false);
+  const submissionRef = useRef<FitSubmission | null>(null);
   const [bathroom, setBathroom] = useState("");
   const [area, setArea] = useState("");
   const [ownerOccupied, setOwnerOccupied] = useState("");
@@ -67,8 +77,37 @@ const BathroomFit = () => {
   const [heardFrom, setHeardFrom] = useState("");
   const [matchedTierTitles, setMatchedTierTitles] = useState<string[]>([]);
 
-  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
+  // Sends the saved answers in the background. The match result stays on screen whatever happens here.
+  const sendSubmission = async () => {
+    const submission = submissionRef.current;
+    if (!submission || sendingRef.current) return;
+
+    sendingRef.current = true;
+    setSendStatus("sending");
+
+    try {
+      const { data: responseData, error } = await supabase.functions.invoke("send-contact-email", {
+        body: submission.body,
+      });
+
+      if (error) throw error;
+      if (responseData?.error) throw new Error("The fit form was not accepted");
+
+      trackEvent("generate_lead", { job_type: "fit_form", area: submission.area });
+      trackEvent("fit_form_submit", { tier: submission.tierShown });
+      setSendStatus("sent");
+    } catch (error) {
+      console.error("Error submitting fit form:", error);
+      setSendStatus("failed");
+    } finally {
+      sendingRef.current = false;
+    }
+  };
+
+  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+
+    if (sendingRef.current || submissionRef.current) return;
 
     if (!bathroom || !budget || !heardFrom) {
       toast({
@@ -126,60 +165,29 @@ const BathroomFit = () => {
       `Option shown: ${tierShown}`,
     ].join("\n");
 
-    setIsSubmitting(true);
+    // TODO (backend owner): the contact function only reads firstName, lastName, email, phone, message, smsConsent, jobType, area. Fit answers travel inside message. The extra keys are for a future CRM field mapping.
+    const body = {
+      firstName,
+      lastName,
+      email,
+      phone,
+      message,
+      smsConsent: false,
+      jobType: `Fit form: ${bathroom} bath`,
+      ...(area ? { area } : {}),
+      website: formData.get("website"),
+      source: "bathroom-fit",
+      bathroom,
+      ownerOccupied,
+      budget,
+      heardFrom,
+      tierShown,
+    };
 
-    try {
-      // TODO (backend owner): the contact function only reads firstName, lastName, email, phone, message, smsConsent, jobType, area. Fit answers travel inside message. The extra keys are for a future CRM field mapping.
-      const body = {
-        firstName,
-        lastName,
-        email,
-        phone,
-        message,
-        smsConsent: false,
-        jobType: `Fit form: ${bathroom} bath`,
-        ...(area ? { area } : {}),
-        website: formData.get("website"),
-        source: "bathroom-fit",
-        bathroom,
-        ownerOccupied,
-        budget,
-        heardFrom,
-        tierShown,
-      };
-
-      const { data: responseData, error } = await supabase.functions.invoke("send-contact-email", { body });
-
-      if (error) throw error;
-
-      if (responseData?.error) {
-        const errorMessage = responseData.details?.join(", ") || responseData.error;
-        toast({
-          title: "Please check your form",
-          description: errorMessage,
-          variant: "destructive",
-        });
-        return;
-      }
-
-      toast({
-        title: "Your match is ready",
-        description: "Your answers have been sent to BoldREMO.",
-      });
-      trackEvent("generate_lead", { job_type: "fit_form", area });
-      trackEvent("fit_form_submit", { tier: tierShown });
-      setMatchedTierTitles(tierTitles);
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    } catch (error) {
-      console.error("Error submitting fit form:", error);
-      toast({
-        title: "Error",
-        description: "Failed to send message. Please try again.",
-        variant: "destructive",
-      });
-    } finally {
-      setIsSubmitting(false);
-    }
+    submissionRef.current = { body, tierShown, area };
+    setMatchedTierTitles(tierTitles);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    void sendSubmission();
   };
 
   const matchedTiers = pricingTiers.filter((tier) => matchedTierTitles.includes(tier.title));
@@ -226,6 +234,31 @@ const BathroomFit = () => {
                   <p className="text-center text-muted-foreground text-sm max-w-2xl mx-auto mb-6">
                     Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.
                   </p>
+                  <div className="text-center mb-8">
+                    {sendStatus === "sending" && (
+                      <p role="status" className="text-sm text-muted-foreground">
+                        Sending your copy...
+                      </p>
+                    )}
+                    {sendStatus === "sent" && (
+                      <p role="status" className="text-sm text-muted-foreground">
+                        Your answers have been sent to BoldREMO.
+                      </p>
+                    )}
+                    {sendStatus === "failed" && (
+                      <div
+                        role="alert"
+                        className="max-w-xl mx-auto rounded-lg border border-destructive/40 bg-destructive/5 p-4"
+                      >
+                        <p className="text-sm text-foreground mb-3">
+                          We could not send your answers. Please call (832) 513-5737 or email info@boldremo.com so we get your request.
+                        </p>
+                        <Button type="button" variant="outline" size="sm" onClick={() => void sendSubmission()}>
+                          Try again
+                        </Button>
+                      </div>
+                    )}
+                  </div>
                   <div className="text-center">
                     <Button asChild size="lg">
                       <Link to="/contact">Book $75 design consult</Link>
@@ -345,7 +378,7 @@ const BathroomFit = () => {
                     <Input id="phone" name="phone" type="tel" autoComplete="tel" maxLength={20} required />
                   </div>
 
-                  <Button type="submit" className="w-full" disabled={isSubmitting}>
+                  <Button type="submit" className="w-full">
                     See my match
                   </Button>
                 </form>

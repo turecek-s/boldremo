@@ -31,7 +31,7 @@ const faqJsonLd = {
       name: "How long does a remodel take?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "7 to 12 days for a smaller full bathroom, 3 to 6 weeks for a master renovation.",
+        text: "It depends on the scope, layout changes, and materials. We set the schedule in your written proposal before work starts.",
       },
     },
   ],
@@ -91,7 +91,7 @@ const BathroomRemodelCost = () => {
                 <p>Full <Link to="/master-bathroom-remodel-houston/" className="text-primary underline underline-offset-2 hover:text-primary/80">master bath remodels</Link> from $30,000.</p>
                 <p>
                   <strong className="text-foreground">Spa-style master bath</strong> with premium
-                  finishes, heated floors, and custom details: $35,000 and up.
+                  finishes and heated floors: $50,000 and up.
                 </p>
                 <p>Prices include labor, waterproofing and setting materials. You choose your finishes (tile, vanity, fixtures, glass). Buy them yourself, or let us source them through our trade suppliers, ordered, checked and delivered for you.</p>
               </div>
@@ -191,8 +191,7 @@ const BathroomRemodelCost = () => {
                     How long does a remodel take?
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    7 to 12 days for a smaller full bathroom, 3 to 6 weeks for a master
-                    renovation.
+                    It depends on the scope, layout changes, and materials. We set the schedule in your written proposal before work starts.
                   </p>
                 </div>
               </div>

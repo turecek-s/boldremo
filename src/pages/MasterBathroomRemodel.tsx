@@ -18,7 +18,7 @@ const included = [
   "Updates and photos as the work goes.",
   "The site is cleaned and protected every day.",
   "Workdays and a target finish date in writing.",
-  "Punch list done within 7 days of the final walkthrough.",
+  "Final walkthrough and punch list completion.",
   "2-year workmanship warranty.",
 ];
 

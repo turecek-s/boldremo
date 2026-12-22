@@ -1,7 +1,7 @@
 import { Link } from "@/lib/router-compat";
 import { Button } from "@/components/ui/button";
 import { ResponsiveImage } from "@/components/ResponsiveImage";
-import { Clock, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import boldremo7 from "@/assets/boldremo-7.webp";
 import boldremo8 from "@/assets/boldremo-8.webp";
 import serviceBathroom from "@/assets/service-bathroom.jpg";
@@ -11,7 +11,6 @@ const packages = [
     title: "Refresh Remodel",
     description: "A fresher bathroom that looks new, without tearing the whole room apart.",
     features: ["New tile flooring & walls", "Updated fixtures & hardware", "Modern lighting design", "Fresh paint & finishes"],
-    timeline: "7–10 days",
     image: boldremo8,
     alt: "Refresh bathroom remodel with updated tile and fixtures in Houston TX",
   },
@@ -19,7 +18,6 @@ const packages = [
     title: "Signature Remodel",
     description: "A bathroom that works the way you live, with a layout and tile that feel like they belong in your home.",
     features: ["Full demolition", "Custom tile work", "New vanity & storage", "Layout modifications"],
-    timeline: "14–21 days",
     image: boldremo7,
     alt: "Signature bathroom remodel with custom tile and vanity in Houston Heights",
     popular: true,
@@ -28,7 +26,6 @@ const packages = [
     title: "Spa-style Master Bath Remodel",
     description: "A more comfortable bathroom you actually look forward to using, with the extras already listed in this package.",
     features: ["Heated flooring", "Frameless glass shower", "Premium materials", "Smart home integration"],
-    timeline: "21+ days",
     image: serviceBathroom,
     alt: "Spa-style master bath remodel with heated floors and frameless shower in River Oaks",
   },
@@ -69,15 +66,9 @@ export const ServicesSection = () => {
                 />
               </div>
               <div className="p-6 flex flex-col flex-grow">
-                <div className="flex items-center justify-between mb-3">
-                  <h3 className="text-xl font-serif font-semibold text-foreground">
-                    {pkg.title}
-                  </h3>
-                  <span className="flex items-center gap-1 text-sm text-muted-foreground bg-muted px-2 py-1 rounded">
-                    <Clock className="h-3.5 w-3.5" />
-                    {pkg.timeline}
-                  </span>
-                </div>
+                <h3 className="text-xl font-serif font-semibold text-foreground mb-3">
+                  {pkg.title}
+                </h3>
                 <p className="text-muted-foreground text-sm mb-4">
                   {pkg.description}
                 </p>
