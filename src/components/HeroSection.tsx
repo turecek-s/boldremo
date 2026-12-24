@@ -67,7 +67,7 @@ export const HeroSection = () => {
           <div className="overflow-hidden rounded-[18px] shadow-lg shadow-black/10 lg:rounded-[22px]">
             <img
               src={heroWetroom}
-              alt="Frameless glass walk-in shower with freestanding tub and marble walls in a Houston master bathroom remodel"
+              alt="Frameless glass walk-in shower with freestanding tub and porcelain tile walls in a Houston master bathroom remodel"
               width={1400}
               height={2146}
               loading="eager"
