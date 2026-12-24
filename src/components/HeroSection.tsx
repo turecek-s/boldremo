@@ -1,7 +1,7 @@
 import { Link } from "@/lib/router-compat";
 import { Button } from "@/components/ui/button";
 import { Phone, ArrowRight, Star, Hammer, BadgeCheck } from "lucide-react";
-import { TubComparison } from "@/components/TubComparison";
+import heroWetroom from "@/assets/hero-wetroom-master-bath.webp";
 import { useGoogleReviews } from "@/hooks/use-google-reviews";
 
 export const HeroSection = () => {
@@ -63,7 +63,20 @@ export const HeroSection = () => {
             </span>
           </div>
         </div>
-        <TubComparison />
+        <div className="mx-auto w-[260px] max-w-full sm:w-[300px] lg:w-[380px] xl:w-[400px]">
+          <div className="overflow-hidden rounded-[18px] shadow-lg shadow-black/10 lg:rounded-[22px]">
+            <img
+              src={heroWetroom}
+              alt="Frameless glass walk-in shower with freestanding tub and marble walls in a Houston master bathroom remodel"
+              width={1400}
+              height={2146}
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+              className="aspect-[1400/2146] h-auto w-full object-cover"
+            />
+          </div>
+        </div>
       </div>
     </section>
   );
