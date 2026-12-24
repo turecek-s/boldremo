@@ -26,7 +26,7 @@ export const HeroSection = () => {
               size="lg"
               className="min-w-[220px] rounded-[8px] bg-[#1B2A5E] text-white hover:bg-[#16234D]"
             >
-              <Link to="/contact">Book $75 Design Consult</Link>
+              <Link to="/contact">Book a Design Consult</Link>
             </Button>
           </div>
           <div className="mt-4 flex justify-center lg:justify-start">
