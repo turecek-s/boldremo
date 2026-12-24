@@ -1,8 +1,11 @@
 import { Link } from "@/lib/router-compat";
 import { Button } from "@/components/ui/button";
+import { Star } from "lucide-react";
 import heroWetroom from "@/assets/hero-wetroom-master-bath.webp";
+import { useGoogleReviews } from "@/hooks/use-google-reviews";
 
 export const HeroSection = () => {
+  const reviews = useGoogleReviews();
   return (
     <section className="relative overflow-hidden bg-white pt-24 pb-20 md:pt-28 md:pb-12">
       <div className="container-custom grid items-center gap-8 text-center px-4 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-10 lg:text-left xl:grid-cols-[minmax(0,1fr)_400px]">
@@ -25,6 +28,24 @@ export const HeroSection = () => {
             >
               <Link to="/contact">Book $75 Design Consult</Link>
             </Button>
+          </div>
+          <div className="mt-4 flex justify-center lg:justify-start">
+            {reviews && (
+              <a
+                href="https://www.google.com/maps/place/BoldREMO+LLC/@29.897525,-95.3945592,11z/data=!4m8!3m7!1s0x8640c76efe5e670b:0xd848053f1bcd2237!8m2!3d29.897525!4d-95.3945592!9m1!1b1!16s%2Fg%2F11j37sq6mt?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex flex-wrap items-center justify-center gap-2 underline-offset-4 hover:underline"
+                aria-label={`${reviews.rating.toFixed(1)} out of 5, ${reviews.totalReviews} Google reviews`}
+              >
+                <span className="flex gap-0.5 text-primary" aria-hidden="true">
+                  {Array.from({ length: 5 }, (_, index) => (
+                    <Star key={index} className="h-3.5 w-3.5 fill-current" />
+                  ))}
+                </span>
+                <span>{reviews.rating.toFixed(1)} ({reviews.totalReviews} Google reviews)</span>
+              </a>
+            )}
           </div>
           <div className="mt-6 flex flex-col items-center gap-2 text-xs text-muted-foreground sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-3 sm:gap-y-2 sm:text-sm lg:justify-start">
             <span className="inline-flex items-center gap-2">
