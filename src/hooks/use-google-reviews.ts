@@ -9,7 +9,7 @@ type GoogleReviewSummary = {
 // businesses, so the live lookup could not be relied on.
 const VERIFIED_GOOGLE_REVIEW_SUMMARY: GoogleReviewSummary = {
   rating: 5.0,
-  totalReviews: 41,
+  totalReviews: 46,
 };
 
 export function useGoogleReviews(): GoogleReviewSummary {
