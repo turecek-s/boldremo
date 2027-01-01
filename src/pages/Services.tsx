@@ -48,7 +48,7 @@ const Services = () => {
         <section className="pt-32 pb-16 bg-muted">
           <div className="container-custom text-center">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif font-semibold text-foreground mb-4">
-              Our Services
+              Bathroom Remodeling Services in Houston
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
               <AreaLinkedText text="Bathrooms that stay dry and are easier to use every day, built by one team. Bathroom remodeling in Houston, The Heights, River Oaks, Bellaire, Kingwood, Memorial, Humble & Rice Military." />
